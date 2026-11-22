@@ -30,7 +30,8 @@ sinopsis : 'Di dunia futuristik yang bercampur Wang Baole adalah seorang pemuda 
 deskripsi : 'Download Batch A World Worth Protecting Subtitle Indonesia'
 keywords : 'Download Batch A World Worth Protecting Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/vBdBKCI'
-      button: 'Download'
+      button: 'Linkbox'
       size: '776.13 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/RPTIB15'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.37 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/TFfRYaK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.02 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/v49TI5C'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.81 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Di musim keempat Ze Tian Ji, perjalanan Chen Changsheng mencapai tit
 deskripsi : 'Download Batch Ze Tian Ji Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Ze Tian Ji Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -58,7 +59,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SQ7zmc2h'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.02 GB'
     
     - quality: '1080p'

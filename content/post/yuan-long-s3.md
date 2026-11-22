@@ -38,7 +38,8 @@ sinopsis : 'Musim ketiganya melanjutkan kisah Wang Sheng, seorang prajurit yang 
 deskripsi : 'Download Batch Yuan Long S3 Subtitle Indonesia'
 keywords : 'Download Batch Yuan Long S3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/jY7SWij'
-      button: 'Download'
+      button: 'Linkbox'
       size: '921.16 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ScntwRy'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.71 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/5khbAqx'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.91 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/lTVvtx4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '6.17 GB'
     
     - quality: '4K'

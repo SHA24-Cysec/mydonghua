@@ -35,7 +35,8 @@ sinopsis : 'Shrouding the Heavens mengisahkan Ye Fan, seorang pemuda dari era mo
 deskripsi : 'Download Batch Shrouding the Heavens Subtitle Indonesia'
 keywords : 'Download Batch Shrouding the Heavens Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/XjmzYRjN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.9 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ABX1v7rz'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.21 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/YcgBimUd'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.74 GB'
     
     - quality: '4K'
@@ -81,17 +82,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tNfrMmsF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.12 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/CVra89PQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.86 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NqV6tQge'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.2 GB'
     
     - quality: '4K'
@@ -111,17 +112,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/grnbSMrx'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.02 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fvgL62tR'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.41 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hJXK36Wk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.1 GB'
     
     - quality: '4K'
@@ -141,17 +142,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/eTQ8ycA5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.05 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/n1reQRws'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.04 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/9RAaz6Gq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.5 GB'
     
     - quality: '4K'
@@ -171,17 +172,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Tf9bMkTe'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.63 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/P2WjhCDx'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.13 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/qZwUMzLP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.46 GB'
     
     - quality: '4K'
@@ -201,17 +202,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/p46WCzoo'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.41 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/G8g1RkRy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.09 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3VetZS41'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.6 GB'
     
     - quality: '4K'
@@ -231,17 +232,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/fGEa17dF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.76 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/KPAbhpxs'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.92 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NDfAQeDg'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.27 GB'
     
     - quality: '4K'
@@ -261,17 +262,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/RhfWXqjB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.45 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/AQCxM12f'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.43 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/MtxYozaL'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.43 GB'
     
     - quality: '4K'
@@ -291,17 +292,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ue1orABw'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.45 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/vA9nWpCA'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.53 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/7CyAmWpv'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.58 GB'
     
     - quality: '4K'
@@ -321,17 +322,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ZwwKn7XA'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.30 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/keW5Es9L'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.36 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/oDwp92xg'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.5 GB'
     
     - quality: '4K'
@@ -351,17 +352,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/19aVBzMy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.49 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/LmPtGyjk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.65 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/zzKddUxn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.86 GB'
     
     - quality: '4K'

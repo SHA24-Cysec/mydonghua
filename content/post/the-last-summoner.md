@@ -30,7 +30,8 @@ sinopsis : 'The Last Summoner Ajie, seorang koki muda berbakat yang hidupnya ber
 deskripsi : 'Download Batch The Last Summoner Subtitle Indonesia'
 keywords : 'Download Batch The Last Summoner Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,17 +41,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/sharing/link?surl=5NQao2HfER7MgRdqLCD5rQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '623.8 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/sharing/link?surl=5NQao2HfER7MgRdqLCD5rQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.2 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/sharing/link?surl=5NQao2HfER7MgRdqLCD5rQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.4 GB'
     
     - quality: '1080p'

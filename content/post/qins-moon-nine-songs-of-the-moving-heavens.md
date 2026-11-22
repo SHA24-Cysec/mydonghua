@@ -31,7 +31,8 @@ sinopsis : 'Qin’s Moon: Nine Songs of the Moving Heavens adalah prekuel dari s
 deskripsi : 'Download Batch Qins Moon Nine Songs of the Moving Heavens Subtitle Indonesia'
 keywords : 'Download Batch Qins Moon Nine Songs of the Moving Heavens Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,7 +48,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11PKSuoOhUG545ZXvM1dQOZfPBFsnvwjG&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.19 GB'
     
     - quality: '720p'
@@ -77,7 +78,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=12Eof06kpejvGSn1u5p3RySdYPyr1QgPH&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.33 GB'
     
     - quality: '720p'
@@ -107,7 +108,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1n3IELQj8oE7dYQ5VMPp2EgrHr92OoIDq&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.55 GB'
     
     - quality: '720p'

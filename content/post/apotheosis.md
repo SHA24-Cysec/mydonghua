@@ -33,7 +33,8 @@ sinopsis : 'Luo Zheng dulunya adalah pewaris keluarga bangsawan yang kaya dan be
 deskripsi : 'Download Batch Apotheosis Subtitle Indonesia'
 keywords : 'Download Batch Apotheosis Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,22 +45,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/2gCqS7V'
-      button: 'Download'
+      button: 'Linkbox'
       size: '791.62 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/RipZrpd'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.56 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/x6GDeCP'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.39 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/WAqJBHG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.57 GB'
     
     - quality: '4K'
@@ -74,22 +75,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/iZEnMfx'
-      button: 'Download'
+      button: 'Linkbox'
       size: '604.26 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7AQ7xAB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.16 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/XsrudpX'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.28 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/fmWVDcn'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.49 GB'
     
     - quality: '4K'
@@ -104,22 +105,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/crKtYsV'
-      button: 'Download'
+      button: 'Linkbox'
       size: '392.10 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/9rlAoZL'
-      button: 'Download'
+      button: 'Linkbox'
       size: '717.46 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/NFC7T1u'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.58 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/W9w9jwD'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.70 GB'
     
     - quality: '4K'
@@ -139,17 +140,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/L9xdNLuK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Pfy4dDmv'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.45 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/kwvuGgqV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.03 GB'
     
     - quality: '4K'
@@ -169,17 +170,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5sqry6at'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.85 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Z1wAWiZB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.10 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/7fHAicLR'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.5 GB'
     
     - quality: '4K'
@@ -199,17 +200,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/z9fvkjZ1'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.65 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/D5Dve8SN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.38 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/RCb8iMTr'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.79 GB'
     
     - quality: '4K'
@@ -234,7 +235,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1ONeQE0opW5GxQByzfHNtwFymjKbXZhco&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '6.78 GB'
     
     - quality: '1080p'
@@ -264,7 +265,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1avMkiszuEbdFf8CwsJyvBrrFiiUTWwCM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.08 GB'
     
     - quality: '1080p'

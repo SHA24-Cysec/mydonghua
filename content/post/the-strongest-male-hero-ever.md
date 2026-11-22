@@ -37,7 +37,8 @@ sinopsis : 'Seorang pria yang bereinkarnasi ke dunia kultivasi ia memilih hidup 
 deskripsi : 'Download Batch The Strongest Male Hero Ever Subtitle Indonesia'
 keywords : 'Download Batch The Strongest Male Hero Ever Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '525.5 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.8 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.9 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/zSLuWoR'
-      button: 'Download'
+      button: 'Linkbox'
       size: '778.46 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/8V5U1QJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.47 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/yvCO9gz'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.75 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/DKv1NB5'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.21 GB'
     
     - quality: '4K'

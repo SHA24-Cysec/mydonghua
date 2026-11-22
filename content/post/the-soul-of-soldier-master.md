@@ -29,7 +29,8 @@ sinopsis : 'Mo Fan, seorang pemuda berbakat yang hidup di dunia di mana seni bel
 deskripsi : 'Download Batch The Soul of Soldier Master Subtitle Indonesia'
 keywords : 'Download Batch The Soul of Soldier Master Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1kKMVyiGFZDMbYazVI0AI8qf5uRQL8KmS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '921.55 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=15l1KvM40GnHbCkgUcLz_hL0DFOx84zUg&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.74 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1i5eQER04L9j8tiLEwm3cZRDurCz-KMAa&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.32 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1Uz0Rb-FiUB_xrJ1Z_fT5oWe7OHmnvvcF&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.50 GB'
     
     - quality: '4K'

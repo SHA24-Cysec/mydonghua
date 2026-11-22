@@ -40,7 +40,8 @@ sinopsis : 'Di musim keenam, kisah Fox Spirit Matchmaker semakin berfokus pada p
 deskripsi : 'Download Batch Fox Spirit Matchmaker Season 6 Subtitle Indonesia'
 keywords : 'Download Batch Fox Spirit Matchmaker Season 6 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1B8vUElrIiTB6C33UhTm1LIgdxQJNET-D&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '800.12 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1aH9ZUM2JMGS2x92za8m3zjeIaa7tGk9m&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.84 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1yJlWWKACCVGDTUH2LwAV3Yvycuag8ljy&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.83 GB'
     
     - quality: '1080p'

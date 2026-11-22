@@ -58,7 +58,8 @@ sinopsis : 'Musim kedua melanjutkan langsung dari akhir musim pertama, dengan pe
 deskripsi : 'Download Batch Spare Me, Great Lord! Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Spare Me, Great Lord! Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -69,22 +70,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/103886759'
-      button: 'Download'
+      button: 'AceFile'
       size: '359.38 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/103886761'
-      button: 'Download'
+      button: 'AceFile'
       size: '835.40 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/103886762'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.71 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/103886764'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.87 GB'
     
     - quality: '4K'

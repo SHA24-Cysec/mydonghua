@@ -46,7 +46,8 @@ sinopsis : 'Konflik yang perlahan memanas sejak musim-musim sebelumnya akhirnya 
 deskripsi : 'Download Batch Tales of Demons and Gods Season 9 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 9 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -62,17 +63,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/0ixko1ligqf64lw/Anichin.best+TofD.GodsS9.Ep1-52_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.9 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/44l6fvwexf1pys9/Anichin.best+TofD.GodsS9.Ep1-52_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5.43 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/xnikea3pzp31nkw/Anichin.best+TofD.GodsS9.Ep1-52_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8.74 GB'
     
     - quality: '4K'

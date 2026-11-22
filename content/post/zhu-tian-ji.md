@@ -30,7 +30,8 @@ sinopsis : 'Zhu Tian Ji mengisahkan dunia luas yang terbagi dalam berbagai alam 
 deskripsi : 'Download Batch Zhu Tian Ji Subtitle Indonesia'
 keywords : 'Download Batch Zhu Tian Ji Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1f-0pg6SnrMchsqoo12YgYjNYFwirvee9&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '449.45 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1OEywAR4gL6eRy4QB-ltvXcl_3XUg3A5s&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '869.92 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Ief6CD9Gjm7KktCaReQGwYUxgPAV-GWO&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.46 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1L0l_OYpBlifwougCKviRAfbWmihvoD4a&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.25 GB'
     
     - quality: '4K'
@@ -71,22 +72,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=dKWv3_xmXC6huS_svogfwg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '514.1 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=vrutlRozDvICL-I8uoSZrA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=DIvsK5CE83LJnRPLWvTIgw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ZqBFA7LPZCbkemSWhsfbgA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.2 GB'
     
     - quality: '4K'
@@ -101,22 +102,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=P_KsztkOgVyRQoREi40o5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '312 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=P_KsztkOgVyRQoREi40o5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '614.1 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=P_KsztkOgVyRQoREi40o5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.2 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=P_KsztkOgVyRQoREi40o5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2 GB'
     
     - quality: '4K'

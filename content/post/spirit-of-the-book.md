@@ -34,7 +34,8 @@ sinopsis : 'Spirit of the Book (书灵记) Yang Shu, seorang pemuda biasa yang h
 deskripsi : 'Download Batch Spirit of the Book Subtitle Indonesia'
 keywords : 'Download Batch Spirit of the Book Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,7 +50,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://teraboxapp.com/s/1DRrGqYpSRQHOQS2_d7KWtg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.11 GB'
     
     - quality: '720p'

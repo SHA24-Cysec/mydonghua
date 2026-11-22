@@ -38,7 +38,8 @@ sinopsis : 'Perjalanan cinta antara Qiao Anhao dan Lu Jinnian. Qiao Anhao adalah
 deskripsi : 'Download Batch Guomin Laogong Dai Huijia Subtitle Indonesia'
 keywords : 'Download Batch Guomin Laogong Dai Huijia Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,12 +54,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1-_Zy-ICWNJ5gSmC2zOHNzJZCd1Ovk9_A&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '611.15 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1422AGvj63Eafn-Zt3oHRb-DVjICYmSJ9&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.19 GB'
     
     - quality: '1080p'

@@ -39,7 +39,8 @@ sinopsis : 'Pada musim kelima ini, perjalanan Qin Yu memasuki fase yang jauh leb
 deskripsi : 'Download Batch Stellar Transformation Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Stellar Transformation Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/qrJCquT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '849.75 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/3EzBq1d'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.60 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/WJMcFk8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.12 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/oNOHy6k'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.50 GB'
     
     - quality: '4K'
@@ -80,22 +81,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.app/sharing/link?surl=JCXNRgcNagePWQJxOWEVww'
-      button: 'Download'
+      button: 'TeraBox'
       size: '830 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/dbrXSjVC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.app/sharing/link?surl=JCXNRgcNagePWQJxOWEVww'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ypPFeT81'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.40 GB'
     
     - quality: '4K'
@@ -110,22 +111,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/VmvpeCk5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '935 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WmE4f38Y'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.78 GB'
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1EiWcM8WbiQL7-lzS-GIwUg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.20 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/GP5Erk6H'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.18 GB'
     
     - quality: '4K'

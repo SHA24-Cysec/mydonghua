@@ -29,7 +29,8 @@ sinopsis : "War God System! I'm Counting On You Ye Chen, seorang pemuda biasa ya
 deskripsi : 'Download Batch War God System Im Counting on You Subtitle Indonesia'
 keywords : 'Download Batch War God System Im Counting on You Subtitle Indonesia, War God System Im Counting on You, Donghua, Anichin, Subtitle Indonesia, Batch, Download'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/OGPbIpY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '681,40 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/QaUEWRx'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.22 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/kO9SnvA'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.29 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/aTBYaED'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.74 GB'
     
     - quality: '4K'

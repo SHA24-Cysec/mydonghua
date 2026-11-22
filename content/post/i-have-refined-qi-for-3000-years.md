@@ -29,7 +29,8 @@ sinopsis : 'Bai Qiuran adalah seorang kultivator yang telah berlatih menyerap Qi
 deskripsi : 'Download Batch I Have Refined Qi for 3000 Years Subtitle Indonesia'
 keywords : 'Download Batch I Have Refined Qi for 3000 Years Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/oxN9QV2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '705.35 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/g6zQWVW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/afND4dQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.67 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/6AuFe5M'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.46 GB'
     
     - quality: '4K'

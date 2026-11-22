@@ -41,7 +41,8 @@ sinopsis : 'Enam ribu tahun setelah masa kejayaannya, Aliran Pedang tinggal nama
 deskripsi : 'Download Batch Proud Swordsman Subtitle Indonesia'
 keywords : 'Download Batch Proud Swordsman Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,17 +58,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/e124xqotvysfpqk/Anichin.best+Pro.Swo.man.Ep1-20_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.98 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/d4f5cpfsiy5bo58/Anichin.best_Pro.Swo.man.Ep1-20_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.49 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/3i73gaewbzc7pma/Anichin.best_Pro.Swo.man.Ep1-20_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5.58 GB'
     
     - quality: '4K'
@@ -88,17 +89,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5fgogcfoh82d9m3/Anichin.best_Pro.Swo.man.Ep21-40_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.76 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/nizroh3egzcszk7/Anichin.best+Pro.Swo.man.Ep21-40_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.09 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/2hm2vyn9dr6a8f0/Anichin.best_Pro.Swo.man.Ep21-40_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.89 GB'
     
     - quality: '4K'
@@ -124,7 +125,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/pl6kuvjkxmkniox/Anichin.best+Pro.Swo.man.Ep41-60_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.37 GB'
     
     - quality: '1080p'

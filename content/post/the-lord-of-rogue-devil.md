@@ -36,7 +36,8 @@ sinopsis : 'Tokoh utama terlahir di dunia di mana kekuatan iblis dan kekuatan sp
 deskripsi : 'Download Batch The Lord of Rogue Devil Subtitle Indonesia'
 keywords : 'Download Batch The Lord of Rogue Devil Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/48434188'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.07 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/48434190'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/48434193'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.79 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/48434194'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.96 GB'
     
     - quality: '4K'
@@ -77,22 +78,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/54418760'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.07 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/54418762'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/54418763'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.33 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/54418764'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.63 GB'
     
     - quality: '4K'
@@ -107,7 +108,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/mpsmTLQC#ws-lY7La7oq5HVrXDqaUnJzoBO_cMm1SrFVO0bz5OZY'
-      button: 'Download'
+      button: 'MEGA'
       size: '994.3 MB'
     
     - quality: '480p'

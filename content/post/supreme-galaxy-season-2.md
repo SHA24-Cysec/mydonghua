@@ -37,7 +37,8 @@ sinopsis : 'Supreme Galaxy melanjutkan dari sang protagonis yang terus berusaha 
 deskripsi : 'Download Batch Supreme Galaxy Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Supreme Galaxy Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=rL24e9MuMGrqzKjVz9wEAw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Zz4bTAQuoA52xnqAof16-g'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=o27AP7iH6ilwMBP8lkTBng'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=gr_h98Kp64_PT7bKhF_V4g'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/pRpQI40'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.03 GB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/jx7HuIH'
-      button: 'Download'
+      button: 'Linkbox'
       size: '982.25 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vzdls3l'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.58 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/BlMj2Nu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2 GB'
     
     - quality: '4K'
@@ -108,22 +109,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/XebI3wJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '562.52 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/8Z7fXrc'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.05 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/5Ss9bIN'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.05 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/QCrWCRe'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.98 GB'
     
     - quality: '4K'
@@ -138,22 +139,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/Y21NAae'
-      button: 'Download'
+      button: 'Linkbox'
       size: '574.81 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/4kDx4bK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/d9OLpUk'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.36 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/3NWyyVU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.8 GB'
     
     - quality: '4K'
@@ -168,22 +169,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/2MpbPam'
-      button: 'Download'
+      button: 'Linkbox'
       size: '420.02 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/U316kJp'
-      button: 'Download'
+      button: 'Linkbox'
       size: '762.06 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/84bLaiw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/5z17XnQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.19 GB'
     
     - quality: '4K'
@@ -198,22 +199,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/4h888u1'
-      button: 'Download'
+      button: 'Linkbox'
       size: '222.51 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/OUoencO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '420.6 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/JwjG0dP'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.11 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Iy7LFGO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.88 GB'
     
     - quality: '4K'

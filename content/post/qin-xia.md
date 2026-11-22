@@ -32,7 +32,8 @@ sinopsis : 'Mo Xiaoyu membuat pengorbanan besar demi melindungi adik dan saudara
 deskripsi : 'Download Batch Qin Xia Subtitle Indonesia'
 keywords : 'Download Batch Qin Xia Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1rD3GQK6mc7mW8dtozJjz9sncr96X0t33&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.31 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1aKvVA8O9EGYpBwYSSd6ugI6NFu60_Mys&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.57 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=19WIOphV5sWbSGlz8l3uGqvO1fzXpWq8T&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.59 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=12CReu2x7PD8_IQuhdsFMgW4-sJmuRCbz&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.42 GB'
     
     - quality: '4K'

@@ -37,7 +37,8 @@ sinopsis : 'Musim ketiga Spiritual Domain melanjutkan perjalanan Qin Lie yang ki
 deskripsi : 'Download Batch Spiritual Domain Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Spiritual Domain Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -58,7 +59,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1jh-44tAoDxHQPJF8C84d13yIJ5Ewu-D1&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '936.63 MB'
     
     - quality: '1080p'

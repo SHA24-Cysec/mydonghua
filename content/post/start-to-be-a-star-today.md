@@ -38,7 +38,8 @@ sinopsis : 'Qin Ze, seorang mahasiswa baru yang memiliki bakat musik luar biasa 
 deskripsi : 'Download Batch Start to Be a Star Today Subtitle Indonesia'
 keywords : 'Download Batch Start to Be a Star Today Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1o2r9c_1VtPX9_pmyhu6dpaispM9zTGVw&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '777.98 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1j2-VxxYKP4OKJa-HggWotR89FGwNyylE&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.23 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1R6nfMK0cldbEFgvViLd4wabqpo7m4lFx&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.79 GB'
     
     - quality: '1080p'

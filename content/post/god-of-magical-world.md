@@ -35,7 +35,8 @@ sinopsis : 'Peradaban sihir Benua Stern runtuh ketika elemen sihir habis dan bad
 deskripsi : 'Download Batch God of Magical World Subtitle Indonesia'
 keywords : 'Download Batch God of Magical World Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,15 +51,15 @@ downloadGroups:
       size: ''
     - quality: '480p'
       link: 'https://acefile.co/f/37528198'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.71 GB'
     - quality: '720p'
       link: 'https://acefile.co/f/37528200'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.33 GB'
     - quality: '1080p'
       link: 'https://acefile.co/f/37528202'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.90 GB'
     - quality: '4K'
       link: ''
@@ -72,19 +73,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44330837'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.01 GB'
     - quality: '480p'
       link: 'https://acefile.co/f/44330842'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.70 GB'
     - quality: '720p'
       link: 'https://acefile.co/f/44330846'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.66 GB'
     - quality: '1080p'
       link: 'https://acefile.co/f/44330849'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.54 GB'
     - quality: '4K'
       link: ''

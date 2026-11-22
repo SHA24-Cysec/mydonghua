@@ -29,7 +29,8 @@ sinopsis : 'Seorang pemuda bernama Brahma dari Kerajaan Timur ke Dataran Tengah 
 deskripsi : 'Download Batch Fairy Mountain Subtitle Indonesia'
 keywords : 'Download Batch Fairy Mountain Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/KbUshxL'
-      button: 'Download'
+      button: 'Linkbox'
       size: '781.79 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/gL08xjh'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.38 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/zpWH1XT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.24 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Ha8bXJu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.14 GB'
     
     - quality: '4K'

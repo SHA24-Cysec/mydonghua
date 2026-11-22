@@ -41,7 +41,8 @@ sinopsis : 'Xiao Yan kembali tampil setelah tiga tahun absen. kini ia memasuki
 deskripsi : 'Download Batch Battle Through the Heavens Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,17 +58,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/2TniEFNU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.29 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/9e3GWaEK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.86 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/z8TaQJDy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.87 GB'
     
     - quality: '4K'
@@ -87,17 +88,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/6jioGKc9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.30 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/WGDN3Q5j'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.98 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/7rJ63ePN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.89 GB'
     
     - quality: '4K'
@@ -117,17 +118,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/yjd2jtjbvpz8zoh/Anichin.best_Oyen.btthS5.Ep46-65_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fAbUPEtQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.24 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/KcxzCDpR'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.83 GB'
     
     - quality: '4K'
@@ -147,17 +148,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vNqnnnmU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.02 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/pvgCNL4j'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.72 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/sEvCmJ89'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.6 GB'
     
     - quality: '4K'
@@ -177,17 +178,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/XjhxK5ek'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.24 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/l7mfa5wosyvn8z7/Anichin.best_Oyen.btthS5.Ep81-95_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/6UmqGkfi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.2 GB'
     
     - quality: '4K'
@@ -207,17 +208,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/d4Em34br'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.01 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/j7MN2mqC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.99 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SzLed6hs'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.5 GB'
     
     - quality: '4K'
@@ -237,17 +238,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/eq8vhkk4wqexusf/Anichin.best_Oyen.btthS5.Ep111-120_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/96CF7nGP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8HUQ3ub9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.07 GB'
     
     - quality: '4K'
@@ -267,17 +268,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/mX23WbWu'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.34 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/znk0sxhh42imdok/Anichin.best_Oyen.btthS5.Ep121-130_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/b8nkuud5h8isi0q/Anichin.best_Oyen.btthS5.Ep121-130_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'
@@ -297,17 +298,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/U2Kmw5G6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.24 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/FVWxsVdU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.23 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tdAiq2AR'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.16 GB'
     
     - quality: '4K'
@@ -327,17 +328,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/LBGXQM42'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.91 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/UGK2tYij'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.73 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/heYZNSNm'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.49 GB'
     
     - quality: '4K'
@@ -357,17 +358,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/CK19HwjS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.99 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/95AovvFS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.72 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Xfgj7XwF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.42 GB'
     
     - quality: '4K'
@@ -387,17 +388,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/FBey7uNK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.92 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/d5QJTQKF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.70 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/wkVJAPBS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.58 GB'
     
     - quality: '4K'
@@ -417,17 +418,17 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://pixeldrain.com/u/aFqRjmiw'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.10 GB'
 
     - quality: '720p'
       link: 'https://pixeldrain.com/u/be7fBaLE'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.00 GB'
 
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SvEKmr9R'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.42 GB'
 
     - quality: '4K'
@@ -447,12 +448,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1c4Uz_depPjjSENtMjQk6R7D1UEcNGGgQ&export=download&authuser=0'
-      button: ' Download'
+      button: 'Google Drive'
       size: '2.04 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1a7BaDvq8lwtj4bu0GxIDjWtvXGW6Gy25&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.96 GB'
 
     - quality: '1080p'
@@ -477,12 +478,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1jUuINbe1fSnSu37IqA4F-MpHlU1Tqtx7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.96 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=16hWR-PZfb8B0779DX6bc6ednmetst-un&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.78 GB'
 
     - quality: '1080p'
@@ -507,12 +508,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1akh4JVOAiOmFuyYYBMbphR1n3vubTBNx&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.04 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1kaPCluyoNis4orhE6hy1aVgiOLMNvs_J&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.96 GB'
 
     - quality: '1080p'

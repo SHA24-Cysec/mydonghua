@@ -40,7 +40,8 @@ sinopsis : 'Seorang pemuda bernama Lei Wujie. Ia adalah murid muda yang berseman
 deskripsi : 'Download Batch Shao Nian Ge Xing Subtitle Indonesia'
 keywords : 'Download Batch Shao Nian Ge Xing Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,17 +51,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1uE3d9zKZXGya6eSIeKGZmmaQ81xUDjdi&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.66 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1t2mCQ5J5ScF9PjMWTuIg1LkYWAh2p3a7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.80 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1JRn-uIpeBOy_ce_iI0rn77x_MxzPS4r6&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.43 GB'
     
     - quality: '1080p'

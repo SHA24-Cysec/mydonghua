@@ -37,7 +37,8 @@ sinopsis : 'Quanzhi Gaoshou (The King’s Avatar) mengisahkan Ye Xiu, seorang pe
 deskripsi : 'Download Batch Quanzhi Gaoshou Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Gaoshou Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/n1lvgs1zff7k5dc/Kuramanime-QZGS-1_12-Mp4360.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '524.25 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/cx7xy4vs0ldhnpb/Kuramanime-QZGS-1_12-Mp4480.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '915.92 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/cnfqapw2tl4nlr3/Kuramanime-QZGS-1_12-Mp4720.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.79 GB'
     
     - quality: '1080p'

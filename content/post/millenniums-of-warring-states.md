@@ -38,7 +38,8 @@ sinopsis : 'Pergolakan besar di daratan Tiongkok kuno saat berbagai negara salin
 deskripsi : 'Download Batch Millenniums of Warring States Subtitle Indonesia'
 keywords : 'Download Batch Millenniums of Warring States Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/DY4djTf'
-      button: 'Download'
+      button: 'Linkbox'
       size: '612.30 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/BRsAfjw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eUw5YPA'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.8 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/0TPhLCU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.28 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/X6vQP4D'
-      button: 'Download'
+      button: 'Linkbox'
       size: '291.1 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ZvUNBxD'
-      button: 'Download'
+      button: 'Linkbox'
       size: '525.6 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eRF0XIq'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.1 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/bx3AaSl'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.77 GB'
     
     - quality: '4K'

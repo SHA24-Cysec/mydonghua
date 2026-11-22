@@ -5453,14 +5453,6 @@ body.search-filter-lock {
 }
 
 /* Tabel scroll indicator: gradient fade hint di kanan saat overflow */
-.panel-neon-inset.overflow-x-auto {
-  background-image:
-    linear-gradient(to right, transparent 85%, rgba(34,211,238,0.12) 100%);
-  background-attachment: local, scroll;
-  background-repeat: no-repeat;
-  background-size: 100% 100%, 3rem 100%;
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -5615,14 +5607,6 @@ body.search-filter-lock {
 .site-footer-social-link {
   width: 44px;
   height: 44px;
-}
-
-.post-info-table-scroll:focus-visible {
-  outline: 3px solid rgba(34, 211, 238, 0.72);
-  outline-offset: 3px;
-  box-shadow:
-    0 0 0 1px rgba(34, 211, 238, 0.18),
-    0 0 20px rgba(34, 211, 238, 0.12);
 }
 
 /* ==========================================================
@@ -8188,9 +8172,12 @@ body .pagination-dock-status,
 
 @media (max-width: 639px) {
 .alert-stack-link {
+    max-width: 100%;
     min-height: 44px;
-    padding: 0.38rem 0.78rem;
-    white-space: nowrap;
+    padding: 0.42rem 0.78rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
     vertical-align: middle;
   }
 }

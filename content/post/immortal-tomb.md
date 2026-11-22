@@ -29,7 +29,8 @@ sinopsis : 'Immortal Tomb mengisahkan dunia kultivasi yang menyimpan rahasia bes
 deskripsi : 'Download Batch Immortal Tomb Subtitle Indonesia'
 keywords : 'Download Batch Immortal Tomb Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/t8ze6Hu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '792.29 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/6KzuDUd'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/OtbSJiK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.96 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/g1dHHbB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.28 GB'
     
     - quality: '4K'
@@ -70,22 +71,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/O0a2L2T'
-      button: 'Download'
+      button: 'Linkbox'
       size: '796.16 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/yOLR3sw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/UlCBJwi'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.95 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/ZdnTWF9'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.57 GB'
     
     - quality: '4K'
@@ -100,22 +101,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/jWAGOou'
-      button: 'Download'
+      button: 'Linkbox'
       size: '646.79 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/jM6qTcT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.09 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/1xgNHQN'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.73 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/LcrUEH4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.99 GB'
     
     - quality: '4K'

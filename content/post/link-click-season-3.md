@@ -60,7 +60,8 @@ sinopsis : 'Lu Guang dan Cheng Xiaoshi, dua agen Time Photo Studio yang bisa mas
 deskripsi : 'Download Batch Link Click Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Link Click Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -71,22 +72,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '372 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '702.20 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.70 GB'
     
     - quality: '1080p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.40 GB'
     
     - quality: '4K'

@@ -32,7 +32,8 @@ sinopsis : 'Perjalanan seorang pemuda bernama Qin Hu, yang awalnya hanya seorang
 deskripsi : 'Download Batch A Portrait of Jianghu Spirit Master Subtitle Indonesia'
 keywords : 'Download Batch A Portrait of Jianghu Spirit Master Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,12 +48,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1rfKq-0RWkAPM1Op8O-QyNPCruvAgNIrd&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.87 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1aX6w6owv_eKwWutBHL4pgB10mOpPf6gV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4 GB'
     
     - quality: '1080p'

@@ -50,26 +50,26 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/p694fjf32xo9eoo/Kuramanime-JRWEST_MOV3-360p-Anichin.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '253 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/d2ffxbz7yqll8aq/Kuramanime-JRWEST_MOV3-480p-Anichin.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '477 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/aqwr5u9sybwdk59/Kuramanime-JRWEST_MOV3-720p-Anichin.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '699 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/j05m6so3qeni042/Kuramanime-JRWEST_MOV3-1080p-Anichin.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '4K'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=j8sNcn7wpx5enTyXlI5zJA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.71 GB'
 ---

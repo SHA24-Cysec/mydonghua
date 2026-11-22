@@ -37,7 +37,8 @@ sinopsis : 'Legend of Dragon Soldier mengikuti kisah Shen Lang, seorang pemuda y
 deskripsi : 'Download Batch Legend of Dragon Soldier Subtitle Indonesia'
 keywords : 'Download Batch Legend of Dragon Soldier Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/RM55O0u'
-      button: 'Download'
+      button: 'Linkbox'
       size: '529.81 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/slpxQlb'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/e0dTA5A'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.97 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/D23QVYQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.2 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/iKgYrTK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '460.21 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7b1VSa3'
-      button: 'Download'
+      button: 'Linkbox'
       size: '871.48 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eIqvXCQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.74 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/UkwpdBt'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.7 GB'
     
     - quality: '4K'
@@ -108,22 +109,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/8FNKceS'
-      button: 'Download'
+      button: 'Linkbox'
       size: '284.32 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/npp0jEU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '550.05 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/hhDQ0YK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.26 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9GepWew'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.89 GB'
     
     - quality: '4K'

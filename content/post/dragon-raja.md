@@ -30,7 +30,8 @@ sinopsis : 'Dragon Raja mengikuti perjalanan Lu Mingfei, seorang remaja yang hid
 deskripsi : 'Download Batch Dragon Raja Subtitle Indonesia'
 keywords : 'Download Batch Dragon Raja Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,27 +42,27 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/ajXS5pU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '698.63 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IltmDEo'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.19 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/inMxPPB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.79 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/yML59iu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.86 GB'
 
     - quality: '1080p (Episode 00, 3, 5, 8)'
       link: 'https://lbx.to/f/Ep2XqG2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '711.81 MB'
     
     - quality: '4K'

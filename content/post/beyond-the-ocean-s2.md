@@ -34,7 +34,8 @@ sinopsis : 'Pangeran Mahkota Jianwen menghadapi pengkhianatan yang mengguncang k
 deskripsi : 'Download Batch Beyond the Ocean S2 Subtitle Indonesia'
 keywords : 'Download Batch Beyond the Ocean S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,12 +50,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/tnkqxynpoaxy17b/Kuramanime-BYTOCN_S2-1_24-Mkv480.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/i960lnm50d1wt6y/Kuramanime-BYTOCN_S2-1_24-Mp4720.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'

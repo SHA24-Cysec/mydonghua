@@ -41,7 +41,8 @@ sinopsis : 'Di dunia fantasi bernama Kontinen Douluo, setiap individu dilahirkan
 deskripsi : 'Download Batch Soul Land Subtitle Indonesia'
 keywords : 'Download Batch Soul Land Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,12 +58,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1xGtgyTZ1pUXJo38gJQ7UpXWeNFPnwGCf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/36937558'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.83 GB'
     
     - quality: '1080p'
@@ -87,12 +88,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1QSSSRxcrgQJ3Muuw7-xO519ImOmYFlXA&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: 'Tidak diketahui'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=127tZVdnYE_641OX_atpdNNvTL2TZ3W0X&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.42 GB'
     
     - quality: '1080p'
@@ -112,22 +113,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1NKGYJzFx6uCB0_KejcKlStPO5l2q02HY&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '685.18 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1eyn63eo4EXIufLYFGccy68MbYOlFHGok&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1fnFDTCBo-sN4MyPsT-e8M_aFbYDJdFVc&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.68 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/36937540'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.24 GB'
     
     - quality: '4K'
@@ -152,12 +153,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1gXwJVUMNiWaqmstR-zSIHgx8quZzeAog&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.49 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1pXy7BR01HaY9JSUuiXXWgx0Mbn_czLe1&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.12 GB'
     
     - quality: '4K'
@@ -172,7 +173,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1b6kaQ3N9dk_WkE1qc1tvInZENFEBl2Ac&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '631.20 MB'
     
     - quality: '480p'
@@ -182,7 +183,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1ERdiGsVv2aLgmZFkn7oG-zelc2H9z99s&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.66 GB'
     
     - quality: '1080p'
@@ -202,17 +203,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1-NpBPY3FYnV0OsVbYUagfzA0XxCPM2t-&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '727.86 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=17jNf7tthW7uwn1YsoD2SLaqnwbDwWL3O&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.04 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1GVW_Ux6cE8l1HGuXw_9DQYyqlYHv1gyH&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.67 GB'
     
     - quality: '1080p'
@@ -232,22 +233,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1CbWI9KEObgHU8wwq0GBUT_OMpbTKIze7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.88 GB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/oetk6zaned2s0h3/AnichinAsia-SL_S2_91-110_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.25 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=16R6ttQBnV43KFZuN7MnMJtpwPJQCiPEo&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.82 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1neA6qiD3LlBS20PHCzgKOd5EQLzEB8vV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '7.71 GB'
     
     - quality: '4K'
@@ -262,22 +263,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1ChljyazLrqR_57iLLt6gvL8C-sbKhRB6&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.57 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1qgbmeWdZzmWp9kDI0EA5DxQl1-5GpZrd&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.51 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fVnUiYQU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.71 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1JPiCoh-8Usw3AQC8n8DVFmXZ8NbZVHOk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.71 GB'
     
     - quality: '4K'
@@ -292,22 +293,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1huV2Lq2qhBmIKPzY3jR4vz9HFHeq9Y53&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.52 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51001599'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.69 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1WobQT88_QlL-1dd3Gr0flJ6mxlPLzVv7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '8.44 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1F4svoTTvrRic5FmEY_6rET5InyQ2G26i&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '11.86 GB'
     
     - quality: '4K'
@@ -322,22 +323,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/xh9BkawD#lmBvUoJHxewf2l_kGEdTAcTjJqOz1we2ARoDMNQZbLc'
-      button: 'Download'
+      button: 'MEGA'
       size: '3.06 GB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/t1sU2BAQ#-IoH7MJeoh6mmbL0_23HXGz1EK6b6ZDbBunb9kFxlW0'
-      button: 'Download'
+      button: 'MEGA'
       size: '5.50 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/xptETZhI#7pBMuKF8VN8BSUuORaCld_PQkkckvN5SP-SQDAsJMck'
-      button: 'Download'
+      button: 'MEGA'
       size: '8.46 GB'
     
     - quality: '1080p'
       link: 'https://mega.nz/file/hwsljQDC#ejQJWvJiWWJc-1PZvKUJmwt9jmf7TgFaAoCZ58knOco'
-      button: 'Download'
+      button: 'MEGA'
       size: '11.89 GB'
     
     - quality: '4K'
@@ -352,22 +353,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/yxMFVZxJ#1a1_aVQDHI0kcsXBRqCIrdxW2GbjdF1IJiO-msL00K8'
-      button: 'Download'
+      button: 'MEGA'
       size: '1.63 GB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/280gGIzA#AKh0yddbqZCPyZPGuoXsgf0Xb2jR_NeLnW1ITBiUemY'
-      button: 'Download'
+      button: 'MEGA'
       size: '3.16 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/zldE0bzZ#DjeLdGFdKI7jAiWUbqB2y0yRC2wmb7oBdISByQpYvMk'
-      button: 'Download'
+      button: 'MEGA'
       size: '6.08 GB'
     
     - quality: '1080p'
       link: 'https://mega.nz/file/G99EAIZR#aB69BvlCLNX06FGso_Zl5SGYE1xnAGk2W0jrag9QZ50'
-      button: 'Download'
+      button: 'MEGA'
       size: '10.02 GB'
     
     - quality: '4K'
@@ -382,17 +383,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=RX9au7d3szeSp9kPfO5q8Q'
-      button: 'Download'
+      button: 'TeraBox'
       size: '706.0 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=RX9au7d3szeSp9kPfO5q8Q'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=RX9au7d3szeSp9kPfO5q8Q'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.71 GB'
     
     - quality: '1080p'
@@ -412,22 +413,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/GCRQ1DBD#dpqhAKfYrfIAG5aWXvj_PnVmH3jS3AREPBZCTrsjw08'
-      button: 'Download'
+      button: 'MEGA'
       size: '763.9 MB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/ibhHiaTT#QO3-qKXD8TQBn2UvKsZBjdjtRbpa_4UNkutQc_hYV2E'
-      button: 'Download'
+      button: 'MEGA'
       size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/TL5TzYyS#96bGzDVfcigkndhf0RugJQmvmhmI4y395BYgtTAmJEQ'
-      button: 'Download'
+      button: 'MEGA'
       size: '2.90 GB'
     
     - quality: '1080p'
       link: 'https://mega.nz/file/rOJUACrR#-DO2JHvrtl9iKqyijdSVn6mjJD5OlH7zBcdhRyq9ag4'
-      button: 'Download'
+      button: 'MEGA'
       size: '4.29 GB'
     
     - quality: '4K'
@@ -442,22 +443,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/EKxqHoS'
-      button: 'Download'
+      button: 'Linkbox'
       size: '841.25 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/AOGCiyD'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.55 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/2LNb5G4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.10 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/KhJYJaS'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.52 GB'
     
     - quality: '4K'
@@ -472,22 +473,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/XagGhKz'
-      button: 'Download'
+      button: 'Linkbox'
       size: '700.26 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/LP5VsZG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.36 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/hpYkVTc'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.68 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/XaF8G8C'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.95 GB'
     
     - quality: '4K'
@@ -502,22 +503,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/tKg1AZra#WLIJWk9ilEu5YctBD0QFyfe5Ws7uJj9OsK05KBBj2OM'
-      button: 'Download'
+      button: 'MEGA'
       size: '770.2 MB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/FDJXzBQa#egZC5g9ZBgWqphiBpCrsc2ZbrwYLjM1NaqQwn392fT0'
-      button: 'Download'
+      button: 'MEGA'
       size: '1.40 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/XaPNXrU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.13 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/DOVGDSM'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.62 GB'
     
     - quality: '4K'
@@ -532,22 +533,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/SlAM59a'
-      button: 'Download'
+      button: 'Linkbox'
       size: '289.04 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/02fai5p'
-      button: 'Download'
+      button: 'Linkbox'
       size: '543.61 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/kCy26gm'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.22 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/yWAuAks'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.87 GB'
     
     - quality: '4K'
@@ -562,22 +563,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/AlreWOJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '699.13 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/RKyhbrG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.32 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/TUypUGz'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.06 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/rhAeiAG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.79 GB'
     
     - quality: '4K'

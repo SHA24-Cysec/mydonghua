@@ -37,7 +37,8 @@ sinopsis : 'Xia Ling, seorang gadis biasa yang tiba-tiba terjebak di dunia miste
 deskripsi : 'Download Batch Rakshasa Street Subtitle Indonesia'
 keywords : 'Download Batch Rakshasa Street Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,12 +53,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ZXEJYkuRWeV057w5Z5rH5bHEqPXyw5DR&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.50 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1PPaFwEnWVSdepd8KiR2HLpnAoN5Yzd0E&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.38 GB'
     
     - quality: '1080p'

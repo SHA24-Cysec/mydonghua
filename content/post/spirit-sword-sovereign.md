@@ -40,7 +40,8 @@ sinopsis : 'Chu Xingyun, seorang jenius kultivasi yang dikhianati dan dibunuh di
 deskripsi : 'Download Batch Spirit Sword Sovereign Subtitle Indonesia'
 keywords : 'Download Batch Spirit Sword Sovereign Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1E0o_L4Mcq4VOAMoUefdJyhTpBHS08cWO&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '889.45 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=106p-jftsHDP7wW7RRMX6Q3D1E2xVAi66&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1WQoKHTCvaBdOOy4pVsHj9awz8Yd1XniS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1p39LDwjBb7n5MBZXLRVxj01QvDomK_Ps&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.11 GB'
     
     - quality: '4K'

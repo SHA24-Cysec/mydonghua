@@ -60,74 +60,45 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- Desktop: Table view -->
-                        <div class="post-info-table-scroll hidden sm:block panel-neon-inset overflow-x-auto w-full mx-auto max-w-full select-none mt-4 shadow-neon-cyan-sm" role="region" tabindex="0" aria-label="Tabel informasi donghua. Geser horizontal untuk melihat semua kolom.">
-                            <table class="w-full mx-auto text-sm md:text-base">
-                                <thead>
-                                    <tr class="bg-linear-to-r from-cyan-600/30 via-blue-600/30 to-purple-600/30 text-cyan-300 font-extrabold border-b border-cyan-500/40">
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-video text-cyan-400"></i>Studio</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-flag text-pink-400"></i>Season</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-clock text-amber-400"></i>Durasi</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-film text-purple-400"></i>Episode</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-fire text-red-400"></i>Release</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-bookmark text-emerald-400"></i>Type</span></th>
-                                        <th class="p-3.5 border-r border-cyan-500/20"><span class="flex items-center justify-center gap-2"><i class="fa-solid fa-chart-simple text-sky-400"></i>Status</span></th>
-                                        <th class="p-3.5"><span class="flex w-max items-center justify-center gap-2"><i class="fa-solid fa-user text-indigo-400"></i>Sub By</span></th>
-                                    </tr>
-                                </thead>
-                                <tbody class="text-center font-medium text-slate-200">
-                                    <tr class="hover:bg-cyan-500/10 transition-colors">
-                                        <td class="p-3.5 border-r border-slate-800">{{ with .Params.studio }}{{ delimit . ", " | title }}{{ else }}Belum diketahui{{ end }}</td>
-                                        <td class="p-3.5 border-r border-slate-800">{{ .Params.season | default "Belum diketahui" }}</td>
-                                        <td class="p-3.5 border-r border-slate-800">{{ .Params.durasi }}</td>
-                                        <td class="p-3.5 border-r border-slate-800 text-cyan-400 font-bold">{{ .Params.episode }}</td>
-                                        <td class="p-3.5 border-r border-slate-800">{{ .Params.release }}</td>
-                                        <td class="p-3.5 border-r border-slate-800"><span class="bg-purple-500/20 text-purple-300 px-2.5 py-1 rounded-md border border-purple-500/30 text-xs font-bold">{{ .Params.type }}</span></td>
-                                        <td class="p-3.5 border-r border-slate-800"><span class="bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-md border border-emerald-500/30 text-xs font-bold">{{ .Params.status }}</span></td>
-                                        <td class="p-3.5">{{ .Params.sub }}</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <!-- Mobile: Card view -->
-                        <div class="sm:hidden panel-neon-inset mt-4 shadow-neon-cyan-sm overflow-hidden">
+                        <!-- Info donghua: grid label dan nilai, menyesuaikan lebar tanpa gulir horizontal -->
+                        <div class="panel-neon-inset mt-4 w-full max-w-full overflow-hidden shadow-neon-cyan-sm" aria-label="Info donghua">
                             <div class="bg-linear-to-r from-cyan-600/30 via-blue-600/30 to-purple-600/30 text-cyan-300 font-extrabold text-center p-3 border-b border-cyan-500/40">
-                                <i class="fa-solid fa-circle-info text-cyan-400"></i> Info Donghua
+                                <i class="fa-solid fa-circle-info text-cyan-400" aria-hidden="true"></i> Info Donghua
                             </div>
-                            <div class="divide-y divide-slate-800/60">
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-cyan-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-video"></i>Studio</span>
-                                    <span class="text-slate-200 text-sm font-medium truncate">{{ with .Params.studio }}{{ delimit . ", " | title }}{{ else }}Belum diketahui{{ end }}</span>
+                            <dl class="grid grid-cols-1 gap-2.5 p-3 min-[480px]:grid-cols-2 md:grid-cols-4 md:p-4">
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-cyan-400"><i class="fa-solid fa-video" aria-hidden="true"></i>Studio</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words">{{ with .Params.studio }}{{ delimit . ", " | title }}{{ else }}Belum diketahui{{ end }}</dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-pink-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-flag"></i>Season</span>
-                                    <span class="text-slate-200 text-sm font-medium truncate">{{ .Params.season | default "Belum diketahui" }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-pink-400"><i class="fa-solid fa-flag" aria-hidden="true"></i>Season</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words">{{ .Params.season | default "Belum diketahui" }}</dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-amber-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-clock"></i>Durasi</span>
-                                    <span class="text-slate-200 text-sm font-medium truncate">{{ .Params.durasi }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-amber-400"><i class="fa-solid fa-clock" aria-hidden="true"></i>Durasi</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words">{{ .Params.durasi | default "Belum diketahui" }}</dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-purple-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-film"></i>Episode</span>
-                                    <span class="text-cyan-400 text-sm font-bold truncate">{{ .Params.episode }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-purple-400"><i class="fa-solid fa-film" aria-hidden="true"></i>Episode</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-bold text-cyan-400 break-words">{{ .Params.episode | default "Belum diketahui" }}</dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-red-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-fire"></i>Release</span>
-                                    <span class="text-slate-200 text-sm font-medium truncate">{{ .Params.release }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-red-400"><i class="fa-solid fa-fire" aria-hidden="true"></i>Release</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words">{{ .Params.release | default "Belum diketahui" }}</dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-emerald-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-bookmark"></i>Type</span>
-                                    <span class="bg-purple-500/20 text-purple-300 px-2.5 py-1 rounded-md border border-purple-500/30 text-xs font-bold truncate">{{ .Params.type }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-emerald-400"><i class="fa-solid fa-bookmark" aria-hidden="true"></i>Type</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words"><span class="inline-flex items-center justify-center whitespace-nowrap rounded-md border border-purple-500/30 bg-purple-500/20 px-2.5 py-1 text-xs font-bold text-purple-300">{{ .Params.type | default "Belum diketahui" }}</span></dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-sky-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-chart-simple"></i>Status</span>
-                                    <span class="bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-md border border-emerald-500/30 text-xs font-bold truncate">{{ .Params.status }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-sky-400"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i>Status</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words"><span class="inline-flex items-center justify-center whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/20 px-2.5 py-1 text-xs font-bold text-emerald-300">{{ .Params.status | default "Belum diketahui" }}</span></dd>
                                 </div>
-                                <div class="flex items-center gap-3 px-4 py-3">
-                                    <span class="text-indigo-400 text-sm font-bold min-w-18 shrink-0 flex items-center gap-2"><i class="fa-solid fa-user"></i>Sub By</span>
-                                    <span class="text-slate-200 text-sm font-medium">{{ .Params.sub }}</span>
+                                <div class="flex min-w-0 items-center gap-3 rounded-xl border border-cyan-500/15 bg-slate-950/40 px-3.5 py-2 min-[480px]:flex-col min-[480px]:items-start min-[480px]:gap-1.5 min-[480px]:py-2.5">
+                                    <dt class="inline-flex w-[6rem] shrink-0 items-center gap-2 text-[0.7rem] font-bold uppercase tracking-wider min-[480px]:w-auto text-indigo-400"><i class="fa-solid fa-user" aria-hidden="true"></i>Sub By</dt>
+                                    <dd class="min-w-0 text-left text-sm leading-snug font-semibold text-slate-100 break-words">{{ .Params.sub | default "Belum diketahui" }}</dd>
                                 </div>
-                            </div>
+                            </dl>
                         </div>
                         {{ partial "season" . }}
                         {{ partial "download-batch" . }}

@@ -31,7 +31,8 @@ sinopsis : 'The Young Brewmaster’s Adventure Baili Dongjun, seorang pemuda cer
 deskripsi : "Download Batch The Young Brewmaster's Adventure Subtitle Indonesia"
 keywords : "Download Batch The Young Brewmaster's Adventure Subtitle Indonesia"
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/c1z2KWK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '547.11 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7GDOFS0'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/0ERUQLn'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.99 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/mZ2lHNQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.15 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/ZCBOsh0'
-      button: 'Download'
+      button: 'Linkbox'
       size: '564.74 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/aPf8MIG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/6ig1DFT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.46 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/QekhnyP'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.73 GB'
     
     - quality: '4K'

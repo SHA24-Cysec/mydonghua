@@ -41,7 +41,8 @@ sinopsis : '"Soul Land Movie: The Battle of Two Gods" adalah klimaks epik dari s
 deskripsi : 'Download Batch Soul Land Movie Battle of the Gods Subtitle Indonesia'
 keywords : 'Download Batch Soul Land Movie Battle of the Gods Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,26 +52,26 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/z4nsq3975nqif60/%255BAnichin.top%255D%255BSoul_Land_Movie_-_Battle_of_The_Gods%255D.%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '519 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5lmau9sgskc0td4/%255BAnichin.top%255D%255BSoul_Land_Movie_-_Battle_of_The_Gods%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/m2ldqm9wyciww1e/%255BAnichin.top%255D%255BSoul_Land_Movie_-_Battle_of_The_Gods%255D.%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/100296836'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.19 GB'
     
     - quality: '4K'
       link: 'https://www.4funbox.com/indonesian/sharing/link?surl=fsVTd_KAcfOnU7WiLxW81g'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.6 GB'
 ---

@@ -38,7 +38,8 @@ sinopsis : 'Musim keempat ini bercerita tentang Xiao Se, pemuda yang lama menyem
 deskripsi : 'Download Batch Shao Nian Ge Xing Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Shao Nian Ge Xing Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -63,7 +64,7 @@ downloadGroups:
     
     - quality: "1080p"
       link: "https://drive.usercontent.google.com/download?id=1-vBqKMHfFfroeG2Tj-aDlYavJ3wfIrYr&export=download&authuser=0"
-      button: "Download"
+      button: "Google Drive"
       size: "11 GB"
     
     - quality: "4K"

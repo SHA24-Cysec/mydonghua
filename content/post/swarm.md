@@ -30,7 +30,8 @@ sinopsis : 'Donghua fiksi ilmiah berlatar di Kota Baiyang, Provinsi Hebei, Tiong
 deskripsi : 'Download Batch Swarm Subtitle Indonesia'
 keywords : 'Download Batch Swarm Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/0KZj2ch'
-      button: 'Download'
+      button: 'Linkbox'
       size: '724.99 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/r3vfhC3'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.30 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/ztkhkue'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.42 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/SRNZFGQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.94 GB'
     
     - quality: '4K'

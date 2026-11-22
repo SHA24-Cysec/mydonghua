@@ -31,7 +31,8 @@ sinopsis : 'Cerita berfokus pada seorang pemuda bernama Jin, seorang pejuang ber
 deskripsi : 'Download Batch The Fate of Arad Subtitle Indonesia'
 keywords : 'Download Batch The Fate of Arad Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,7 +42,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1qpiHsH90ylNhVcfRPYUIQyR16N8kgBnc&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '541.46 MB'
     
     - quality: '480p'
@@ -51,7 +52,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1km_DyHktCBJJLX02ed1_V3UDzFE6yk64&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.01 GB'
     
     - quality: '1080p'

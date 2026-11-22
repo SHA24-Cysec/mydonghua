@@ -29,7 +29,8 @@ sinopsis : 'World of Immortals Xiao Chen, seorang pemuda yang secara tak terduga
 deskripsi : 'Download Batch World of Immortal Subtitle Indonesia'
 keywords : 'Download Batch World of Immortal Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,7 +40,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1GJGcOgxcTtxp2-hwI2kNDpYiFY1Abzq5&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3 GB'
     
     - quality: '480p'

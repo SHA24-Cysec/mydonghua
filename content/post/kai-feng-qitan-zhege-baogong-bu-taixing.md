@@ -31,7 +31,8 @@ sinopsis : 'Kehidupan sehari-hari Bao Zheng (Baogong), seorang hakim terkenal da
 deskripsi : 'Download Batch Kai Feng Qitan Zhege Baogong Bu Taixing Subtitle Indonesia'
 keywords : 'Download Batch Kai Feng Qitan Zhege Baogong Bu Taixing Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,17 +43,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1KZgSuy0OpVS6cX7-pM8nWnxmXTZ0RtcJ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '275.43 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1Kw0fZO2Z1H33Ecq5SMT4LI64fb0bfUhA&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '443.38 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1ysaTkCyuoyStCoQVQMgh7n9apd_EquU6&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '633.22 MB'
     
     - quality: '1080p'

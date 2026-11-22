@@ -29,7 +29,8 @@ sinopsis : 'Meng Chuan adalah seorang pemuda jenius dari Kota Dongning yang berc
 deskripsi : 'Download Batch Azure Legacy Subtitle Indonesia'
 keywords : 'Download Batch Azure Legacy Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,17 +46,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/yQSVQSPc'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.68 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/zd6jmvgj'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.62 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/wM6qzBaj'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.91 GB'
     
     - quality: '4K'
@@ -75,17 +76,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/QDPnijkb'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.09 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/MPqaJv9S'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.89 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/81389eUY'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.4 GB'
     
     - quality: '4K'
@@ -105,17 +106,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/3FVqDmvt'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.94 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qTGPpvUq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.68 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LwiBvghE'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.1 GB'
     
     - quality: '4K'
@@ -135,17 +136,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tsQqNqMZ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.31 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/rEhw1PaH'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.51 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hnNXvzVm'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.21 GB'
     
     - quality: '4K'

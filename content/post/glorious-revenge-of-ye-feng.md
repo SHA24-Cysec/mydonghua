@@ -43,7 +43,8 @@ sinopsis : 'Ye Feng tinggal selangkah lagi menembus Alam Tertinggi ketika kawan 
 deskripsi : 'Download Batch Glorious Revenge of Ye Feng Subtitle Indonesia'
 keywords : 'Download Batch Glorious Revenge of Ye Feng Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -59,17 +60,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/4485cn8hn4uf1lx/Anichin.best+Glo.Rev.YeFeng.Ep1-45_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.24 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/u1prrlppbf1fkio/Anichin.best+Glo.Rev.YeFeng.Ep1-45_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.99 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/t37xcj7n95ulqd6/Anichin.best+Glo.Rev.YeFeng.Ep1-45_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.09 GB'
     
     - quality: '4K'

@@ -34,7 +34,8 @@ sinopsis : 'Tujuh tahun lalu Chu Yunfei dan keluarganya dikhianati lalu dibuang 
 deskripsi : 'Download Batch The Emperor of Myriad Realms Subtitle Indonesia'
 keywords : 'Download Batch The Emperor of Myriad Realms Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,19 +46,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/6tcp5HY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '615.30 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/Remobta'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.14 GB'
     - quality: '720p'
       link: 'https://lbx.to/f/T7RGfsK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.48 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/TEz1DX4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.13 GB'
     - quality: '4K'
       link: ''
@@ -71,19 +72,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/cNz7cuc'
-      button: 'Download'
+      button: 'Linkbox'
       size: '488.23 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/ClBKI4u'
-      button: 'Download'
+      button: 'Linkbox'
       size: '913.85 MB'
     - quality: '720p'
       link: 'https://lbx.to/f/4zvTJ2N'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.27 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/8I7yUHM'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.15 GB'
     - quality: '4K'
       link: ''

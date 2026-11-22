@@ -39,7 +39,8 @@ sinopsis : 'Jiang Hao Yi, seorang siswa SMA biasa yang tidak suka menarik perhat
 deskripsi : 'Download Batch Cupids Chocolates S2 Subtitle Indonesia'
 keywords : 'Download Batch Cupids Chocolates S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,12 +55,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1PriY3eLn-U08XVjC8b4TmC84h3BIgP1Y&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=19Zpi7020kYSQ54fqk0VF_GgbxCArvfNk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.53 GB'
     
     - quality: '1080p'

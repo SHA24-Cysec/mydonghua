@@ -38,7 +38,8 @@ sinopsis : 'Setelah melewati berbagai ujian berat, Chen Changsheng melanjutkan p
 deskripsi : 'Download Batch Ze Tian Ji Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Ze Tian Ji Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,12 +54,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1izRkCypojUBXwjaDrdZ1f2VNKEIMP-jV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '663 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1w_xuO-vI9-1DHj9xbQuTb9wUr90k8lzf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.26 GB'
     
     - quality: '1080p'

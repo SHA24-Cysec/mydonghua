@@ -31,7 +31,8 @@ sinopsis : 'Di dunia kultivasi yang penuh persaingan, Bai Chen, seorang pemuda j
 deskripsi : 'Download Batch Sage Ancestor Subtitle Indonesia'
 keywords : 'Download Batch Sage Ancestor Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -46,17 +47,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/7jgcjcxeida4ro4/Anichin.best_Sage.Anc.Ep1-26_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/00tcf431v4oel72/Anichin.best_Sage.Anc.Ep1-26_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/o46g7e11is4029a/Anichin.best_Sage.Anc.Ep1-26_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5 GB'
     
     - quality: '4K'

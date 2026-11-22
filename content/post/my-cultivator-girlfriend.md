@@ -34,7 +34,8 @@ sinopsis : 'Tentang kehidupan seorang pemuda bernama Ma Yingxiong, yang awalnya 
 deskripsi : 'Download Batch My Cultivator Girlfriend Subtitle Indonesia'
 keywords : 'Download Batch My Cultivator Girlfriend Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,12 +51,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1TRBpssx0kUx6NOs4xIwHq-23DeWDTHur&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '900.41 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1wWlKRyFVBVfUvPloWv1tgDe0cWRUpji4&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.34 GB'
     
     - quality: '1080p'

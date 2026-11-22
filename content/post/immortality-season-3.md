@@ -40,7 +40,8 @@ sinopsis : 'Musim ketiga Immortality melanjutkan kisah Fang Han, seorang pemuda 
 deskripsi : 'Download Batch Immortality Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Immortality Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,17 +57,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/jrK7dG6Z'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.97 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DKkjgG7w'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.62 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tZSCRooq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.08 GB'
     
     - quality: '4K'

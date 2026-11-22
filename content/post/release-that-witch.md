@@ -37,7 +37,8 @@ sinopsis : 'Release That Witch menceritakan seorang pria modern yang tiba-tiba t
 deskripsi : 'Download Batch Release That Witch Subtitle Indonesia'
 keywords : 'Download Batch Release That Witch Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/111569029'
-      button: 'Download'
+      button: 'AceFile'
       size: '293.17 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/111569030'
-      button: 'Download'
+      button: 'AceFile'
       size: '757.59 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/111569031'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.26 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/111569032'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.18 GB'
     
     - quality: '4K'

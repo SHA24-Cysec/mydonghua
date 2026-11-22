@@ -33,7 +33,8 @@ sinopsis : 'Killer Seven Season 3 melanjutkan kisah petualangan Wu Liuqi (Seven)
 deskripsi : 'Download Batch Killer Seven Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Killer Seven Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,17 +44,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://mega.nz/file/Ws00DLgR#kAO44mf1WXX6Mv0TkMAOXnww3ok0KqNOpZYwfxOyUXA'
-      button: 'Download'
+      button: 'MEGA'
       size: '527.7 MB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/Gp0SjDoL#lUYvF5J4drBXRd3ogU-DOwRkCkGxWBJO1bZDUw90wIc'
-      button: 'Download'
+      button: 'MEGA'
       size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/W592ybyT#Zw2OgsYFKph4KqKuz1d1dLrOkwh1NNkWhorGXEhFiNg'
-      button: 'Download'
+      button: 'MEGA'
       size: '1.91 GB'
     
     - quality: '1080p'

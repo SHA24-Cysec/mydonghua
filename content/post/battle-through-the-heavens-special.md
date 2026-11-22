@@ -55,12 +55,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1CWkVxnz9GzLeooLvpHqfVMIoClgcORDN&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '219.44 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/5a0xuptreqz6rhu/Battle_Through_the_Heavens_Special_720P.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '363.90 MB'
     
     - quality: '1080p'

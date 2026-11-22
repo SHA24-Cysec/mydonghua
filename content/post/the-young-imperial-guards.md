@@ -41,7 +41,8 @@ sinopsis : 'Di era awal Dinasti Ming, Kaisar Zhu Yuanzhang membentuk pasukan Jin
 deskripsi : 'Download Batch The Young Imperial Guards Subtitle Indonesia'
 keywords : 'Download Batch The Young Imperial Guards Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,12 +57,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/d1bv8c5n5dwgpvs/Anichin.best_The.You.Impe.Gua.S1.Ep1-13_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '926 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/l0bahrvbpoqult8/Anichin.best_The.You.Impe.Gua.S1.Ep1-13_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'

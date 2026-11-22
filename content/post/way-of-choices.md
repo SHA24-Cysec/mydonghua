@@ -44,7 +44,8 @@ sinopsis : 'Di dunia tempat manusia, iblis, dan kaum siluman hidup berdampingan 
 deskripsi : 'Download Batch Way of Choices Subtitle Indonesia'
 keywords : 'Download Batch Way of Choices Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -60,17 +61,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/85i4om9n9ps7t41/Anichin.best+Wa.Choi.Ep1-20_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.62 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/60op5nt3fqjjqmw/Anichin.best_Wa.Choi.Ep1-20_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5.14 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/o5a16qj4b74hehu/Anichin.best+Wa.Choi.Ep1-20_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.08 GB'
     
     - quality: '4K'

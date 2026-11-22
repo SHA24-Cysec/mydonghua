@@ -45,7 +45,8 @@ sinopsis : 'Delapan tahun menemani penggemarnya, kisah Qin Yu mencapai babak pen
 deskripsi : 'Download Batch Stellar Transformation Final Season Subtitle Indonesia'
 keywords : 'Download Batch Stellar Transformation Final Season Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -61,17 +62,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/3EB4whbk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.01 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Y8KyLp7N'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.51 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/CK2ZUQNT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.30 GB'
     
     - quality: '4K'

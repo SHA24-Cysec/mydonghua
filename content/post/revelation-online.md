@@ -40,7 +40,8 @@ sinopsis : 'Revelation Online adalah donghua fantasi epik yang diadaptasi dari g
 deskripsi : 'Download Batch Revelation Online Subtitle Indonesia'
 keywords : 'Download Batch Revelation Online Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,17 +51,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1ivnIeX0OFa9oKaLEWT3WwNr5Kh5jGzFz&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '883 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1PYcDBZW8-GMcWGRLXu2nsrzbF6-OOEMu&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.77 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1fPKX4_Blip4uWsqRezELAOdNhKpvYeqG&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.86 GB'
     
     - quality: '1080p'

@@ -60,7 +60,8 @@ sinopsis : ''
 deskripsi : 'Download Batch {{ replace .File.ContentBaseName "-" " " | title }} Subtitle Indonesia'
 keywords : 'Download Batch {{ replace .File.ContentBaseName "-" " " | title }} Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -71,26 +72,26 @@ downloadGroups:
     
     - quality: '360p'
       link: ''
-      button: ''
+      button: 'Belum Tersedia'
       size: ''
     
     - quality: '480p'
       link: ''
-      button: ''
+      button: 'Belum Tersedia'
       size: ''
     
     - quality: '720p'
       link: ''
-      button: ''
+      button: 'Belum Tersedia'
       size: ''
     
     - quality: '1080p'
       link: ''
-      button: ''
+      button: 'Belum Tersedia'
       size: ''
     
     - quality: '4K'
       link: ''
-      button: ''
+      button: 'Belum Tersedia'
       size: ''
 ---

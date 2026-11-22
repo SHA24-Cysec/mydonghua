@@ -41,7 +41,8 @@ sinopsis : '"Tales of Demons and Gods" "Nie Li", seorang ahli spiritual yang di 
 deskripsi : 'Download Batch Tales of Demons and Gods Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -61,7 +62,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/7WELcGgQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.51 GB'
     
     - quality: '1080p'

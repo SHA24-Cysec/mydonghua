@@ -32,7 +32,8 @@ sinopsis : 'Qian Yunxi, putri sulung Perdana Menteri berebut takdir ketika pih
 deskripsi : 'Download Batch Tong Ling Fei Subtitle Indonesia'
 keywords : 'Download Batch Tong Ling Fei Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,7 +53,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/WLgkNCLW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.84 GB'
     
     - quality: '1080p'

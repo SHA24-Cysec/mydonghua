@@ -41,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/85LwRnn'
-      button: 'Download'
+      button: 'Linkbox'
       size: '484.20 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/vNJVl7O'
-      button: 'Download'
+      button: 'Linkbox'
       size: '895.52 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/wephgY4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.65 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/7leSLs4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.55 GB'
     
     - quality: '4K'
@@ -71,22 +71,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/anF7sKb'
-      button: 'Download'
+      button: 'Linkbox'
       size: '467.88 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Aucnr3r'
-      button: 'Download'
+      button: 'Linkbox'
       size: '901.79 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eeZUKsC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.77 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/BuplrgC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.82 GB'
     
     - quality: '4K'
@@ -101,22 +101,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/s0xbenv'
-      button: 'Download'
+      button: 'Linkbox'
       size: '185.55 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/k7ICV2E'
-      button: 'Download'
+      button: 'Linkbox'
       size: '340.37 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/mJecGXX'
-      button: 'Download'
+      button: 'Linkbox'
       size: '801.64 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/MuusBO7'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.27 GB'
     
     - quality: '4K'

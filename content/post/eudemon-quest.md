@@ -32,7 +32,8 @@ sinopsis : 'Di dunia di mana roh penjaga disebut Eudemon menjadi sumber kekuatan
 deskripsi : 'Download Batch Eudemon Quest Subtitle Indonesia'
 keywords : 'Download Batch Eudemon Quest Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,12 +49,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/30883692/huan-jie-wang-480p-rar'
-      button: 'Download'
+      button: 'AceFile'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Rsd6LrFoXxYfh9gtrgA2njIxS9vyLO28&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.66 GB'
     
     - quality: '1080p'

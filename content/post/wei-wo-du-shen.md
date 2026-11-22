@@ -36,7 +36,8 @@ sinopsis : 'Seorang pemuda hidup di dunia pertarungan dan kekuatan spiritual, di
 deskripsi : 'Download Batch Wei Wo Du Shen Subtitle Indonesia'
 keywords : 'Download Batch Wei Wo Du Shen Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/42277979'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.36 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/42277981'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.06 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/42277983'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.07 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/42277984'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.18 GB'
     
     - quality: '4K'
@@ -77,22 +78,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/51002673'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.57 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51002577'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.64 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51002581'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.54 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/51002585'
-      button: 'Download'
+      button: 'AceFile'
       size: '7.12 GB'
     
     - quality: '4K'

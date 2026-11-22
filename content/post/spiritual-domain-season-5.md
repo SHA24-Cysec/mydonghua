@@ -36,7 +36,8 @@ sinopsis : 'Season ke-5 dari Donghua Spiritual Domain.'
 deskripsi : 'Download Batch Spiritual Domain Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Spiritual Domain Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -46,17 +47,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1w5udu5Nqcz-q8F2rWq8-VsaMxPLUY93m&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '476.80 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1hP5YblMX6revAk4C2KJpKW2ib9NoIx39&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '714.47 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1TQiNpJzJ00W4QsW-gHsz75ZWAylqjvBB&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '989.80 MB'
     
     - quality: '1080p'

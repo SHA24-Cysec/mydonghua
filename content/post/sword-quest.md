@@ -29,7 +29,8 @@ sinopsis : 'Sword Quest Ling Feng, seorang pemuda berbakat yang berasal dari kel
 deskripsi : 'Download Batch Sword Quest Subtitle Indonesia'
 keywords : 'Download Batch Sword Quest Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=G6gxcles2yy6vJ3jGzPVag'
-      button: 'Download'
+      button: 'TeraBox'
       size: '544.8 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=G6gxcles2yy6vJ3jGzPVag'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=G6gxcles2yy6vJ3jGzPVag'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=G6gxcles2yy6vJ3jGzPVag'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.19 GB'
     
     - quality: '4K'

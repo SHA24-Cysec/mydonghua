@@ -39,7 +39,8 @@ sinopsis : 'Spiritual Domain Qin Lie, seorang pemuda yang awalnya tampak biasa n
 deskripsi : 'Download Batch Spiritual Domain Subtitle Indonesia'
 keywords : 'Download Batch Spiritual Domain Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,12 +56,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1KxQZesxqhcYEVKE6MfshPXHxR2yswt0f&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '536.68 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1cYwz8X9CfTY_W4z39ThFqx_gfktcEFtX&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '752.83 MB'
     
     - quality: '1080p'

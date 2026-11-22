@@ -41,7 +41,8 @@ sinopsis : '"Wu Dong Qian Kun Season 2" melanjutkan perjalanan Lin Dong dalam du
 deskripsi : 'Download Batch Wu Dong Qian Kun Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Wu Dong Qian Kun Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/dfeayt2f813bhrd/Anichin-WUDONGS2_1-12_360p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.05 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1cGs53V2rxoO2fgaEfWXpmXoV_MlgG1e8&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.77 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1rUXg16EeWA972b_B1VIdEQgbGx6Z5Vjb&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.56 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1IZIlV3IvxAr1aBiQ-VsPCwjQFxKXhu02&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.94 GB'
     
     - quality: '4K'

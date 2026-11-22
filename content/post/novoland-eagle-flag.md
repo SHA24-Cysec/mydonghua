@@ -39,7 +39,8 @@ sinopsis : 'Perjalanan tiga anak muda dari latar belakang berbeda yang terikat o
 deskripsi : 'Download Batch Novoland Eagle Flag Subtitle Indonesia'
 keywords : 'Download Batch Novoland Eagle Flag Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/3vC9wV8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '610.1 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/StglNSI'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/2nPq0oX'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.33 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/qiiA1o1'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.71 GB'
     
     - quality: '4K'
@@ -80,22 +81,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/uvXvtLH'
-      button: 'Download'
+      button: 'Linkbox'
       size: '127.56 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/UPxz45d'
-      button: 'Download'
+      button: 'Linkbox'
       size: '234.98 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/MI5sLrC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '596.66 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Ea0QOuz'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1017.44 MB'
     
     - quality: '4K'

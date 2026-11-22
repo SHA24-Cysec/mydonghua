@@ -38,7 +38,8 @@ sinopsis : 'Pada Season 4, perjalanan menuju Barat memasuki fase paling berbahay
 deskripsi : 'Download Batch Xi Xing Ji Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,27 +50,27 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '372.02 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '727.03 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.03 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2 GB'
     
     - quality: '4K'
       link: 'https://www.linkbox.to/a/f/1m6WbDw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '9.08 GB'
 
   # Batch 2
@@ -79,7 +80,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/Q5JLct8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '423.59 MB'
     
     - quality: '480p'
@@ -89,16 +90,16 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://lbx.to/f/rZGXW1n'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.55 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9JR4QGg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.47 GB'
     
     - quality: '4K'
       link: 'https://lbx.to/f/1m6WbDw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '9.08 GB'
 ---

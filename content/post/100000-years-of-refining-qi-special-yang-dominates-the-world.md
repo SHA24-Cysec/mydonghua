@@ -40,7 +40,8 @@ sinopsis : '100.000 Years of Refining Qi Special: Yang Dominates the World mengh
 deskripsi : 'Download Batch 100.000 Years of Refining Qi Special: Yang Dominates the World Subtitle Indonesia'
 keywords : 'Download Batch 100.000 Years of Refining Qi Special: Yang Dominates the World Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zqenxjwa61ssk61/%255BANICHIN.TEAM%255D%255B100.000_Years_of_Refining_Qi_Special%255D%255B2026%255D.%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '203.78 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/6aerw6jv8hewurs/%255BANICHIN.TEAM%255D%255B100.000_Years_of_Refining_Qi_Special%255D%255B2026%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '537.03 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=mNJgaUpYLTRR2hht9h59mw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '1080p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=mNJgaUpYLTRR2hht9h59mw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.6 GB'
     
     - quality: '4K'

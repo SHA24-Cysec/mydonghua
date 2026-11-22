@@ -39,7 +39,8 @@ sinopsis : 'Mo Fan, seorang remaja biasa, tiba-tiba terbangun di dunia paralel y
 deskripsi : 'Download Batch Quanzhi Fashi Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Fashi Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/100194378'
-      button: 'Download'
+      button: 'AceFile'
       size: '380.40 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/100194379'
-      button: 'Download'
+      button: 'AceFile'
       size: '696.62 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/100194381'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.53 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/100194577'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.55 GB'
     
     - quality: '4K'

@@ -40,7 +40,8 @@ sinopsis : 'The Daily Life of the Immortal King Season 4 melanjutkan kisah Wang 
 deskripsi : 'Download Batch The Daily Life of the Immortal King Season 4 Subtitle Indonesia'
 keywords : 'Download Batch The Daily Life of the Immortal King Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/2Dz8RrLP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '457 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Mk7xNYd7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '844 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/XkX33Bhp'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.42 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/G3cETmV6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5 GB'
     
     - quality: '4K'

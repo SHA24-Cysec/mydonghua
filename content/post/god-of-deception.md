@@ -30,7 +30,8 @@ sinopsis : 'Di dunia modern yang dipenuhi dewa dan makhluk mitologi yang hidup b
 deskripsi : 'Download Batch God of Deception Subtitle Indonesia'
 keywords : 'Download Batch God of Deception Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,17 +41,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Xk6YvTfNhNYmCl4crRQs3dKMUjyEWJW8&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '437.49 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/49946706'
-      button: 'Download'
+      button: 'AceFile'
       size: '696.27 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=13Ruqf3fCRi6tcJa5WFppaFn1Q59a93kv&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.08 GB'
     
     - quality: '1080p'

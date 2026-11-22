@@ -39,7 +39,8 @@ sinopsis : 'Di musim ketujuh ini, perjalanan Nie Li semakin menegangkan setelah 
 deskripsi : 'Download Batch Tales of Demons and Gods Season 7 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 7 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/EALHOwB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '423.80 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/R9nsf8g'
-      button: 'Download'
+      button: 'Linkbox'
       size: '781.92 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/kB4tFIr'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.82 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/4H7GaoC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.14 GB'
     
     - quality: '4K'
@@ -80,22 +81,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/wHDfH8N'
-      button: 'Download'
+      button: 'Linkbox'
       size: '380.87 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/dGaIjRG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '702.76 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/xsSDido'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.66 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/7MheQfF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.81 GB'
     
     - quality: '4K'

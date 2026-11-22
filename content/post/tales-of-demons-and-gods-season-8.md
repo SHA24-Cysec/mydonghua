@@ -43,7 +43,8 @@ sinopsis : 'Setelah menempa Kota Glory menjadi benteng yang tidak lagi bisa dipa
 deskripsi : 'Download Batch Tales of Demons and Gods Season 8 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 8 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -59,17 +60,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/qozktxge904pkca/Anichin.best+TofD.GodsS8.Ep1-30_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.32 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3nt4shc1cre1lp8/Anichin.best+TofD.GodsS8.Ep1-30_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/j4avwb6s4aewq9q/Anichin.best+TofD.GodsS8.Ep1-30_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5.21 GB'
     
     - quality: '4K'
@@ -90,17 +91,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/naxj32b3osre2o9/Anichin.best+TofD.GodsS8.Ep31-52End_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/jwl53c5kb1j3y3n/Anichin.best+TofD.GodsS8.Ep31-52End_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.39 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/u3l4p9yfcpej2js/Anichin.best+TofD.GodsS8.Ep31-52End_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.37 GB'
     
     - quality: '4K'

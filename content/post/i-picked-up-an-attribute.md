@@ -30,7 +30,8 @@ sinopsis : 'Di dunia yang dipenuhi monster dan bahaya, seorang pemuda biasa tiba
 deskripsi : 'Download Batch I Picked Up an Attribute Subtitle Indonesia'
 keywords : 'Download Batch I Picked Up an Attribute Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/mnaZkTO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '343.03 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Ye3XlOe'
-      button: 'Download'
+      button: 'Linkbox'
       size: '613.78 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/iuujVkg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.24 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/fQ9oLC2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.06 GB'
     
     - quality: '4K'
@@ -71,22 +72,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/ysA3Gpd'
-      button: 'Download'
+      button: 'Linkbox'
       size: '202.03 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/D1qJn2N'
-      button: 'Download'
+      button: 'Linkbox'
       size: '359.42 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/1tbjn0G'
-      button: 'Download'
+      button: 'Linkbox'
       size: '835.83 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/LJ4qOi6'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.27 GB'
     
     - quality: '4K'

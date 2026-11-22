@@ -41,7 +41,8 @@ sinopsis : 'Cerita berlanjut seorang koki selebriti dari zaman modern yang terle
 deskripsi : 'Download Batch Meng Qi Shi Shen Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Meng Qi Shi Shen Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/eOEc977'
-      button: 'Download'
+      button: 'Linkbox'
       size: '506.49 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/6853f1D'
-      button: 'Download'
+      button: 'Linkbox'
       size: '993.42 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/I5dYfjw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.83 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/ZHoz5a4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.03 GB'
     
     - quality: '4K'

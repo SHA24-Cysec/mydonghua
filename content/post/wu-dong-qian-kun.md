@@ -41,7 +41,8 @@ sinopsis : 'Lin Dong, pemuda dari keluarga Lin yang hancur akibat pengkhianatan 
 deskripsi : 'Download Batch Wu Dong Qian Kun Subtitle Indonesia'
 keywords : 'Download Batch Wu Dong Qian Kun Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/d24sagbnqxnscdv/Anichin-WUDONGS1_1-12_360p_Kazefuri.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '525.99 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1cTyoCUuMTVoMyqvCQWiO_JvqPDrqMQXf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '949.84 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/42862276'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.72 GB'
     
     - quality: '1080p'

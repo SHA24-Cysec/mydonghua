@@ -42,7 +42,8 @@ sinopsis : 'Kekuatan Shu Ling tumbuh jauh lebih cepat dari dugaan Yang Shu, dan 
 deskripsi : 'Download Batch Spirit of the Book Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Spirit of the Book Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -58,12 +59,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://mega.nz/file/uxV1lSwA#KAbufVxO-QCN9X_gpGGM89WfgLB8Fl1r6s3-yYh7G4A'
-      button: 'Download'
+      button: 'MEGA'
       size: '2.12 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/alVzySDT#vLPIJDeCpdoVIwvfZtc3emyqftQxeRHdWmvzP5eNq8A'
-      button: 'Download'
+      button: 'MEGA'
       size: '3.05 GB'
     
     - quality: '1080p'

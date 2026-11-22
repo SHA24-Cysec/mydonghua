@@ -33,7 +33,8 @@ sinopsis : 'My Senior Brother Is Too Steady mengisahkan Li Changshou, seorang ku
 deskripsi : 'Download Batch My Senior Brother Is Too Steady Subtitle Indonesia'
 keywords : 'Download Batch My Senior Brother Is Too Steady Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,22 +45,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/giSOHiw'
-      button: 'Download'
+      button: 'Linkbox'
       size: '534.61 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/mHk3pTQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '985.13 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/34L7shl'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.11 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/7Lj2rNS'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.52 GB'
     
     - quality: '4K'
@@ -74,22 +75,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/HXTHHKH'
-      button: 'Download'
+      button: 'Linkbox'
       size: '149.95 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ES8MMhU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '278.30 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/1dIZ5Pp'
-      button: 'Download'
+      button: 'Linkbox'
       size: '737.81 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/LDUvQ5e'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.18 GB'
     
     - quality: '4K'
@@ -109,17 +110,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/s4oP7JpP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.40 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/cpFj7Nk9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.31 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Fifz4fW8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.52 GB'
     
     - quality: '4K'
@@ -139,17 +140,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/fatBdrgV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.04 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fyZzCXzk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.43 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/x1jLpjPW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.17 GB'
     
     - quality: '4K'
@@ -169,17 +170,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/LarZSUpp'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.22 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Y8hfNTLC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.79 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/efWwzyf6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.81 GB'
     
     - quality: '4K'
@@ -199,17 +200,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Wz7zSsBw'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.60 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/zEsek5rV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.24 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/nWCcQNgU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.5 GB'
     
     - quality: '4K'
@@ -229,17 +230,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/He9oNM4f'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.98 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ckRCFmQV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.86 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NTBW3q5E'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.96 GB'
     
     - quality: '4K'
@@ -259,17 +260,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/awd8b5vmfph4ogx/Anichin.best_My.Seni.Bro.Stea.Ep106-115_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/baughke6yv92mnc/Anichin.best_My.Seni.Bro.Stea.Ep106-115_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/lrcpzveeq5lwki1/Anichin.best_My.Seni.Bro.Stea.Ep106-115_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'
@@ -289,17 +290,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/3go6wruycw86rkw/Anichin.best_My.Seni.Bro.Stea.Ep116-125_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/kencygxi2h5lwc7/Anichin.best_My.Seni.Bro.Stea.Ep116-125_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/ho9ih9xjizsff80/Anichin.best_My.Seni.Bro.Stea.Ep116-125_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'

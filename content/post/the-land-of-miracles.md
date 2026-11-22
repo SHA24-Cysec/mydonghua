@@ -37,7 +37,8 @@ sinopsis : '"The Land of Miracles" (Shen Lan Qi Yu Wushuang Zhu) adalah sebuah d
 deskripsi : 'Download Batch The Land of Miracles Subtitle Indonesia'
 keywords : 'Download Batch The Land of Miracles Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/0WUwWkO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.01 GB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/QB3FBBv'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/GsvqRUy'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.74 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/18tSE7e'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.84 GB'
     
     - quality: '4K'

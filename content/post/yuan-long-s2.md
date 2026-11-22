@@ -39,7 +39,8 @@ sinopsis : 'Setelah berhasil bertahan di dunia yang, Wang Sheng, seorang prajuri
 deskripsi : 'Download Batch Yuan Long S2 Subtitle Indonesia'
 keywords : 'Download Batch Yuan Long S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://teraboxapp.com/s/1Rl32qSNOJeQmUWl_esfxKw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.50 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/o6tCe3oF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.95 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/4HoZ8Mhq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.56 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/WAmPwwqW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.44 GB'
     
     - quality: '4K'

@@ -37,7 +37,8 @@ sinopsis : 'Lord of the Ancient God Grave mengisahkan seorang pemuda yang hidupn
 deskripsi : 'Download Batch Lord of the Ancient God Grave Subtitle Indonesia'
 keywords : 'Download Batch Lord of the Ancient God Grave Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/46988672'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.06 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/46988676'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.79 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/46988679'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.06 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/46988684'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.34 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/55496706'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.66 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55496712'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.82 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55496716'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.03 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55496717'
-      button: 'Download'
+      button: 'AceFile'
       size: '7.54 GB'
     
     - quality: '4K'
@@ -108,17 +109,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/CRL5RwT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '622.44 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/mBIjes3'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.16 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/6nJ9r0X'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.22 GB'
     
     - quality: '1080p'
@@ -138,22 +139,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/MLQUS1s'
-      button: 'Download'
+      button: 'Linkbox'
       size: '623.99 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/gGnHIch'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.15 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/PquSrwi'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.13 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/YwXmiIX'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.25 GB'
     
     - quality: '4K'
@@ -168,22 +169,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/dSdTpNW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '490.10 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/SFVYCBD'
-      button: 'Download'
+      button: 'Linkbox'
       size: '888.03 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/IS90mEQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.03 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/jqflNMK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.50 GB'
     
     - quality: '4K'
@@ -198,22 +199,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/DRYxGAd'
-      button: 'Download'
+      button: 'Linkbox'
       size: '230.18 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/92AHNz5'
-      button: 'Download'
+      button: 'Linkbox'
       size: '428.05 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/cEzPnFs'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.04 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/kLa3Af2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.76 GB'
     
     - quality: '4K'

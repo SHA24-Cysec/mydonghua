@@ -38,7 +38,8 @@ sinopsis : 'Di tengah luasnya galaksi yang dipenuhi konflik dan rahasia kuno, se
 deskripsi : 'Download Batch The Shape of the Wind 1: Galaxy Arc Subtitle Indonesia'
 keywords : 'Download Batch The Shape of the Wind 1: Galaxy Arc Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/KMnXLSR'
-      button: 'Download'
+      button: 'Linkbox'
       size: '435.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/VwQ4PcQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '787.43 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/jbrnzFC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.06 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/U1EQuzY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.58 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/beHL0Ku'
-      button: 'Download'
+      button: 'Linkbox'
       size: '419.71 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7LcxzhW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '723.73 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/Qgen5c7'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.12 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/eBQ3Oam'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.49 GB'
     
     - quality: '4K'

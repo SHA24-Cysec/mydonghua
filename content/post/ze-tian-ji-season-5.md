@@ -38,7 +38,8 @@ sinopsis : 'Setelah perjalanan panjang penuh ujian, Chen Changsheng semakin deka
 deskripsi : 'Download Batch Ze Tian Ji Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Ze Tian Ji Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,7 +54,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ldxC3lYfFNMgWIyZZQu3YPAR5AlLCZRd&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.10 GB'
     
     - quality: '720p'

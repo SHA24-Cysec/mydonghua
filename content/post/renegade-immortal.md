@@ -39,7 +39,8 @@ sinopsis : 'Renegade Immortal mengisahkan Wang Lin, seorang pemuda biasa dengan 
 deskripsi : 'Download Batch Renegade Immortal Subtitle Indonesia'
 keywords : 'Download Batch Renegade Immortal Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,17 +56,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/qJwPbB7N'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.02 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Pu4aURip'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.07 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/67mCFe3N'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.59 GB'
     
     - quality: '4K'
@@ -85,17 +86,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WcznWMcp'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.27 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Lc4igSqN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.04 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/cuPTYqiv'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8 GB'
     
     - quality: '4K'
@@ -115,17 +116,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/dUCwHuT3'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.56 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/vQYxEGBY'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.60 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/F5FKdPMM'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.57 GB'
     
     - quality: '4K'
@@ -145,17 +146,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/jRhuNWoJ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.12 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/eomGbYJE'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.30 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3RBhARcs'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.54 GB'
     
     - quality: '4K'
@@ -175,17 +176,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/8g8ChX7U'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.44 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qUZKnqbC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.52 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/M2sHY95X'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.80 GB'
     
     - quality: '4K'
@@ -205,17 +206,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/BiNwrpqp'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.50 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qkjts7dM'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.55 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/DdEM3wBk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.85 GB'
     
     - quality: '4K'
@@ -235,17 +236,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/DMx52WeG'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.61 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Xw9Cr9pg'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.54 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/z7kkhus8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.64 GB'
     
     - quality: '4K'
@@ -265,17 +266,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/8Gx9BQAe'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.67 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/WUgBuf4X'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.71 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/CqCiPJov'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.88 GB'
     
     - quality: '4K'
@@ -295,17 +296,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/mdyi867U'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.55 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/hwdLfGW9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.68 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/vJfNrp2A'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.72 GB'
     
     - quality: '4K'
@@ -325,17 +326,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/MmWr1WUQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.46 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/G419Bdou'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.61 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/JaaWmXFh'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.76 GB'
     
     - quality: '4K'
@@ -355,17 +356,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/DAtLf7yK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.51 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DdNxFxPc'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.65 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/FwaM8toC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.80 GB'
 
     - quality: '4K'
@@ -385,17 +386,17 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://pixeldrain.com/u/v7Zmmo2N'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.42 GB'
 
     - quality: '720p'
       link: 'https://pixeldrain.com/u/HSngH9uX'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.32 GB'
 
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/vUh1YZGG'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.71 GB'
 
     - quality: '4K'
@@ -415,12 +416,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=12Tdm8dwMP_C7E_UT-UGEmu4-fWlEMVhm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.60 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=107PfHUgb9BBymDHRI4ptHs4rnccuBBy2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.60 GB'
 
     - quality: '1080p'
@@ -445,12 +446,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ZnFBl4MfP54z47_O0QEl8psvBTfG4Fz_&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.40 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1S4S7KtpwCnwyaZMf04KdveCPtphrUOfu&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.32 GB'
 
     - quality: '1080p'
@@ -475,12 +476,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1jy0oC09W5vRxRodb9TnidF4bJfmnQf6-&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.50 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1qGIoG6cR_fg0oW8_59SP9OdyZ9gh2Atx&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.51 GB'
 
     - quality: '1080p'
@@ -505,12 +506,12 @@ downloadGroups:
 
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=12KYwKXpkukFPoFU5yMVKQ3373o9iFLEx&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.45 GB'
 
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1k-mNeYnQACnKqoeMF4e9ITSFrh9Mk2lV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4,43 GB'
 
     - quality: '1080p'

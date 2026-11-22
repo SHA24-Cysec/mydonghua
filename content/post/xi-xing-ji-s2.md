@@ -40,7 +40,8 @@ sinopsis : '"Xi Xing Ji Season 2" melanjutkan kisah petualangan Chen Xing, seora
 deskripsi : 'Download Batch Xi Xing Ji S2 Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,12 +56,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1sxjm1Mbi-5Le7dJ0h6t1-8OJu4brTuXG&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1VLeShcwKRQawk3-aC-cEk-KD2jwYCyGk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.41 GB'
     
     - quality: '1080p'

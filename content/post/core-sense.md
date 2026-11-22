@@ -30,7 +30,8 @@ sinopsis : 'Cerita berpusat pada Yue Juntian, yang tanpa sengaja terlibat dalam 
 deskripsi : 'Download Batch Core Sense Subtitle Indonesia'
 keywords : 'Download Batch Core Sense Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1qW5LJBspRwdxfGTqKNpB2ag3k5RT-rNe&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.68 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1w1pu25O1uE9kGslumG4IcTWTVJZ8ha7F&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.66 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=15oJCFMcR80YqQmrfI1fP-6jlQ0Zhm01F&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.57 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1RRbljdunbp84lwGHFjOEFoUTrIiCfUXm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.63 GB'
     
     - quality: '4K'

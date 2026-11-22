@@ -43,7 +43,8 @@ sinopsis : 'Di dunia luas yang tidak berujung, tempat sepuluh ribu suku berdiri 
 deskripsi : 'Download Batch The Great Ruler 3D Subtitle Indonesia'
 keywords : 'Download Batch The Great Ruler 3D Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -59,17 +60,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/4852xh7fqetnuup/AnichinThe.Gre.Ru.3D.Ep1-20_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.75 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/sfphslusunl2fhu/AnichinThe.Gre.Ru.3D.Ep1-20_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.1 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/rt56hvx2p220i9i/AnichinThe.Gre.Ru.3D.Ep1-20_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.78 GB'
     
     - quality: '4K'
@@ -90,17 +91,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/r72w8cdgzaxs2ck/Anichin.best+The.Gre.Ru.3D.Ep21-40_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.92 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ws9wuw304flkuq2/Anichin.best+The.Gre.Ru.3D.Ep21-40_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.44 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/ra48c6t9rqhdqjs/Anichin.best+The.Gre.Ru.3D.Ep21-40_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7.4 GB'
     
     - quality: '4K'
@@ -121,17 +122,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/pyuyq3kig54fzvo/Anichin.best+The.Gre.Ru.3D.Ep41-52_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/bd2qt4hwlazxuy4/Anichin.best+The.Gre.Ru.3D.Ep41-52_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.54 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/6u2qwvj49s3kr42/Anichin.best+The.Gre.Ru.3D.Ep41-52_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.51 GB'
     
     - quality: '4K'
@@ -152,17 +153,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/7y9btztpuli5vdm/Anichin.best+The.Gre.Ru.3D.Ep53-70_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.64 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mxwc3d31wixi3gq/Anichin.best+The.Gre.Ru.3D.Ep53-70_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/3uua9j6raj5p5rl/Anichin.best+The.Gre.Ru.3D.Ep53-70_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8.81 GB'
     
     - quality: '4K'
@@ -187,7 +188,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1YGPI8NhwBgKwrrg5NQUWhrVNpbUCYvq3&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.79 GB'
     
     - quality: '1080p'
@@ -217,7 +218,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1pbUEZ2bPS6BAGW7PMnueyG0H2U-ddKZ7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2 GB'
     
     - quality: '1080p'

@@ -41,7 +41,8 @@ sinopsis : 'Wang Lin, sang protagonis berkepala dingin dan bertulang tebal, ke
 deskripsi : 'Download Batch Renegade Immortal Movie: Battle of the Gods Subtitle Indonesia'
 keywords : 'Download Batch Renegade Immortal Movie: Battle of the Gods Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,26 +52,26 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/download/u5bkv3258v4o9tz/[ANICHIN.CAFE][RI_Movie_-_Battle_of_The_Gods][2025].[360p].mp4'
-      button: 'Download'
+      button: 'MediaFire'
       size: '435 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/download/s3y33807frd7y3k/[ANICHIN.CAFE][RI_Movie_-_Battle_of_The_Gods][2025].[480p].mp4'
-      button: 'Download'
+      button: 'MediaFire'
       size: '717 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/download/9l94r2m6n1cd9zn/[ANICHIN.CAFE][RI_Movie_-_Battle_of_The_Gods][2025].[720p].mp4'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.29 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/download/pl4sn3un8g4mqz6/[ANICHIN.CAFE][RI_Movie_-_Battle_of_The_Gods][2025].[1080p].mp4'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.13 GB'
     
     - quality: '4K'
       link: 'https://pixeldrain.com/u/mMHnXatN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.95 GB'
 ---

@@ -39,7 +39,8 @@ sinopsis : 'Setelah berhasil membangkitkan dua elemen sihir, petir dan api, Mo F
 deskripsi : 'Download Batch Quanzhi Fashi Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Fashi Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,12 +55,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/10332739'
-      button: 'Download'
+      button: 'AceFile'
       size: '784.40 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/10332741'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.25 GB'
     
     - quality: '1080p'

@@ -38,7 +38,8 @@ sinopsis : 'Xi Xing Ji: Wu Kong adalah kelanjutan dari kisah Sun Wu Kong, Sang R
 deskripsi : 'Download Batch Xi Xing Ji: Wu Kong Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji: Wu Kong Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/PgY712d7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '511 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/iA5SdfkN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.08 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3Jk1bwrh'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.96 GB'
     
     - quality: '4K'

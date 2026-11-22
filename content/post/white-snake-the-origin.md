@@ -42,7 +42,8 @@ sinopsis : 'White Snake: The Origin mengisahkan awal mula legenda siluman ular p
 deskripsi : 'Download Batch White Snake: The Origin Subtitle Indonesia'
 keywords : 'Download Batch White Snake: The Origin Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -58,12 +59,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ekzGxPwW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '522 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/cy6gig6nfy3zk3b/%255BAnichinAsia%255D%255BWhite_Sna%255D%255B720p%255D-Anix.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '946 MB'
     
     - quality: '1080p'

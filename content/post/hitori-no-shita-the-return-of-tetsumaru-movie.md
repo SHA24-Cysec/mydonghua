@@ -33,7 +33,8 @@ sinopsis : 'Zhang Chulan dan Feng Baobao kembali terjebak dalam pusaran konflik 
 deskripsi : 'Download Batch Hitori No Shita: the Return of Tetsumaru Movie Subtitle Indonesia'
 keywords : 'Download Batch Hitori No Shita: the Return of Tetsumaru Movie Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,22 +45,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/jv5gko3ugi41j0t/%255BANICHIN.TEAM%255D%255BHitori_No_Shita_-_The_Return_of_Tetsumaru%255D%255B2024%255D.%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '159 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/rwj56zc5bqorwzk/%255BANICHIN.TEAM%255D%255BHitori_No_Shita_-_The_Return_of_Tetsumaru%255D%255B2024%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '351 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/6va1ajfz0y99ozf/%255BANICHIN.TEAM%255D%255BHitori_No_Shita_-_The_Return_of_Tetsumaru%255D%255B2024%255D.%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '538 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/rpeaklgnm0n4w4g/%255BANICHIN.TEAM%255D%255BHitori_No_Shita_-_The_Return_of_Tetsumaru%255D%255B2024%255D.%255B1080p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '853 MB'
     
     - quality: '4K'

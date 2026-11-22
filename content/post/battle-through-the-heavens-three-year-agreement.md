@@ -38,7 +38,8 @@ sinopsis : 'Battle Through the Heavens: Three Year Agreement menceritakan Xiao Y
 deskripsi : 'Download Batch Battle Through the Heavens: Three Year Agreement Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens: Three Year Agreement Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/65775700'
-      button: 'Download'
+      button: 'AceFile'
       size: '849.89 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/65775705'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/65775707'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.59 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/65775712'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.76 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/65775716'
-      button: 'Download'
+      button: 'AceFile'
       size: '637.26 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/65775722'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.24 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/65775729'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.21 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/65775735'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.31 GB'
     
     - quality: '4K'

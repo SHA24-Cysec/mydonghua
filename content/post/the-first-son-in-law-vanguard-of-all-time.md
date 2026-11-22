@@ -43,7 +43,8 @@ sinopsis : 'Xu Wuzhou membuka mata dan langsung disambut masalah. Jiwanya pindah
 deskripsi : 'Download Batch The First Son-In-Law Vanguard of All Time Subtitle Indonesia'
 keywords : 'Download Batch The First Son-In-Law Vanguard of All Time Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,22 +55,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '411 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '788 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SD6qu7RT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.40 GB'
     
     - quality: '4K'

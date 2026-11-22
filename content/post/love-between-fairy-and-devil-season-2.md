@@ -37,7 +37,8 @@ sinopsis : 'Season 2 melanjutkan kisah Dongfang Qingcang dan Xiao Lanhua setelah
 deskripsi : 'Download Batch Love Between Fairy and Devil Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Love Between Fairy and Devil Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/5We9vecF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.24 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/uRhvrdBK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.74 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/JMrGKkhj'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.24 GB'
     
     - quality: '1080p'

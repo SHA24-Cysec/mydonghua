@@ -30,7 +30,8 @@ sinopsis : '"Face on Lie" (Huang Yan) adalah sebuah donghua yang menceritakan ki
 deskripsi : 'Download Batch Face on Lie Subtitle Indonesia'
 keywords : 'Download Batch Face on Lie Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,17 +41,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=I4tztUmo_wu2GYNP-oyLlA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '644.6 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=I4tztUmo_wu2GYNP-oyLlA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.30 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=I4tztUmo_wu2GYNP-oyLlA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.44 GB'
     
     - quality: '1080p'

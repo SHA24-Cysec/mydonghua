@@ -29,7 +29,8 @@ sinopsis : 'Ding Ning, seorang pemuda yang tampak biasa namun menyimpan tekad be
 deskripsi : 'Download Batch Sword Dynasty Subtitle Indonesia'
 keywords : 'Download Batch Sword Dynasty Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,17 +45,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1a1WQEyD8samzj9ScUBsm6PrOp6hZ7eWh&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '744 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1gF0cMS-tmOECfGiTMB_nlbAR2JDQd9IE&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.04 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1wEbfTasLAgp7a08BqQDrJ26uKF2vIs-V&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.49 GB'
     
     - quality: '4K'

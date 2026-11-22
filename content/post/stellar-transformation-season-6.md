@@ -40,7 +40,8 @@ sinopsis : 'Pada musim keenam, perjalanan Qin Yu memasuki tahap yang jauh lebih 
 deskripsi : 'Download Batch Stellar Transformation Season 6 Subtitle Indonesia'
 keywords : 'Download Batch Stellar Transformation Season 6 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,17 +57,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ZuhoqVuF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.40 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ChsSAwZn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.96 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VbYoVAeq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.1 GB'
     
     - quality: '4K'
@@ -86,17 +87,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/dw4B5zmL'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/hEwcYQRx'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.13 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LunFJRS4'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.7 GB'
     
     - quality: '4K'

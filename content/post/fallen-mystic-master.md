@@ -29,7 +29,8 @@ sinopsis : 'Fallen Mystic Master mengisahkan seorang kultivator jenius yang pern
 deskripsi : 'Download Batch Fallen Mystic Master Subtitle Indonesia'
 keywords : 'Download Batch Fallen Mystic Master Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,17 +41,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/dc3rgya3w4fbj4u/AnichinAsia%255BFalMystiMas%255D_E01-15_360p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '706.29 MB'
     
     - quality: '480p'
       link: ''
-      button: 'https://teraboxapp.com/s/1qedMSGxiMye_r0IlJOTcgg'
+      button: 'Belum Tersedia'
       size: '1.30 GB'
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1qedMSGxiMye_r0IlJOTcgg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.23 GB'
     
     - quality: '1080p'

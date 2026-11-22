@@ -39,7 +39,8 @@ sinopsis : 'Setelah berhasil menguasai sihir api dan petir, Mo Fan melanjutkan p
 deskripsi : 'Download Batch Quanzhi Fashi Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Fashi Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,12 +55,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/10332196'
-      button: 'Download'
+      button: 'AceFile'
       size: '735.25 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/10332197'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.04 GB'
     
     - quality: '1080p'

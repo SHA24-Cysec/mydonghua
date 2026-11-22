@@ -30,7 +30,8 @@ sinopsis : 'The Golden Wug seorang pemuda yang secara tak terduga terikat dengan
 deskripsi : 'Download Batch The Golden Wug Subtitle Indonesia'
 keywords : 'Download Batch The Golden Wug Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -46,12 +47,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/t478hrrbeinpmvv/Anichin.best_Gol.Wug.Ep1-24_480.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/2pqnuxe8qdah55u/Anichin.best_Gol.Wug.Ep1-24_720.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.64 GB'
     
     - quality: '1080p'

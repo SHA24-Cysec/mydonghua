@@ -40,7 +40,8 @@ sinopsis : 'Wu Geng, putra Raja Zhao dari Kerajaan Shang, yang berusaha membalas
 deskripsi : 'Download Batch Wu Geng Ji Subtitle Indonesia'
 keywords : 'Download Batch Wu Geng Ji Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -60,7 +61,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1uTWz_vgKjlMdWh8XipF5j5E6YzEky733&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.33 GB'
     
     - quality: '1080p'

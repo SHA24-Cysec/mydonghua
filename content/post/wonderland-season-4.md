@@ -42,7 +42,8 @@ sinopsis : 'Season 4 Wonderland melanjutkan intrik di dunia kultivasi yang semak
 deskripsi : 'Download Batch Wonderland Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Wonderland Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,22 +54,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/36978944'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.20 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/36978943'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.73 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/36978940'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.14 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/36978937'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.92 GB'
     
     - quality: '4K'
@@ -83,22 +84,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/37479975'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.61 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/37479979'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.43 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/37479984'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.20 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/37479988'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.11 GB'
     
     - quality: '4K'

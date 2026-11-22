@@ -45,7 +45,8 @@ sinopsis : 'Bai Xiaochun baru saja mencetak sejarah di aliran hilir. Empat sekte
 deskripsi : 'Download Batch Yi Nian Yong Heng Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Yi Nian Yong Heng Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -61,17 +62,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/KDFBqhRb'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.48 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/aDLd2eH3'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Qd5z6uw8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.22 GB'
     
     - quality: '4K'
@@ -92,17 +93,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WN1RkBk8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.71 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SmMMA4iT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.67 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SKvGaeDu'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.46 GB'
     
     - quality: '4K'
@@ -123,17 +124,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/e5aAoSuf'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.59 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/o9son51x'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.37 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VQwZar4j'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.30 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Seorang pemuda yang terlahir di dunia kuno, di mana manusia, dewa, d
 deskripsi : 'Download Batch Ancient Myth Subtitle Indonesia'
 keywords : 'Download Batch Ancient Myth Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/fRTvgYDT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.8 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/959phfs4n1s3waw/Anichin.best_Anc.Myt.Ep1-40_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/2yw54m9a3y09do4/Anichin.best_Anc.Myt.Ep1-40_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/Op6JhiR'
-      button: 'Download'
+      button: 'Linkbox'
       size: '534.29 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/iAJ78YT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '998.21 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/478PEB3'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.42 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/p45QXLX'
-      button: 'Download'
+      button: 'Linkbox'
       size: '8 GB'
     
     - quality: '4K'
@@ -109,22 +110,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/1xa0Y2E'
-      button: 'Download'
+      button: 'Linkbox'
       size: '420.39 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ExONCdu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '782.78 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/DzNpjH8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.23 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/XnggvBT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.85 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Love Between Fairy and Devil (苍兰诀) tentang cinta yang terlaran
 deskripsi : 'Download Batch Love Between Fairy and Devil Subtitle Indonesia'
 keywords : 'Download Batch Love Between Fairy and Devil Subtitle Indonesia, Love Between Fairy and Devil Batch Sub Indo, Love Between Fairy and Devil Donghua Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/CPqOhdl'
-      button: 'Download'
+      button: 'Linkbox'
       size: '884.93 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IN7qV6M'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.58 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/p7291k7'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.04 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Tkxyj3s'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.12 GB'
     
     - quality: '4K'

@@ -59,7 +59,8 @@ sinopsis : 'Qin Ze, pemuda dengan trauma yang membuatnya takut tampil, terus men
 deskripsi : 'Download Batch Start to Be a Star Today Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Start to Be a Star Today Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -70,22 +71,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/if4CopZa'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '502 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/999povU8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '972 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bsKNnnvD'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.50 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1Tdxh3gfToDqIHm5INDH_Gbtv6xoSpte8&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.66 GB'
     
     - quality: '4K'

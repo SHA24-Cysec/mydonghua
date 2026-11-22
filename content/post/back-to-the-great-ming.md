@@ -32,7 +32,8 @@ sinopsis : 'Seorang pemuda dari era modern terbangun di tubuh seorang sarjana mu
 deskripsi : 'Download Batch Back to the Great Ming Subtitle Indonesia'
 keywords : 'Download Batch Back to the Great Ming Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/gqsblsubfonq4eh/Anichin.best_Back.Gre.Min.Ep1-16_480p.END.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/c5s1wgp88ou6jar/Anichin.best_Back.Gre.Min.Ep1-16_720p.END.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VPqL7TFr'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.88 GB'
     
     - quality: '4K'

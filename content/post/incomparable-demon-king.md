@@ -29,7 +29,8 @@ sinopsis : 'Di dunia tempat kekuatan menentukan segalanya, seorang raja iblis le
 deskripsi : 'Download Batch Incomparable Demon King Subtitle Indonesia'
 keywords : 'Download Batch Incomparable Demon King Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1YKhkvtLgRkj4OTlzqKCWtahLhIp1lC-W&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '809.85 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1pm4Nr6jnnMBhxkSrh6xnJps0O-c3SBqs&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.21 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1CFnP2eRtEnAmh3AW8hYqya8t8Wo8m47E&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.58 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=149s-KoluUYU_H_aErDALhouCEXTHNdVO&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.99 GB'
     
     - quality: '4K'
@@ -70,22 +71,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1tVg5H-0U2klTiey_tmw4lHLAikCdWB4c&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.06 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1Evds29fHXdu5kBzmXZrTzLfjkeIOJKz1&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/43209211'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.08 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1v1O86JRH1fMaLWYp3qxA2U2sdyT4LEFL&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.77 GB'
     
     - quality: '4K'

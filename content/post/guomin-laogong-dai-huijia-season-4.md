@@ -37,7 +37,8 @@ sinopsis : 'Guomin Laogong Dai Huijia Season 4 melanjutkan kisah romantis antara
 deskripsi : 'Download Batch Guomin Laogong Dai Huijia Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Guomin Laogong Dai Huijia Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '403.90 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '631.90 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '811.80 MB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.10 GB'
     
     - quality: '4K'

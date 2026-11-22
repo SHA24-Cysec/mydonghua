@@ -37,7 +37,8 @@ sinopsis : 'Season ke-4 dari Donghua Spiritual Domain.'
 deskripsi : 'Download Batch Spiritual Domain Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Spiritual Domain Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,12 +53,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1BjJDEVZVXgOKtYhHwo7JGE0omRafd5Ua&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '694.20 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1CBw9zGPVhYj-DHXDzo-Xtn-bhFEfpSAZ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '944.88 MB'
     
     - quality: '1080p'

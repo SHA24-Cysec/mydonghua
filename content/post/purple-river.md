@@ -34,7 +34,8 @@ sinopsis : 'Purple River mengikuti perjalanan Zichuan Xiu, seorang pemuda jenius
 deskripsi : 'Download Batch Purple River Subtitle Indonesia'
 keywords : 'Download Batch Purple River Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,22 +46,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1WpymoUOYlX7weUOyFzR5AYeWeXjxMMeH&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.04 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1RIvaDuXkwKeySJOBmunDXCA4ldjm4l7t&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.10 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1fPEdbF_BDA_QBq9AshYWsJHsqsMRUQya&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.81 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1QJJ2Th8NqJuvdyqk-vXllfOLLwnbpQf_&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '6.03 GB'
     
     - quality: '4K'
@@ -75,22 +76,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=11gAoY7zX4DeBLrltsZMqsnGsDrlx5m7R&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '861.81 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/74004830'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.85 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1i9-7BKPXsjldkVax4aodhXHf2OmfMnrV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.03 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=18-FBOlUz9gtsWOlVEAh60yfOf3kA5dK6&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.07 GB'
     
     - quality: '4K'
@@ -105,12 +106,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=DpxL4h9hO4PeEik6EFv-tg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '665 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=UN3wVH6DhEN20jWoiUaEjg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '720p'
@@ -135,22 +136,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/qIVsxRj'
-      button: 'Download'
+      button: 'Linkbox'
       size: '939.51 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/mIElNaA'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.80 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/g3XJS82'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.42 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/4tKLZmZ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.37 GB'
     
     - quality: '4K'

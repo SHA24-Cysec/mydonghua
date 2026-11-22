@@ -39,7 +39,8 @@ sinopsis : 'The Ravages of Time adalah donghua bertema sejarah dan strategi yang
 deskripsi : 'Download Batch The Ravages of Time Subtitle Indonesia'
 keywords : 'Download Batch The Ravages of Time Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,17 +56,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/hUNdNJf7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.1 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DzqWqyep'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.18 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/xJruip19'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.2 GB'
     
     - quality: '4K'

@@ -32,7 +32,8 @@ sinopsis : 'Zhou Yuan adalah pangeran dari Kekaisaran Great Zhou yang sejak la
 deskripsi : 'Download Batch Dragon Prince Yuan Subtitle Indonesia'
 keywords : 'Download Batch Dragon Prince Yuan Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/PAfXqXD6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.30 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/sr04a3w10khrdir/Anichin.best_Dra.Prin.an.Ep1-15_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.72 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tuM4L6pz'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.25 GB'
     
     - quality: '4K'
@@ -78,17 +79,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/n2uzkd5t4t5c85u/Anichin.best_Dra.Prin.an.Ep16-26_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/m6p93ux96fzfjvv/Anichin.best_Dra.Prin.an.Ep16-26_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/d7py75f91kgpemf/Anichin.best_Dra.Prin.an.Ep16-26_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'

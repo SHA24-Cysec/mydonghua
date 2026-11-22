@@ -38,7 +38,8 @@ sinopsis : 'Ze Tian Ji (Way of Choices) menceritakan kisah Chen Changsheng, seor
 deskripsi : 'Download Batch Ze Tian Ji Subtitle Indonesia'
 keywords : 'Download Batch Ze Tian Ji Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,12 +54,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1vBcRDrE2BJ4CeQ9kuFOZ9tgEH84wNWqP&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '629 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1wEuf8yJBBMxeURWdl5cs3-jv-VwcfN6I&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '975 MB'
     
     - quality: '1080p'

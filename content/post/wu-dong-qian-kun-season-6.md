@@ -40,7 +40,8 @@ sinopsis : 'Pada Season 6, perjalanan Lin Dong memasuki fase yang semakin berbah
 deskripsi : 'Download Batch Wu Dong Qian Kun Season 6 Subtitle Indonesia'
 keywords : 'Download Batch Wu Dong Qian Kun Season 6 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,7 +52,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1NkVDJH0CmhZMLVfDF7Icy8pMNfwdDGhc&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.3 GB'
     
     - quality: '480p'

@@ -37,7 +37,8 @@ sinopsis : 'Season kelima Spirit Guardian membawa konflik ke level yang lebih ge
 deskripsi : 'Download Batch Spirit Guardian Subtitle Indonesia'
 keywords : 'Download Batch Spirit Guardian Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,17 +48,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=Xiv9s_YIWfrOiB7qJ8Ks0w'
-      button: 'Download'
+      button: 'TeraBox'
       size: '731.6 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=s8m7gVa8MzoaoxGyAgpBSg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=hBcx45oWmBoYjw_UuH5d6Q'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.58 GB'
     
     - quality: '1080p'

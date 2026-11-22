@@ -31,7 +31,8 @@ sinopsis : 'Zero, pahlawan super pertama umat manusia yang menginspirasi kemuncu
 deskripsi : 'Download Batch Hero Return Subtitle Indonesia'
 keywords : 'Download Batch Hero Return Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1FgimNSx3gVX7yW3LtjLJqav8WcMajBTa&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '806 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/43479406'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.23 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=156IUt-P8xpYaRSHnNmyZY4wznK2uVMmM&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.68 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/2wv6B6Cx'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.37 GB'
     
     - quality: '4K'

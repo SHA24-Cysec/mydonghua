@@ -38,7 +38,8 @@ sinopsis : 'Kisahnya berfokus pada pasangan suami istri, Lu Jin Nian dan Qiao An
 deskripsi : 'Download Batch Guomin Laogong Dai Huijia Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Guomin Laogong Dai Huijia Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1OwVhrSrtsgihGIR7lF-HSEp6pTGzOxL4&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '500 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/41903701'
-      button: 'Download'
+      button: 'AceFile'
       size: '773 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1vU8Qx-AjBTEP0iqgiT5-SxUj3pNmPots&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '991 MB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1qg6-t5BzW5285J_GiFulUZbEDNw4fDT1&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.27 GB'
     
     - quality: '4K'

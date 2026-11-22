@@ -37,7 +37,8 @@ sinopsis : 'Musim kedua kembali mengikuti perjalanan Fa Hua dan Lan Ge, dua pemu
 deskripsi : 'Download Batch The Land of Miracles Season 2 Subtitle Indonesia'
 keywords : 'Download Batch The Land of Miracles Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.linkbox.to/a/f/byuhcQo'
-      button: 'Download'
+      button: 'Linkbox'
       size: '542.57 MB'
     
     - quality: '480p'
       link: 'https://www.linkbox.to/a/f/3icLixB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://www.linkbox.to/a/f/tnKUdxJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.48 GB'
     
     - quality: '1080p'
       link: 'https://www.linkbox.to/a/f/54XpHN6'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.90 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/RucWcQJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '253.70 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/l8dwhJY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '468.58 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/PsHOnEC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.15 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/gCtiyUC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.91 GB'
     
     - quality: '4K'

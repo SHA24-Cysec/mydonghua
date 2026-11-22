@@ -31,7 +31,8 @@ sinopsis : 'You Are My Glory mengisahkan pertemuan kembali dua orang dengan jala
 deskripsi : 'Download Batch You Are My Glory Subtitle Indonesia'
 keywords : 'Download Batch You Are My Glory Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,12 +43,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/55621149'
-      button: 'Download'
+      button: 'AceFile'
       size: '845.33 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621151'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.28 GB'
     
     - quality: '720p'
@@ -57,7 +58,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621153'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.80 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/55621409'
-      button: 'Download'
+      button: 'AceFile'
       size: '816.34 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621412'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.23 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55621414'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.92 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621417'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.88 GB'
     
     - quality: '4K'
@@ -102,22 +103,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/55621422'
-      button: 'Download'
+      button: 'AceFile'
       size: '1 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621425'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.62 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55621427'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.92 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621433'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.86 GB'
     
     - quality: '4K'

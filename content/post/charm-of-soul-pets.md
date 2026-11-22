@@ -31,7 +31,8 @@ sinopsis : 'Charm of Soul Pets mengisahkan dunia di mana manusia hidup berdampin
 deskripsi : 'Download Batch Charm of Soul Pets Subtitle Indonesia'
 keywords : 'Download Batch Charm of Soul Pets Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,17 +48,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/d4ighefF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.08 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/rWD1p6cn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.21 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/1nqddjhdnrn3100/Anichin.best_Cha.ofSo.Pets.Ep1-16_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.32 GB'
     
     - quality: '4K'

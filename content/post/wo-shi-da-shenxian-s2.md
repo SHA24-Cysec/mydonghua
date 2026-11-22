@@ -41,7 +41,8 @@ sinopsis : 'Pada musim kedua, Shi Jiang melanjutkan perjalanannya di dunia abadi
 deskripsi : 'Download Batch Wo Shi Da Shenxian S2 Subtitle Indonesia'
 keywords : 'Download Batch Wo Shi Da Shenxian S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1eyLEfcnY7Ge4SZuYuPqrAZcKD1an7MAg&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.83 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ycDOvaME8m8F09t3IvI3cARY8HPs7xe7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.17 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Qs2q6YGg6hr6qPCvh1xlSUsbwAaFmygD&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.23 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1vdbcKMp7oudPuU6pyB0yie5z3leJQ_3P&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '7.86 GB'
     
     - quality: '4K'

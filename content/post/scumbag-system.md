@@ -31,7 +31,8 @@ sinopsis : 'Ceritanya mengikuti Shen Yuan, seorang penggemar novel kultivasi yan
 deskripsi : 'Download Batch Scumbag System Subtitle Indonesia'
 keywords : 'Download Batch Scumbag System Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1IyhjeQ_7fTvz2M4XTLQEZHbD6nKXmDS2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.03 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1h5ePPLbtAD-vrxp3vSBXG4yLmxbCFT5e&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.73 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Yc-wVRT_klbdEkWWstFaglxHBEAfUgqc&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.56 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1LwbG3mnvECOjqQStRPC-yg-D18aMHR-9&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.41 GB'
     
     - quality: '4K'

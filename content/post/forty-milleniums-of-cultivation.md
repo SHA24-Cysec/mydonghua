@@ -30,7 +30,8 @@ sinopsis : 'Di masa depan yang jauh, umat manusia bertahan hidup di alam semesta
 deskripsi : 'Download Batch Forty Milleniums of Cultivation Subtitle Indonesia'
 keywords : 'Download Batch Forty Milleniums of Cultivation Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/HHlcVU1'
-      button: 'Download'
+      button: 'Linkbox'
       size: '615.12 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IJeIV04'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.13 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vY4jGrF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.22 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/GJzCyLb'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.36 GB'
     
     - quality: '4K'
@@ -71,22 +72,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/E62NyBh'
-      button: 'Download'
+      button: 'Linkbox'
       size: '412.41 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ILod273'
-      button: 'Download'
+      button: 'Linkbox'
       size: '799.57 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/P2vtWNn'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.37 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/R2mltSs'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.99 GB'
     
     - quality: '4K'

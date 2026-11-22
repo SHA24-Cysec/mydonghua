@@ -30,7 +30,8 @@ sinopsis : 'Tales of Herding Gods mengisahkan Qin Mu, seorang pemuda yang dibesa
 deskripsi : 'Download Batch Tales of Herding Gods Subtitle Indonesia'
 keywords : 'Download Batch Tales of Herding Gods Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -46,17 +47,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/HpM8FTue'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.46 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/mJzZvhGP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.81 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VWvDe1Sh'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.03 GB'
     
     - quality: '4K'
@@ -76,17 +77,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vBzE1qbi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.44 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/isca9nSv'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.80 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/AtjG88TH'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8 GB'
     
     - quality: '4K'
@@ -106,17 +107,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/7p6Z1E2N'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.68 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/kVHKEapU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/jg6rGYCS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.29 GB'
     
     - quality: '4K'
@@ -136,17 +137,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/N21t1fLn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.52 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/iBL2Z6mE'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.59 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Nnqt9UaZ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.81 GB'
     
     - quality: '4K'
@@ -166,17 +167,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/R9ZNJZE6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.37 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/R3N59Ust'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.44 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hf5ni7xM'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.70 GB'
     
     - quality: '4K'
@@ -196,17 +197,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/kmfpbr9hp16s139/Anichin.best_Tal.Her.God.Ep51-60_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.36 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3q42gjtkoq41vrq/Anichin.best_Tal.Her.God.Ep51-60_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.36 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/aticbh4jjt4c0wl/Anichin.best_Tal.Her.God.Ep51-60_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7.31 GB'
     
     - quality: '4K'

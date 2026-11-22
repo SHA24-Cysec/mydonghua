@@ -37,7 +37,8 @@ sinopsis : 'Pada Season 3, perjalanan sang tokoh utama memasuki fase yang jauh l
 deskripsi : 'Download Batch Lord of Universe Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Lord of Universe Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1eujigarXiKsdvXlsIS0D-XUKFeKhZDOF&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/45422861'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.62 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/45422865'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.51 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/45422866'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.63 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/54419124'
-      button: 'Download'
+      button: 'AceFile'
       size: '977.31 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/54419128'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.62 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/54419131'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.75 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/54419138'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.82 GB'
     
     - quality: '4K'
@@ -108,22 +109,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/56487599'
-      button: 'Download'
+      button: 'AceFile'
       size: '1 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/56487602'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.64 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/56487605'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.72 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/56487607'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.98 GB'
     
     - quality: '4K'
@@ -148,7 +149,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://mega.nz/file/4tVS3BrL#QwihuqpE0Lt1lihdNIaMHFMhcRp8E4i3rKgqwjIgMzc0/8A/AA/A4M/B7Yb/85/D3Hh/C1/C52/A7/C18/8Bz/CA/82/AC/223'
-      button: 'Download'
+      button: 'MEGA'
       size: '2.17 GB'
     
     - quality: '1080p'
@@ -168,22 +169,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/68498389'
-      button: 'Download'
+      button: 'AceFile'
       size: '700.92 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/68498393'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.31 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/68498397'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.16 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/68498400'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.47 GB'
     
     - quality: '4K'
@@ -198,22 +199,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/74004821'
-      button: 'Download'
+      button: 'AceFile'
       size: '630.73 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/74004823'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.19 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/74004825'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.03 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/74004827'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.21 GB'
     
     - quality: '4K'
@@ -228,22 +229,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=w5XSIPVC0Xb7oQRzg1MEwQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '521.9 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=w5XSIPVC0Xb7oQRzg1MEwQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=w5XSIPVC0Xb7oQRzg1MEwQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.8 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=w5XSIPVC0Xb7oQRzg1MEwQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.8 GB'
     
     - quality: '4K'
@@ -258,22 +259,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/tmbFp1e'
-      button: 'Download'
+      button: 'Linkbox'
       size: '556.96 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/SFBgEgD'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.02 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/OMbNhFG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.65 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/vDGCGy8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.83 GB'
     
     - quality: '4K'
@@ -288,22 +289,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/AAOjQh3'
-      button: 'Download'
+      button: 'Linkbox'
       size: '571.22 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/3grI8Bc'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/2cIv2oG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.87 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/ciytfWt'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.79 GB'
     
     - quality: '4K'
@@ -318,22 +319,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/h3O4qAL'
-      button: 'Download'
+      button: 'Linkbox'
       size: '509.48 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/n6D0wwE'
-      button: 'Download'
+      button: 'Linkbox'
       size: '956.77 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/VDrGfKK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.84 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/av1q53A'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.90 GB'
     
     - quality: '4K'
@@ -348,22 +349,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/iHo3a2c'
-      button: 'Download'
+      button: 'Linkbox'
       size: '161.98 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/9cfUsmV'
-      button: 'Download'
+      button: 'Linkbox'
       size: '301.74 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/l2Bs3Ya'
-      button: 'Download'
+      button: 'Linkbox'
       size: '758.66 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/x9NAThW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.24 GB'
     
     - quality: '4K'

@@ -29,7 +29,8 @@ sinopsis : 'Lin Yun, seorang pemuda yang bereinkarnasi sebagai budak pedang di S
 deskripsi : 'Download Batch Ancient Lords Subtitle Indonesia'
 keywords : 'Download Batch Ancient Lords Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,17 +45,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/f8nqspmhinl6ywx/Anichin.best_Anci.Lords.Ep1-16_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mr3y6xdv317ajnd/Anichin.best_Anci.Lords.Ep1-16_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/p7s7l4eo3ymbqmt/Anichin.best_Anci.Lords.Ep1-16_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '4K'

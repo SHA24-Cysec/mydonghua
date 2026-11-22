@@ -32,7 +32,8 @@ sinopsis : 'Qin Yichen menguasai teknik pemurnian pil terbaik di daratan dan nam
 deskripsi : 'Download Batch Grandmaster of Alchemy Subtitle Indonesia'
 keywords : 'Download Batch Grandmaster of Alchemy Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,19 +44,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/elgLhMv'
-      button: 'Download'
+      button: 'Linkbox'
       size: '377.12 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/YANs0i2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '686.95 MB'
     - quality: '720p'
       link: 'https://lbx.to/f/1KLyNy0'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.43 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/ajvnVj9'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.25 GB'
     - quality: '4K'
       link: ''

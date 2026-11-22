@@ -29,7 +29,8 @@ sinopsis : 'Luoyang Divine Youth sekelompok pemuda berbakat yang terlibat dalam 
 deskripsi : 'Download Batch Luoyang Divine Youth Subtitle Indonesia'
 keywords : 'Download Batch Luoyang Divine Youth Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/70471005'
-      button: 'Download'
+      button: 'AceFile'
       size: '701.72 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/70471007'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.37 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/70471010'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.40 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/70471016'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.71 GB'
     
     - quality: '4K'

@@ -31,7 +31,8 @@ sinopsis : 'Di dunia fantasi penuh kultivasi, legenda menyebutkan keberadaan Dew
 deskripsi : 'Download Batch Rise of the Dragon Subtitle Indonesia'
 keywords : 'Download Batch Rise of the Dragon Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/r2n5rDV'
-      button: 'Download'
+      button: 'Linkbox'
       size: '668.26 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/DJfyezS'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.15 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/9b0zkH4'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/cVyZH4f'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.78 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/eH5Gyvr'
-      button: 'Download'
+      button: 'Linkbox'
       size: '616.57 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/uVK1WYC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/aeOl9Cg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.86 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/cqVLD7B'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.85 GB'
     
     - quality: '4K'

@@ -32,7 +32,8 @@ sinopsis : 'My Heroic Husband seorang pria modern bernama Ning Yi yang tiba-tiba
 deskripsi : 'Download Batch My Heroic Husband Subtitle Indonesia'
 keywords : 'Download Batch My Heroic Husband Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,12 +49,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ckXHVEfQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.47 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/seuKv1WL'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.70 GB'
     
     - quality: '1080p'

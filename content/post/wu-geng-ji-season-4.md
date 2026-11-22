@@ -44,7 +44,8 @@ sinopsis : 'Perang yang ditabuh Wu Geng akhirnya sampai ke gerbang para dewa. Se
 deskripsi : 'Download Batch Wu Geng Ji Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Wu Geng Ji Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -65,12 +66,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1auaGL1KWCW-WaLkyhyZ7o2Mg4faIbycU&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.30 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/egwcn8QH'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.69 GB'
     
     - quality: '4K'
@@ -95,12 +96,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1By2eGABpEEkXhx7AEGxVuwCyNzbFVGyJ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.30 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/QWJAN3nf'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.35 GB'
     
     - quality: '4K'
@@ -115,22 +116,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/sXB9DyM'
-      button: 'Download'
+      button: 'Linkbox'
       size: '765.47 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ZysNzVM'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/zFurvAZ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.79 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/OCXwl6a'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.15 GB'
     
     - quality: '4K'
@@ -145,22 +146,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/KM2fVU7'
-      button: 'Download'
+      button: 'Linkbox'
       size: '780.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/fj1nEbC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.51 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/emXklID'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.14 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/0dkqqbI'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.79 GB'
     
     - quality: '4K'

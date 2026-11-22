@@ -41,7 +41,8 @@ sinopsis : 'Meng Qi Shi Shen Season 2 melanjutkan kisah Ye Jiayao, seorang koki 
 deskripsi : 'Download Batch Meng Qi Shi Shen Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Meng Qi Shi Shen Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1TpGaByacdNtryL4k_AI0mooKQuRQIVJb&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '566.24 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1OthlwdYZ8j7mhkvDhcuzlE3c_tMTJJXn&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.91 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/67879727'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.07 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1jCIPrSFDaQwSDPS_cN9bKUMMWgFETa4Z&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.50 GB'
     
     - quality: '4K'

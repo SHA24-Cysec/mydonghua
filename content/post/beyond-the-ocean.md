@@ -34,7 +34,8 @@ sinopsis : 'Pangeran Mahkota Jianwen menyaksikan pembunuhan kaisar oleh Laksaman
 deskripsi : 'Download Batch Beyond the Ocean Subtitle Indonesia'
 keywords : 'Download Batch Beyond the Ocean Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,22 +45,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=nvJETSJSIqe29_KDvDiEwg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '505 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=nvJETSJSIqe29_KDvDiEwg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=nvJETSJSIqe29_KDvDiEwg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.2 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=nvJETSJSIqe29_KDvDiEwg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.7 GB'
     
     - quality: '4K'

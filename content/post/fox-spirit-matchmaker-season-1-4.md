@@ -40,7 +40,8 @@ sinopsis : 'Fox Spirit Matchmaker menceritakan tentang dunia di mana manusia dan
 deskripsi : 'Download Batch Fox Spirit Matchmaker Season 1-4 Subtitle Indonesia'
 keywords : 'Download Batch Fox Spirit Matchmaker Season 1-4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,12 +52,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/txgYNANb'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.01 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1abGPCslZBIDM67XIguCjOEV6W8oK0Yrg&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.00 GB'
     
     - quality: '720p'

@@ -39,7 +39,8 @@ sinopsis : 'Kisah Jiang Hao Yi, seorang siswa biasa yang tiba-tiba menjadi pusat
 deskripsi : 'Download Batch Cupids Chocolates Subtitle Indonesia'
 keywords : 'Download Batch Cupids Chocolates Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,12 +55,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11oV3BfDKOf-LNQCtACVJSE5Mx4xPOyuL&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '815.11 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1nYvEV4-M0qtPLfKsJr6_OoU2ec1ozHEm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.46 GB'
     
     - quality: '1080p'

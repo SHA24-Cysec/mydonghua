@@ -40,7 +40,8 @@ sinopsis : 'Perjalanan Tang Sanzang, seorang biksu muda, bersama tiga muridnya: 
 deskripsi : 'Download Batch Xi Xing Ji Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,17 +51,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=15A9i5qLQfKaQPgxE1XVdKK_KA57uEJji&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '746.90 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1Hdh1pc9Wz7Y4__1KbR8yabQFM6-M64f7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3qvkq0e5ym40aho/%255BAnichin%255D%255BXi_Xing_Ji%255D%255B720p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.73 GB'
     
     - quality: '1080p'

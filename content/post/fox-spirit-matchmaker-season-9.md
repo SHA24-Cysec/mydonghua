@@ -42,7 +42,8 @@ sinopsis : 'Di Season 9, kisah kembali berpusat pada misi para matchmaker rubah 
 deskripsi : 'Download Batch Fox Spirit Matchmaker Season 9 Subtitle Indonesia'
 keywords : 'Download Batch Fox Spirit Matchmaker Season 9 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,12 +53,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1oA3_t65cRbEu2CbAlbuHGcUvcN-_OEia&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '423.15 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1rgcbEUc50eDU4EQHwpuW2wSh7pCcVBFf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '853.83 MB'
     
     - quality: '720p'

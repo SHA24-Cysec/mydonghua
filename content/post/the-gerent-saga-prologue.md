@@ -30,7 +30,8 @@ sinopsis : 'Di dunia yang kekuasaan dan warisan kuno, The Gerent Saga: Prologue 
 deskripsi : 'Download Batch The Gerent Saga Prologue Subtitle Indonesia'
 keywords : 'Download Batch The Gerent Saga Prologue Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,17 +41,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1NKNIIvYUK39PvUa7wcRetC41rOnrgAJn&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '538.44 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51765725'
-      button: 'Download'
+      button: 'AceFile'
       size: '960.13 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=11K2AbMhNqGA3av89tBbF0vJRx9n3n9kZ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.11 GB'
     
     - quality: '1080p'

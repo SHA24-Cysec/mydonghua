@@ -40,7 +40,8 @@ sinopsis : 'Yi Nian Yong Heng Bai Xiaochun, seorang pemuda yang penuh rasa takut
 deskripsi : 'Download Batch Yi Nian Yong Heng Subtitle Indonesia'
 keywords : 'Download Batch Yi Nian Yong Heng Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,17 +57,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5C62JETe'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.44 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DPrCM5Uk'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.34 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8nPbN3fN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.12 GB'
     
     - quality: '4K'
@@ -86,17 +87,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/eZt4qJav'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.95 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/FHMxdGyF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.06 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/fFLyzC2u'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.47 GB'
     
     - quality: '4K'

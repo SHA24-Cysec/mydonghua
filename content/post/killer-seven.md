@@ -35,7 +35,8 @@ sinopsis : 'Di balik profesinya sebagai tukang potong rambut, Seven menyimpan id
 deskripsi : 'Download Batch Killer Seven Subtitle Indonesia'
 keywords : 'Download Batch Killer Seven Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,17 +46,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1DepLgdpRsWVCEgSro6sBkLVJuT0OrmiA&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '227 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=14RMyTaSMOTLzxgPbZdjCduDeJJZIb_Mu&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '409 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1_k_aMRU3kY0A6giigowu7XmkMUdOuKxA&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '807 MB'
     
     - quality: '1080p'

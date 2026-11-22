@@ -39,7 +39,8 @@ sinopsis : 'Setelah melalui, Xiao Yan terus meningkatkan kekuatannya di bawah bi
 deskripsi : 'Download Batch Battle Through the Heavens S2 Special Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens S2 Special Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1SMvCkvvzlUkdb7u-eBHEoTZ0ng5sB_nl&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '138.03 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1rwj2mmYGKxwLC50qPuzJyMjsri4OvmOt&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '248.15 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1av3612kFlV_V5sJ9s0M18lyQl4wGCnlX&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '454.57 MB'
     
     - quality: '1080p'

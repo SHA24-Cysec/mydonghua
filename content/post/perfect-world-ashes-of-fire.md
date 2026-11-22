@@ -54,21 +54,21 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/yv7ns701usxq1hs/Anichin.best_Per.Wor.Movi.Ep1-3_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/4ds1oifr6ynnpc2/Anichin.best_Per.Wor.Movi.Ep1-3_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/97kh4et72s43cua/Anichin.best_Per.Wor.Movi.Ep1-3_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '4K'
       link: 'https://www.mediafire.com/file/7syxu0uamq3fj2c/Anichin.best_Per.Wor.Movi.Ep1-3_4K.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
 ---

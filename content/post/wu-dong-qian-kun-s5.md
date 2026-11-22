@@ -55,7 +55,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=18az4tj9xjZNgIvJGjWyShoVmdLTWGUmV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.8 GB'
     
     - quality: '720p'

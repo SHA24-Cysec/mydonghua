@@ -31,7 +31,8 @@ sinopsis : 'Chu Feng awalnya adalah murid biasa di Sekte Naga Biru (Qinglong S
 deskripsi : 'Download Batch Martial God Asura Subtitle Indonesia'
 keywords : 'Download Batch Martial God Asura Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/shzcwc09xjnwnr7/%255BAnichin%255D%255BMGA%255D%255B1-10%255D%255B360p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '406 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/6evsgqvezo5w0o7/%255BAnichin%255D%255BMGA%255D%255B1-10%255D%255B480p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '752 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/6jd6sc80pczljkl/%255BAnichin%255D%255BMGA%255D%255B1-10%255D%255B720p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/pukz46pb4wr5ooi/%255BAnichin%255D%255BMGA%255D%255B1-10%255D%255B1080p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/ik0gfrg0twm063k/%255BAnichin%255D%255BMGA%255D%255B11-16%255D%255B360p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '312 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/kh1lvko19vkyiaa/%255BAnichin%255D%255BMGA%255D%255B11-16%255D%255B480p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '585 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/39dnbdvr9p4q4vs/%255BAnichin%255D%255BMGA%255D%255B11-16%255D%255B720p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/bop6kimj6ja9evd/%255BAnichin%255D%255BMGA%255D%255B11-16%255D%255B1080p%255D.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '4K'

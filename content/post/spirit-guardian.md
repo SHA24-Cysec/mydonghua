@@ -37,7 +37,8 @@ sinopsis : 'Dou Hun Wei Zhi Xuan Yu Qi Yuan (Spirit Guardian) adalah donghua ber
 deskripsi : 'Download Batch Spirit Guardian Subtitle Indonesia'
 keywords : 'Download Batch Spirit Guardian Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1x_KQz6i2L3N_ubOS04KLn07Wa93whnvs&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '631.41 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=15i1gnfHkAdjDUdlsrauTQxyuOB2VsxOr&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '915.51 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1SPw36che8Opcx5kU3mf7pc5vDFIK61ZO&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.46 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1VJLi6UUHPPWAeW41DvYZkNZeDmIH5yjR&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.31 GB'
     
     - quality: '4K'

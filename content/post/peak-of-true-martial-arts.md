@@ -31,7 +31,8 @@ sinopsis : 'Peak of True Martial Arts seorang pemuda yang bertekad menembus bata
 deskripsi : 'Download Batch Peak of True Martial Arts Subtitle Indonesia'
 keywords : 'Download Batch Peak of True Martial Arts Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1HjUH_CltRY8edLaZV4thI6r-hIhtcCdb&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '574.15 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1kOhp5IH5ggBDwwjA38Js-QG1RD2LOilw&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/68593029'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.75 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1dh3D7MBAmXQ56JdpqMzzx7XQcf2swr__&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.57 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1IgNC68MBroLPyODssJEj4xIilG1zvr-p&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '618.31 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/74004782'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.14 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=10NoNvl_CqNQ985ph-XqQptq4lGzJ3ISU&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.80 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1fEL6vu6laHYOZvXlrGIxrKHSEr7ij8DS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.77 GB'
     
     - quality: '4K'
@@ -107,7 +108,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/cjrRVsf9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.28 GB'
     
     - quality: '720p'
@@ -117,7 +118,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NPJg3Jo4'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.75 GB'
     
     - quality: '4K'
@@ -142,12 +143,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/9m4pdddg6gskmkx/Anichin.best_Peak.Tru.Martial.Ep91-140_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.23 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/4FQ7JyDK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.3 GB'
     
     - quality: '4K'
@@ -172,12 +173,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/coot3hl28cnncyd/Anichin.best_Peak.Tru.Martial.Ep141-196_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.57 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/mw2cbi1e17pi08v/Anichin.best_Peak.Tru.Martial.Ep141-196_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.18 GB'
     
     - quality: '4K'

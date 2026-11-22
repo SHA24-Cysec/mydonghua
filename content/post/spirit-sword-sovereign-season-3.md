@@ -38,7 +38,8 @@ sinopsis : 'Spirit Sword Sovereign Season 3 melanjutkan perjalanan Chu Xing Yun 
 deskripsi : 'Download Batch Spirit Sword Sovereign Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Spirit Sword Sovereign Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44706789'
-      button: 'Download'
+      button: 'AceFile'
       size: '990.37 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706792'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706797'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.99 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/44706798'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.37 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44706802'
-      button: 'Download'
+      button: 'AceFile'
       size: '740 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706805'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706807'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.55 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/44706809'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.38 GB'
     
     - quality: '4K'

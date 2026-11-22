@@ -32,7 +32,8 @@ sinopsis : 'Di Alam Cangyun, faksi Immortal dan Iblis terus berperang tanpa hent
 deskripsi : 'Download Batch Legend of Lotus Fairy Sword Subtitle Indonesia'
 keywords : 'Download Batch Legend of Lotus Fairy Sword Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,19 +44,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/IPh2S6x'
-      button: 'Download'
+      button: 'Linkbox'
       size: '510.67 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/MCEkfTa'
-      button: 'Download'
+      button: 'Linkbox'
       size: '947.53 MB'
     - quality: '720p'
       link: 'https://lbx.to/f/i8zO8kH'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.14 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/UK1h3e7'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.48 GB'
     - quality: '4K'
       link: ''

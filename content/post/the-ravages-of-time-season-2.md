@@ -40,7 +40,8 @@ sinopsis : 'Donghua The Ravages of Time Season 2 melanjutkan kisah penuh strateg
 deskripsi : 'Download Batch The Ravages of Time Season 2 Subtitle Indonesia'
 keywords : 'Download Batch The Ravages of Time Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,17 +57,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/2joMkJpq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.97 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/iB2DgGQo'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/xJruip19'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.2 GB'
     
     - quality: '4K'

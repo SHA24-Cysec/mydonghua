@@ -30,7 +30,8 @@ sinopsis : 'Xie Lian, mantan pangeran kerajaan Xian Le, pernah naik ke alam Surg
 deskripsi : 'Download Batch Heaven Official Blessing Subtitle Indonesia'
 keywords : 'Download Batch Heaven Official Blessing Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Yo7Pl3t1HVuM_f3bjYvhcDo5xsYY6Cqr&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.10 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1kts5JsZRTevrvjOkvx62pF2NgsubvuzB&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1ZXq6ig7miemVu0MaZKXPKIjXpvHMPWbl&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.03 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1cTEe1HeahqmleJqlsNm-ech0lDn-mqBv&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.25 GB'
     
     - quality: '4K'

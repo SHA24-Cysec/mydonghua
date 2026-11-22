@@ -30,7 +30,8 @@ sinopsis : 'Seorang pria modern bernama Chen Rui, yang tanpa sengaja terjerat da
 deskripsi : 'Download Batch Law of the Devil Subtitle Indonesia'
 keywords : 'Download Batch Law of the Devil Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -46,17 +47,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/kkxgJDkf'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Vv9h5PXN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.49 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/TWQG6zx9'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.85 GB'
     
     - quality: '4K'
@@ -76,17 +77,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Mb1cBdgY'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.41 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/HmchoisN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.75 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/1BYq1SXy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7 GB'
     
     - quality: '4K'

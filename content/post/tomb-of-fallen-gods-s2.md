@@ -55,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/sjc8kv79cdkj21q/Anichin.best_Tom.Fa.God.S2.Ep1-15_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/5hps1mq1wi00l18/Anichin.best_Tom.Fa.God.S2.Ep1-15_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/41z0tohggh7pykr/Anichin.best_Tom.Fa.God.S2.Ep1-15_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8 GB'
     
     - quality: '4K'
@@ -84,17 +84,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/zte0lh782uf9hm4/Anichin.best_Tom.Fa.God.S2.Ep16-27End_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/rgrj2mfa2c52u5q/Anichin.best_Tom.Fa.God.S2.Ep16-27End_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/8lnlrq159db1zzm/Anichin.best_Tom.Fa.God.S2.Ep16-27End_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'

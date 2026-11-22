@@ -28,7 +28,8 @@ sinopsis : 'Mofa Gongzhu De Xiao Fannao mengisahkan kehidupan seorang putri ibli
 deskripsi : 'Download Batch Mofa Gongzhu De Xiao Fannao Subtitle Indonesia'
 keywords : 'Download Batch Mofa Gongzhu De Xiao Fannao Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/pDy12hyi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '739 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Lr8aYVjS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.68 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/5yRwX3p1'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.71 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/JGj9KtpK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.74 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : '6.000 tahun lalu, umat manusia nyaris punah akibat invasi ras iblis 
 deskripsi : 'Download Batch Throne of Seal Subtitle Indonesia'
 keywords : 'Download Batch Throne of Seal Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Yh5DM7jF'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.19 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/5yHR3M5y'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.75 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Azqxo96c'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.30 GB'
     
     - quality: '4K'
@@ -84,17 +85,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vkGzwtEj'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.91 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/URuRogdh'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.32 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/9vANRvF7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.5 GB'
     
     - quality: '4K'
@@ -114,17 +115,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5u79wybo7x7zvdy/Anichin.best_Thro.ofSea.Ep51-65_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/pvi1l8y4fqq4m4o/Anichin.best_Thro.ofSea.Ep51-65_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/zxswb9ismijml6x/Anichin.best_Thro.ofSea.Ep51-65_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'
@@ -144,17 +145,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/yywro9KR'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.01 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/8osCHED6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.94 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/HnNpEWWV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.2 GB'
     
     - quality: '4K'
@@ -174,17 +175,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/rwSShvfG'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.41 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ozpc8nzyo36xjhv/Anichin.best_Thro.ofSea.Ep81-95_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/oe0vb1sj439ss78/Anichin.best_Thro.ofSea.Ep81-95_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '10 GB'
     
     - quality: '4K'
@@ -204,17 +205,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/9Pi8YHBT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.16 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/neopo3pa1g7ofcg/Anichin.best_Thro.ofSea.Ep96-110_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/ry4mula1pa0jnxv/Anichin.best_Thro.ofSea.Ep96-110_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '10 GB'
     
     - quality: '4K'
@@ -234,17 +235,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/40kjivx09tvg7gm/Anichin.best_Thro.ofSea.Ep111-120_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/5slpm9tqi4tjbrv/Anichin.best_Thro.ofSea.Ep111-120_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ihUE6XRE'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.55 GB'
     
     - quality: '4K'
@@ -264,17 +265,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/oaz3g2t32jqptf3/Anichin.best_Thro.ofSea.Ep121-135_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/09ojxhi9h70x98r/Anichin.best_Thro.ofSea.Ep121-135_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/JcYnQ9Ns'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.7 GB'
     
     - quality: '4K'
@@ -294,17 +295,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/XayWcHSB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.34 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/RBi9e25k'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.26 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/x8dd1sXq'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.35 GB'
     
     - quality: '4K'
@@ -324,17 +325,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/4nq2il60ufvbv47/Anichin.best_Thro.ofSea.Ep146-155_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3f8xb0ooqp35rlw/Anichin.best_Thro.ofSea.Ep146-155_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/xgjk5cl1ap29oek/Anichin.best_Thro.ofSea.Ep146-155_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'
@@ -354,17 +355,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/GoAat6B4'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.30 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/NL3cjyBa'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.07 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/9vithxnA'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10 GB'
     
     - quality: '4K'
@@ -384,17 +385,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/g7pT7aW3'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.11 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/3vmZjzaM'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.69 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/BTRJDWdC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.42 GB'
     
     - quality: '4K'

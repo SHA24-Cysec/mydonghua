@@ -39,7 +39,8 @@ sinopsis : 'Kisahnya bermula ketika Chen Nan, seorang pemuda yang sebelumnya mer
 deskripsi : 'Download Batch Tomb of Fallen Gods Subtitle Indonesia'
 keywords : 'Download Batch Tomb of Fallen Gods Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/TkVm8yeC'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '567 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Bsx4tChB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/JWzviSj8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/HVDTfQd5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.01 GB'
     
     - quality: '4K'
@@ -80,22 +81,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/u2TYjMg5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '472 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vUtCVDPn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '899.70 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/wVBXgTq4'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.77 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/PkMgKNhA'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.55 GB'
     
     - quality: '4K'

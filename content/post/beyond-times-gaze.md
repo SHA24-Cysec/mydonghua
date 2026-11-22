@@ -41,7 +41,8 @@ sinopsis : 'Di dunia tempat batas antara masa lalu dan masa depan mulai runtuh, 
 deskripsi : 'Download Batch Beyond Time’s Gaze Subtitle Indonesia'
 keywords : 'Download Batch Beyond Time’s Gaze Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,17 +58,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/me73Pmjd'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.4 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/zFbwyVSU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.48 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/jHPNNVne'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.59 GB'
     
     - quality: '4K'
@@ -87,17 +88,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/JwM19js5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.24 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bb9yaSQA'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.32 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/kZuqWC79'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.38 GB'
     
     - quality: '4K'

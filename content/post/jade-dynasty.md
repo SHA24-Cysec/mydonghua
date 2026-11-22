@@ -31,7 +31,8 @@ sinopsis : 'Jade Dynasty seorang pemuda bernama Zhang Xiaofan, yatim piatu yang 
 deskripsi : 'Download Batch Jade Dynasty Subtitle Indonesia'
 keywords : 'Download Batch Jade Dynasty Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,17 +48,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WWUSaUUb'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.71 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=18175AOzzBIqsvg9HpmdjVO8su9C1Q0ho&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '6.52 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/9FDLBmrW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.4 GB'
     
     - quality: '4K'
@@ -77,17 +78,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/v6kGyCx5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.62 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ApxAziuy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.29 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VAm49sWX'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '9.37 GB'
     
     - quality: '4K'
@@ -107,17 +108,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/s9smufffxy6wbpp/Anichin.best_Jade.Dy.Ep41-52_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.22 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/k8ki6duuce8x2mn/Anichin.best_Jade.Dy.Ep41-52_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/v5oMhDfN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.69 GB'
     
     - quality: '4K'
@@ -137,17 +138,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/n2lcjsga8nnqd2h/Anichin.best_Jade.Dy.Ep53-70_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.64 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/q4xus1yls7wtqup/Anichin.best_Jade.Dy.Ep53-70_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/hk7rik3gege0qit/Anichin.best_Jade.Dy.Ep53-70_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8.97 GB'
     
     - quality: '4K'
@@ -167,17 +168,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/q3cboag76aq2jid/Anichin.best_Jade.Dy.Ep71-78_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.11 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/i8ycry2khmtlsns/Anichin.best_Jade.Dy.Ep71-78_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.03 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/8gp4qavaidk5x7b/Anichin.best_Jade.Dy.Ep71-78_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.79 GB'
     
     - quality: '4K'

@@ -37,7 +37,8 @@ sinopsis : 'Qin Nan, seorang pemuda dari keluarga sederhana yang hidup di dunia 
 deskripsi : 'Download Batch Peerless Battle Spirit Subtitle Indonesia'
 keywords : 'Download Batch Peerless Battle Spirit Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,17 +54,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/9lsd5fv9ty22whm/Anichin.best_Peer.Bat.Spir.Ep1-35_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/9osng7qn7imyk4u/Anichin.best_Peer.Bat.Spir.Ep1-35_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/4y9lt2oydon89y5/Anichin.best_Peer.Bat.Spir.Ep1-35_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.62 GB'
     
     - quality: '4K'
@@ -83,17 +84,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/1ncece11evmclgx/Anichin.best_Peer.Bat.Spir.Ep36-70_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.18 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/638fbknwkparazs/Anichin.best_Peer.Bat.Spir.Ep36-70_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/c47gkkfshgj9ld9/Anichin.best_Peer.Bat.Spir.Ep36-70_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.57 GB'
     
     - quality: '4K'
@@ -113,17 +114,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/rbm26gkxppss3bp/Anichin.best_Peer.Bat.Spir.Ep71-120_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.92 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/q4xus1yls7wtqup/Anichin.best_Jade.Dy.Ep53-70_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/gdjqpd2sobnwcvu/Anichin.best_Peer.Bat.Spir.Ep71-120_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.44 GB'
     
     - quality: '4K'
@@ -143,17 +144,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/tx1dk1a465gl74t/Anichin.best_Peer.Bat.Spir.Ep121-140_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.14 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/i8ycry2khmtlsns/Anichin.best_Jade.Dy.Ep71-78_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.03 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/8gp4qavaidk5x7b/Anichin.best_Jade.Dy.Ep71-78_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.79 GB'
     
     - quality: '4K'

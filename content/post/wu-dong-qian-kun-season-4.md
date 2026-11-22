@@ -38,7 +38,8 @@ sinopsis : 'Wu Dong Qian Kun Season 4 melanjutkan perjalanan Lin Dong setelah ia
 deskripsi : 'Download Batch Wu Dong Qian Kun Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Wu Dong Qian Kun Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ojc3dYVa'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.58 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SS7Jke22'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.89 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/eheV3qBy'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.58 GB'
     
     - quality: '4K'

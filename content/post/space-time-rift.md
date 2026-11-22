@@ -29,7 +29,8 @@ sinopsis : 'Seorang pemuda bernama Li Yun, yang hidup di era futuristik di mana 
 deskripsi : 'Download Batch Space Time Rift Subtitle Indonesia'
 keywords : 'Download Batch Space Time Rift Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,17 +40,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '715.50 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.40 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.60 GB'
     
     - quality: '1080p'

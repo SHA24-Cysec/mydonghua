@@ -41,7 +41,8 @@ sinopsis : 'Shi Jiang, pemuda biasa yang tanpa sengaja mendapatkan kemampuan dan
 deskripsi : 'Download Batch Wo Shi Da Shenxian Subtitle Indonesia'
 keywords : 'Download Batch Wo Shi Da Shenxian Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1o6qJ2QoEkqjggxA5yhP5BteRM9-1EbV_&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.03 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11poaPjYUyztd00FnQr54MDCA8mdfzTl0&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.06 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1LTVfuMS68DxgeJ-XDoPs7XoL8ZHbQiJR&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.51 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1UdFwcyNFrqYSGgFvLEFUrFW6NnDGePxO&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.90 GB'
     
     - quality: '4K'

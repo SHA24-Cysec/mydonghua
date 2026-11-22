@@ -38,7 +38,8 @@ sinopsis : 'The Shape of the Wind 2: Siam Era melanjutkan kisah petualangan penu
 deskripsi : 'Download Batch The Shape of the Wind 2 Siam Era Subtitle Indonesia'
 keywords : 'Download Batch The Shape of the Wind 2 Siam Era Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/UFa9jTA'
-      button: 'Download'
+      button: 'Linkbox'
       size: '898.47 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/8AdPpY0'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.59 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/2z3KLau'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.38 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/rT9usNa'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.57 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Seorang pemuda yang menyadari bahwa kekuatan dan status tidak selalu
 deskripsi : 'Download Batch Make Money to Be King Subtitle Indonesia'
 keywords : 'Download Batch Make Money to Be King Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/V3gwhHc'
-      button: 'Download'
+      button: 'Linkbox'
       size: '712.54 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/xAH5Goh'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.41 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/fYfJ3ay'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.97 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/dWhpfBJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.24 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/npsD5cU'
-      button: 'Download'
+      button: 'Linkbox'
       size: '671.89 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/t6mlJqY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.36 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/OBIxCCy'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/HroYQFu'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.36 GB'
     
     - quality: '4K'
@@ -109,22 +110,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/tiFqvMQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '710.74 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/HSqQVB1'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.3 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/nd6HHAM'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.59 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/qdIWuR5'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.29 GB'
     
     - quality: '4K'

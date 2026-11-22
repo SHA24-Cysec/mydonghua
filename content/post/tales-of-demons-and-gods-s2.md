@@ -41,7 +41,8 @@ sinopsis : '"Tales of Demons and Gods Season 2" melanjutkan perjalanan Nie Li, s
 deskripsi : 'Download Batch Tales of Demons and Gods S2 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1NtVVgdy4NB4pFmSuTY7pyG0JHYop48SD&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '736.59 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1cSIVK13hoalmWE1GxRDMuThy71OMseOQ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.3 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1X6hroPKkFnX9G7z0PxM6j7mJBubQNaxG&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2 GB'
     
     - quality: '1080p'

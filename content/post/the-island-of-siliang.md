@@ -28,7 +28,8 @@ sinopsis : 'Ceritanya berfokus pada Tu Li, seorang gadis muda yang lahir di pula
 deskripsi : 'Download Batch The Island of Siliang Subtitle Indonesia'
 keywords : 'Download Batch The Island of Siliang Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -38,22 +39,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1oLziefB95gTGKC3kIUUsI858MqJkLcOr&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.84 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1NEJoSFw7t5DHRv9H2AdQ3_2NabwmNqz-&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.16 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=184cdx7BzRFyYlPkHNz9X2ZZmQCPhLlRv&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.44 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1ptgHJOTMCv5gs0TUsXIuS8e8U6XRr2Zm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '8.32 GB'
     
     - quality: '4K'

@@ -41,7 +41,8 @@ sinopsis : '"Tales of Demons and Gods Season 3" melanjutkan kisah Nie Li, seoran
 deskripsi : 'Download Batch Tales of Demons and Gods Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1EBpSHHQBJRFDbs60TgC9THmovmpEk40x&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '614.84 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/34394087'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/71KXWeax'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.08 GB'
     
     - quality: '1080p'

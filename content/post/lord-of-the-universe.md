@@ -37,7 +37,8 @@ sinopsis : 'Seorang pemuda jenius yang terlahir di dunia kultivasi penuh hukum r
 deskripsi : 'Download Batch Lord of the Universe Subtitle Indonesia'
 keywords : 'Download Batch Lord of the Universe Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44777815'
-      button: 'Download'
+      button: 'AceFile'
       size: '731.63 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44777818'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.8 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44777820'
-      button: 'Download'
+      button: 'AceFile'
       size: '3 GB'
     
     - quality: '1080p'
@@ -78,17 +79,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44777822'
-      button: 'Download'
+      button: 'AceFile'
       size: '670.15 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44777825'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.66 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44777827'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.97 GB'
     
     - quality: '1080p'

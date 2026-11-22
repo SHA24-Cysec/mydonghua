@@ -41,7 +41,8 @@ sinopsis : 'Musim kelima dari donghua "Hitori no Shita: The Outcast" melanjutkan
 deskripsi : 'Download Batch Hitori No Shita the Outcast Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Hitori No Shita the Outcast Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/96676643'
-      button: 'Download'
+      button: 'AceFile'
       size: '412.42 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/96676644'
-      button: 'Download'
+      button: 'AceFile'
       size: '701.27 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/96676646'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.19 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/96676648'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.84 GB'
     
     - quality: '4K'

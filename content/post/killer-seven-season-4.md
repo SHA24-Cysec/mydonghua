@@ -34,7 +34,8 @@ sinopsis : 'Musim keempat membawa Seven ke fase paling menentukan dalam hidupnya
 deskripsi : 'Download Batch Killer Seven Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Killer Seven Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,22 +46,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/N7eLDza'
-      button: 'Download'
+      button: 'Linkbox'
       size: '352.93 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/bfRdCpd'
-      button: 'Download'
+      button: 'Linkbox'
       size: '687.23 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/L3eAeFI'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.56 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/KhhTrxK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.78 GB'
     
     - quality: '4K'

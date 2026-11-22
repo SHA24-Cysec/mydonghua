@@ -39,7 +39,8 @@ sinopsis : 'Lu Shu, seorang yatim piatu yang memiliki kekuatan spiritual unik se
 deskripsi : 'Download Batch Spare Me Great Lord Subtitle Indonesia'
 keywords : 'Download Batch Spare Me Great Lord Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/74237269'
-      button: 'Download'
+      button: 'AceFile'
       size: '646.44 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/74237272'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.18 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/74237274'
-      button: 'Download'
+      button: 'AceFile'
       size: '2 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/74237275'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.13 GB'
     
     - quality: '4K'

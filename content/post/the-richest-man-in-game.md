@@ -33,7 +33,8 @@ sinopsis : 'Seorang pemain biasa yang awalnya tidak memiliki keistimewaan dalam 
 deskripsi : 'Download Batch The Richest Man in Game Subtitle Indonesia'
 keywords : 'Download Batch The Richest Man in Game Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5MwDoRzf'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.8 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ekKKGuH2'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.21 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/xNQJuSJh'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.73 GB'
     
     - quality: '4K'

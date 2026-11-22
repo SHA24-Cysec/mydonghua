@@ -37,7 +37,8 @@ sinopsis : '100,000 Years of Refining Qi Xu Yang, seorang kultivator legendaris 
 deskripsi : 'Download Batch 100000 Years of Refining Qi Subtitle Indonesia'
 keywords : 'Download Batch 100000 Years of Refining Qi Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/pA2sYmJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '578.43 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Y4bqHNG'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/9jacUWW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.87 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/S0zyY1e'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.01 GB'
     
     - quality: '4K'

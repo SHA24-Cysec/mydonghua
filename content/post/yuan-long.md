@@ -39,7 +39,8 @@ sinopsis : 'Mengisahkan Wang Sheng, seorang prajurit pasukan khusus yang tiba-ti
 deskripsi : 'Download Batch Yuan Long Subtitle Indonesia'
 keywords : 'Download Batch Yuan Long Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1JCzPYIKTJcYVZ5SNXExb237sGc0ZyZXK&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.26 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1q7oXrIQwYaiM8pSzhyJbDYbn_tt-XVKa&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.09 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=16eRnclw-meCfWDV3DXW51jdRi5qofnD7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.15 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1SEHCUNWk7h6o0WfmhfRSDFon2s4I--L7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.03 GB'
     
     - quality: '4K'

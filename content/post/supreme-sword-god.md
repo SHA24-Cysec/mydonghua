@@ -33,7 +33,8 @@ sinopsis : 'Su Yi dulunya adalah Master Pedang Xuanjun yang dihormati di Dahuang
 deskripsi : 'Download Batch Supreme Sword God Subtitle Indonesia'
 keywords : 'Download Batch Supreme Sword God Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,19 +45,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/p2oVEEW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '516.78 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/rBE2n8N'
-      button: 'Download'
+      button: 'Linkbox'
       size: '920.06 MB'
     - quality: '720p'
       link: 'https://lbx.to/f/zqsYkcN'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.24 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/GMhX1EO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.81 GB'
     - quality: '4K'
       link: ''

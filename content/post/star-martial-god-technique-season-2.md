@@ -37,7 +37,8 @@ sinopsis : 'Donghua Star Martial God Technique Season 2 melanjutkan perjalanan Y
 deskripsi : 'Download Batch Star Martial God Technique Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Star Martial God Technique Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/EglZMeJ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '533.59 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Llb9ayO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '993.17 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vfOebM5'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.64 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9owykhZ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.6 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/piToCrY'
-      button: 'Download'
+      button: 'Linkbox'
       size: '539.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/rqg9MLT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '998.03 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/HtvjlR8'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.76 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/VNE6b1t'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.56 GB'
     
     - quality: '4K'

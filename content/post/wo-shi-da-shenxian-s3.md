@@ -59,7 +59,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/xt0oknxz36p15mg/Wo_Shi_Da_Shenxian_Season_3_%2528_1080p_%2529.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '5.77 GB'
     
     - quality: '4K'

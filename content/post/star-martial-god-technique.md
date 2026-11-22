@@ -44,7 +44,8 @@ sinopsis : 'Dua belas jalur menuju Menara Tuhan konon mengarah pada jalan keabad
 deskripsi : 'Download Batch Star Martial God Technique Subtitle Indonesia'
 keywords : 'Download Batch Star Martial God Technique Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,19 +56,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/40642440'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.32 GB'
     - quality: '480p'
       link: 'https://acefile.co/f/40642445'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.77 GB'
     - quality: '720p'
       link: 'https://acefile.co/f/40642449'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.38 GB'
     - quality: '1080p'
       link: 'https://acefile.co/f/40642453'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.94 GB'
     - quality: '4K'
       link: ''

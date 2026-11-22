@@ -40,17 +40,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/epq138g07riej2n/%255BAnichinAsia%255D%255BLegend_of_Deification%255D%255B2020%255D%255BMovie%255D.360p.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '304 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/7zrejgvc32z2kwa/%255BAnichinAsia%255D%255BLegend_of_Deification%255D%255B2020%255D%255BMovie%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '513 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/7p782jjuca5jsnd/%255BAnichinAsia%255D%255BLegend_of_Deification%255D%255B2020%255D%255BMovie%255D.%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '716 MB'
     
     - quality: '1080p'

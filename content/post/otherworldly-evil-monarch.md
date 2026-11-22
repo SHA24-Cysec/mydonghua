@@ -30,7 +30,8 @@ sinopsis : 'Menceritakan kisah Jun Xie, seorang pembunuh bayaran terkuat di duni
 deskripsi : 'Download Batch Otherworldly Evil Monarch Subtitle Indonesia'
 keywords : 'Download Batch Otherworldly Evil Monarch Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/j00nlqdtrtqxhds/Anichin.Other.Evil.Mon.Ep.1-12_360p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '964 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/n1hgmp3tgeyp9j5/Anichin.Other.Evil.Mon.Ep.1-12_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/bm1ue4gc0ncbbd1/Anichin.Other.Evil.Mon.Ep.1-12_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/d3mkxzamu5pe3rl/Anichin.Other.Evil.Mon.Ep.1-12_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '4K'

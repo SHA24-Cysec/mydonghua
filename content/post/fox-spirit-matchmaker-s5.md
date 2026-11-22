@@ -39,7 +39,8 @@ sinopsis : 'Fox Spirit Matchmaker Season 5 melanjutkan kisah cinta antara manusi
 deskripsi : 'Download Batch Fox Spirit Matchmaker S5 Subtitle Indonesia'
 keywords : 'Download Batch Fox Spirit Matchmaker S5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Zif51S-m1sFVXcKPr7-adHr0r4cGN-gX&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '588.54 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1bj9F7jVdCpA_6WWQ2R4R0tDbmxxtFjVH&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '880.37 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=18xmWy4RzCGuibFmn1gQo_FPFxAn_0VPD&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.19 GB'
     
     - quality: '1080p'

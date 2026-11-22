@@ -41,7 +41,8 @@ sinopsis : 'Wonderland Season 1 menceritakan kisah Ye Xingyun, seorang keturunan
 deskripsi : 'Download Batch Wonderland Subtitle Indonesia'
 keywords : 'Download Batch Wonderland Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,22 +52,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1YokiOhXD2FEc39lkpA_sc9xHpUWFH0nM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '559.74 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1PfNd65V83CtRivTyEIKqTE1dw4LgxCiR&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.01 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1EGJjTxY4OxrE1Qjj1p87a7AZ-8uDwudD&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.97 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1MvlW9Z9cL_1hbIhU08CoKhvSE5RPgTyZ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.27 GB'
     
     - quality: '4K'

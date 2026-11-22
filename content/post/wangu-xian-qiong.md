@@ -32,7 +32,8 @@ sinopsis : 'Gu Hai, seorang pria dari abad ke-21, terlempar ke dunia lain di man
 deskripsi : 'Download Batch Wangu Xian Qiong Subtitle Indonesia'
 keywords : 'Download Batch Wangu Xian Qiong Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,17 +43,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1aaaK_NKl1-A0wATkkaXGMsk8G4hRFrkk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '279.76 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1zeT2nBki-qYZQhFpSlhUr2bjYYIYMwEu&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '561.16 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1NhlrAVlmh2-InrrJllvnQ5yOPOD8Un-h&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '857.51 MB'
     
     - quality: '1080p'

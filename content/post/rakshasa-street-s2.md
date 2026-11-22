@@ -37,7 +37,8 @@ sinopsis : 'Rakshasa Street Season 2 melanjutkan kisah Xia Ling, seorang gadis b
 deskripsi : 'Download Batch Rakshasa Street S2 Subtitle Indonesia'
 keywords : 'Download Batch Rakshasa Street S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Q5FHphm5LqYJAOGhd-JnUzHawcmItd1e&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '504.32 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/66368729'
-      button: 'Download'
+      button: 'AceFile'
       size: '924.46 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1iDpAAMAoT33gJYLUeXcFNNNS_BuJXS9h&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1DaQEPf3rMzYOf65XNaHmwUk_qkAD5jC5&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.31 GB'
     
     - quality: '4K'

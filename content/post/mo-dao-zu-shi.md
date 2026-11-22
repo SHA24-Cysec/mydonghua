@@ -41,7 +41,8 @@ sinopsis : 'Wei Wuxian, kultivator berbakat yang jatuh dari kehormatan akibat me
 deskripsi : 'Download Batch Mo Dao Zu Shi Subtitle Indonesia'
 keywords : 'Download Batch Mo Dao Zu Shi Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1uKzUEwEOX-nvfE7YSdal9unfB7rBnHSJ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '631 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1V65DsX7rA0Hi8xaOWXP12JpOTxler4c2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '943 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/34372758'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.42 GB'
     
     - quality: '1080p'

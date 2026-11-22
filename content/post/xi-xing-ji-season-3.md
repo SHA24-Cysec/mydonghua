@@ -40,7 +40,8 @@ sinopsis : 'Pada Xi Xing Ji Season 3, perjalanan berbahaya menuju Barat memasuki
 deskripsi : 'Download Batch Xi Xing Ji Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/51529292'
-      button: 'Download'
+      button: 'AceFile'
       size: '737.21 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51529293'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.29 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51529296'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.54 GB'
     
     - quality: '1080p'
@@ -81,22 +82,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/51529347'
-      button: 'Download'
+      button: 'AceFile'
       size: '936.90 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51529342'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.49 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51529345'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.77 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/51529338'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.13 GB'
     
     - quality: '4K'

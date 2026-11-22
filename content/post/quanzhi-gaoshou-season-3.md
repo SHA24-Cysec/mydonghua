@@ -38,7 +38,8 @@ sinopsis : 'Quanzhi Gaoshou Season 3 melanjutkan perjalanan Ye Xiu bersama tim X
 deskripsi : 'Download Batch Quanzhi Gaoshou Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Gaoshou Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/eGDg9Fxi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.52 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/eNanv1Hz'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.5 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ZNFfvK3F'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.02 GB'
     
     - quality: '4K'

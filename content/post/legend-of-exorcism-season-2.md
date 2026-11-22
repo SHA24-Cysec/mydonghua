@@ -38,7 +38,8 @@ sinopsis : 'Musim kedua Legend of Exorcism melanjutkan kisah Hongjun dan para pe
 deskripsi : 'Download Batch Legend of Exorcism Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Legend of Exorcism Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1UY1QcfaMErmU5byoBKcY_PaZQnlg-sYE&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.78 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51529287'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.75 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1s73R1kU9eJM6oBZiItectHzT9rX6JLZQ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.96 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1OnFwBxA7PfVvZjAhu4buN9SVD6dDwOsd&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '7.23 GB'
     
     - quality: '4K'

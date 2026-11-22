@@ -29,7 +29,8 @@ sinopsis : 'The All-Devouring Whale: Homecoming mengisahkan kembalinya sebuah ma
 deskripsi : 'Download Batch The All-Devouring Whale: Homecoming Subtitle Indonesia'
 keywords : 'Download Batch The All-Devouring Whale: Homecoming Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,17 +46,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/heB8Ht3n'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/JpdFU6ah'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.64 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/BumhW3nQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.69 GB'
     
     - quality: '4K'

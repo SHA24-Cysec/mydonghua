@@ -60,7 +60,8 @@ sinopsis : 'Yang Kai hanyalah murid percobaan yang kesehariannya menyapu halaman
 deskripsi : 'Download Batch Martial Peak Subtitle Indonesia'
 keywords : 'Download Batch Martial Peak Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -71,7 +72,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1CzQF_DRhCSiYWwWH3tmdRj7fpR65ijAt&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '861 MB'
     
     - quality: '480p'
@@ -101,7 +102,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1TdRhDMseAZRJYbDgjhaRTJif83qX9Xg2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '890 MB'
     
     - quality: '480p'

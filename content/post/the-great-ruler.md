@@ -35,7 +35,8 @@ sinopsis : 'Di dunia luas yang dipenuhi berbagai wilayah dan klan kuat, hanya me
 deskripsi : 'Download Batch The Great Ruler Subtitle Indonesia'
 keywords : 'Download Batch The Great Ruler Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,7 +46,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1h3jBmmPYwrgVXas2sWtHPCn7zlD9GZYV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '652.65 MB'
     
     - quality: '480p'

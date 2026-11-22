@@ -40,7 +40,8 @@ sinopsis : 'Di musim kedua, perjalanan Wu Geng semakin memasuki fase yang lebih 
 deskripsi : 'Download Batch Wu Geng Ji Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Wu Geng Ji Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,12 +57,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=131Oz9WMLN7jbsdG1hxDUoFaoKO-On2Ix&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '964.79 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1x49-oxK8ib7xwrUBtTvp-Z2SShlBRKaR&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.62 GB'
     
     - quality: '1080p'
@@ -86,12 +87,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1bFbu_tVOhN47EhShZbpv1U6rK9iIrBhh&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '808.66 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40210936'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.38 GB'
     
     - quality: '1080p'
@@ -116,12 +117,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1FbP7s1tnmvKjDfIUESNDFBT-3-WqUXzM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '809.52 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40210946'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.37 GB'
     
     - quality: '1080p'
@@ -146,12 +147,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1bFmBZ6uY_IaAGWyKl_GA8xLNsLchtdn5&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1QxjDec2Jrb63InJX3Y6Bsjcv-HbGCOcq&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.89 GB'
     
     - quality: '1080p'

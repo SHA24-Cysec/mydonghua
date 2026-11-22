@@ -39,7 +39,8 @@ sinopsis : 'Kisah cinta dan perjuangan di antara dua dunia yang saling terhubung
 deskripsi : 'Download Batch The Mirror: Twin Cities Subtitle Indonesia'
 keywords : 'Download Batch The Mirror: Twin Cities Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1GvfqkBSY3N7q5WjsuzuZzk9S865fxqdt&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.05 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ABSa-CTglLF7buDsJYA_S_2lnFoZgE9b&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.10 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1pwqzXyKgVRBnmMLBTLXPZqxPoopvpUl3&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.84 GB'
     
     - quality: '1080p'

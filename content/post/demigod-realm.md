@@ -28,7 +28,8 @@ sinopsis : 'Demigod Realm mengisahkan dunia kultivasi yang berada di ambang keka
 deskripsi : 'Download Batch Demigod Realm Subtitle Indonesia'
 keywords : 'Download Batch Demigod Realm Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,17 +45,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/q7s0riekyy48y9b/Anichin.best_Dem.Real.Ep1-20_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.13 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/m5ede3v4brmknwu/Anichin.best_Dem.Real.Ep1-20_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.76 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/xYmHLXff'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.15 GB'
     
     - quality: '4K'

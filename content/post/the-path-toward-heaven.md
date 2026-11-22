@@ -32,7 +32,8 @@ sinopsis : '"The Path Toward Heaven (Xian Tian Jian)" Jing Jiu, seorang pemuda j
 deskripsi : 'Download Batch The Path Toward Heaven Subtitle Indonesia'
 keywords : 'Download Batch The Path Toward Heaven Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,7 +58,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1t3YsbxuvSPFHlzG-AmKxFz-Ro5eyEpAC&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '8.40 GB'
     
     - quality: '4K'

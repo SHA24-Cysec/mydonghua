@@ -32,7 +32,8 @@ sinopsis : 'Chu Yi, seorang pemuda jenius yang hidup sederhana, tiba-tiba terjer
 deskripsi : 'Download Batch Wealth and Wonder Subtitle Indonesia'
 keywords : 'Download Batch Wealth and Wonder Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,7 +49,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1C-we1-6IqZg51m16cGr_H-U-PmYTli-q&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.70 GB'
     
     - quality: '720p'

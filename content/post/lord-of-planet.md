@@ -34,7 +34,8 @@ sinopsis : 'Delapan tahun lalu ayah Yun Feixue dan kakaknya dijebak saat mengawa
 deskripsi : 'Download Batch Lord of Planet Subtitle Indonesia'
 keywords : 'Download Batch Lord of Planet Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,19 +46,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/69406004'
-      button: 'Download'
+      button: 'AceFile'
       size: '944.86 MB'
     - quality: '480p'
       link: 'https://acefile.co/f/69406007'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.77 GB'
     - quality: '720p'
       link: 'https://acefile.co/f/69406011'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.34 GB'
     - quality: '1080p'
       link: 'https://acefile.co/f/69406015'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.24 GB'
     - quality: '4K'
       link: ''
@@ -97,19 +98,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/ZKTYG7I'
-      button: 'Download'
+      button: 'Linkbox'
       size: '827.95 MB'
     - quality: '480p'
       link: 'https://lbx.to/f/XybV4g5'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.52 GB'
     - quality: '720p'
       link: 'https://lbx.to/f/OLt5Hqg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.79 GB'
     - quality: '1080p'
       link: 'https://lbx.to/f/ZvzbXEs'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.59 GB'
     - quality: '4K'
       link: ''

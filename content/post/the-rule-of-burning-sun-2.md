@@ -40,7 +40,8 @@ sinopsis : 'Setelah melalui berbagai pertempuran sengit di musim pertama, perjal
 deskripsi : 'Download Batch The Rule of Burning Sun 2 Subtitle Indonesia'
 keywords : 'Download Batch The Rule of Burning Sun 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/2okw6cuf6tg8bn6/%255BAnichinAsia%255D%255B360p%255D%255B%255BThe_Rule_%25E2%2585%25A1%255D%255BMovie%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '188 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/kazx0p5eef84we3/%255BAnichinAsia%255D%255B480p%255D%255B%255BThe_Rule_%25E2%2585%25A1%255D%255BMovie%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '320 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/00j8jy1wivr746z/%255BAnichinAsia%255D%255B720p%255D%255B%255BThe_Rule_%25E2%2585%25A1%255D%255BMovie%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '567 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/91hlpmyho65tmwv/%255BAnichinAsia%255D%255B1080p%255D%255BThe_Rule_%25E2%2585%25A1%255D%255BMovie%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '776 MB'
     
     - quality: '4K'

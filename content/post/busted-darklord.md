@@ -33,7 +33,8 @@ sinopsis : 'Yu Renjie, putra raja iblis, terpaksa masuk Akademi Pahlawan demi me
 deskripsi : 'Download Batch BUSTED! Darklord Subtitle Indonesia'
 keywords : 'Download Batch BUSTED! Darklord Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,19 +45,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/81022639'
-      button: 'Download'
+      button: 'AceFile'
       size: '432.98 MB'
     - quality: '480p'
       link: 'https://acefile.co/f/81022641'
-      button: 'Download'
+      button: 'AceFile'
       size: '819.50 MB'
     - quality: '720p'
       link: 'https://acefile.co/f/81022642'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.53 GB'
     - quality: '1080p'
       link: 'https://acefile.co/f/81022643'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.56 GB'
     - quality: '4K'
       link: ''
@@ -70,19 +71,19 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/81022644'
-      button: 'Download'
+      button: 'AceFile'
       size: '354.21 MB'
     - quality: '480p'
       link: 'https://acefile.co/f/81022645'
-      button: 'Download'
+      button: 'AceFile'
       size: '691.13 MB'
     - quality: '720p'
       link: 'https://acefile.co/f/81022648'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.30 GB'
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1b3pR8_fYJWvsTrxxOr9znP77UqJUhXI1&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.90 GB'
     - quality: '4K'
       link: ''

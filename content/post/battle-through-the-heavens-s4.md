@@ -41,7 +41,8 @@ sinopsis : 'Setelah perjalanan panjangnya untuk menjadi lebih kuat, Xiao Yan akh
 deskripsi : 'Download Batch Battle Through the Heavens S4 Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens S4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,22 +53,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/PcoGQUmZ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.23 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/kXgrCQ2L'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.37 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/tnM8v3DL'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.12 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/BMqTp4pW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.51 GB'
     
     - quality: '4K'
@@ -82,22 +83,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/Wgzm1uzn'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.78 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/qKDxSmAU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.97 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/2iyMR92q'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/V1zeyw2U'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.35 GB'
     
     - quality: '4K'

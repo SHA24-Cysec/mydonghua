@@ -38,7 +38,8 @@ sinopsis : 'Hitori no Shita: The Outcast menceritakan tentang Zhang Chulan, seor
 deskripsi : 'Download Batch Hitori No Shita the Outcast Subtitle Indonesia'
 keywords : 'Download Batch Hitori No Shita the Outcast Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/BxvCZuP7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '805 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/7F6qASB4'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/RbKXXfeQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.65 GB'
     
     - quality: '1080p'

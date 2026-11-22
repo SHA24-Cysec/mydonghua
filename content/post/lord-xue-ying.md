@@ -41,7 +41,8 @@ sinopsis : 'Di benua Xia Clan, Xue Ying lahir dalam keluarga bahagia hingga trag
 deskripsi : 'Download Batch Lord Xue Ying Subtitle Indonesia'
 keywords : 'Download Batch Lord Xue Ying Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,12 +57,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/7qto8mdug0u32zj/Anichin-LORDXY_S1_1-26_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mw0q23cip9viofg/Anichin-LORDXY_S1_1-26_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '1080p'

@@ -32,7 +32,8 @@ sinopsis : 'My Journey to Another World mengisahkan seorang pemuda biasa yang hi
 deskripsi : 'Download Batch My Journey to Another World Subtitle Indonesia'
 keywords : 'Download Batch My Journey to Another World Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,22 +44,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1b0dSs6UnjDAg7cucsCi-fcZaDghfOx4s&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '860.32 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/73473824'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.57 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1G8Y2WyGDlxMRjXDp7MvTlSs3KnNiFcvf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.04 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1fGGWUyfWQnEHdDQBHv2Uh1hdoWRbdbWi&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.02 GB'
     
     - quality: '4K'
@@ -73,17 +74,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ILTsHDOZu2uVQNxpjVWdtg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '806.7 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=F05Um7jZg9ZFlZl--IW6zg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.5 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=7zsG5fKScu_Jm2PThPrQEw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.9 GB'
     
     - quality: '1080p'

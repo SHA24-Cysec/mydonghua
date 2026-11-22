@@ -40,7 +40,8 @@ sinopsis : 'Seorang gadis muda bernama Tao Yao, seorang tabib iblis yang memilik
 deskripsi : 'Download Batch Manual of Hundred Demons Subtitle Indonesia'
 keywords : 'Download Batch Manual of Hundred Demons Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1aoM7b83ERpnlQydCP-BzJ40uvGtyOnP1&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '648.69 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1nbDo4FMQx7OzW_SY9rv1Q_8Lc_1eg6RS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.17 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=12cIDOXWAHD9oboSlgsX9BurVNFyISvvX&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.61 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1rY8eunSY0ZH5pfnPBoaH7Y4z3ur-vf-7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.10 GB'
     
     - quality: '4K'

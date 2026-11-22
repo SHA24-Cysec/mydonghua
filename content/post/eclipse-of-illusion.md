@@ -37,7 +37,8 @@ sinopsis : 'Yun Wangshu, seorang kultivator berbakat yang hidupnya hancur pada h
 deskripsi : 'Download Batch Eclipse of Illusion Subtitle Indonesia'
 keywords : 'Download Batch Eclipse of Illusion Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,17 +54,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/2rhhcdftcw7hz5e/Anichin.best_Eclip.Illus.Ep1-13_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/56ncwrkpxn2c9qp/Anichin.best_Eclip.Illus.Ep1-13_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/i2b90s6yykqdebf/Anichin.best_Eclip.Illus.Ep1-13_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.34 GB'
     
     - quality: '4K'
@@ -83,17 +84,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/1f24c4ezu6c9b3b/Anichin.best_Eclip.Illus.Ep14-26End_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3ykm4n7lgct68y3/Anichin.best_Eclip.Illus.Ep14-26End_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/qxq13nb351juoyd/Anichin.best_Eclip.Illus.Ep14-26End_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '9.68 GB'
     
     - quality: '4K'

@@ -58,7 +58,8 @@ sinopsis : 'Setelah sebelumnya menumpas seorang pengkhianat klan Zichuan seorang
 deskripsi : 'Download Batch Purple River Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Purple River Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -69,7 +70,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Fdst_0Ae7EfzN7zXlgwUZEpVcFWKa--Z&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.30 GB'
     
     - quality: '480p'
@@ -99,7 +100,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1CBENt9lBAajw-lRf6t9zAFsfI0JHdgFV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.70 GB'
     
     - quality: '480p'

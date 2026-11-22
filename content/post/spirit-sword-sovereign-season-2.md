@@ -39,7 +39,8 @@ sinopsis : 'Donghua Spirit Sword Sovereign Season 2 melanjutkan perjalanan Chu X
 deskripsi : 'Download Batch Spirit Sword Sovereign Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Spirit Sword Sovereign Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,12 +56,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706754'
-      button: 'Download'
+      button: 'AceFile'
       size: '624.99 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706756'
-      button: 'Download'
+      button: 'AceFile'
       size: '987.92 MB'
     
     - quality: '1080p'
@@ -85,12 +86,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706760'
-      button: 'Download'
+      button: 'AceFile'
       size: '967.23 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706762'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.4 GB'
     
     - quality: '1080p'

@@ -29,7 +29,8 @@ sinopsis : 'Teknologi "kunci gen" meningkatkan kemampuan fisik manusia: kecepata
 deskripsi : 'Download Batch Age of Gunslingers Subtitle Indonesia'
 keywords : 'Download Batch Age of Gunslingers Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,12 +45,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1W2gi_LBOKh96bkzyzvNRU6H2RoBXqQar&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '964.85 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1e6PlqfrSpGD0SdhKxdwshK8gpah1wPdB&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.54 GB'
     
     - quality: '1080p'

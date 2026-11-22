@@ -37,7 +37,8 @@ sinopsis : 'Tentang sekelompok penjaga kekaisaran elit yang memiliki tugas melin
 deskripsi : 'Download Batch The Flame Imperial Guards Subtitle Indonesia'
 keywords : 'Download Batch The Flame Imperial Guards Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/Y0yieQW'
-      button: 'Download'
+      button: 'Linkbox'
       size: '565.21 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/nNxcZaR'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.02 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/Cz75ooH'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.28 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/DnlblJb'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.68 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/NJOjbEB'
-      button: 'Download'
+      button: 'Linkbox'
       size: '496.22 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IyxjXBj'
-      button: 'Download'
+      button: 'Linkbox'
       size: '903.38 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/DgASrYO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.27 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/zJ0Y0vm'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.83 GB'
     
     - quality: '4K'

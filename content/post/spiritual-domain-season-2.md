@@ -39,7 +39,8 @@ sinopsis : 'Musim kedua Spiritual Domain melanjutkan perjalanan Qin Lie, seorang
 deskripsi : 'Download Batch Spiritual Domain Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Spiritual Domain Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,12 +56,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1p3rTrEkicC2F2SsTGc-47bUbz66C6vX2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '545.98 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=17mURUo03RXOkmBZq5wFEX9wOdVF9-WUm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '786.43 MB'
     
     - quality: '1080p'

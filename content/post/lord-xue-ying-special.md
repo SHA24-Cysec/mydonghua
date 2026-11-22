@@ -41,7 +41,8 @@ sinopsis : 'Dongbo Xueying bertarung melawan Xiang Pangyun di Tebing Xianfeng de
 deskripsi : 'Download Batch Lord Xue Ying Special Subtitle Indonesia'
 keywords : 'Download Batch Lord Xue Ying Special Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,12 +57,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5xip6t8hiawvz05/Anichin-LORDXY_S1_SP1-4_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '334 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/igwc3dfijkkmw45/Anichin-LORDXY_S1_SP1-4_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '554 MB'
     
     - quality: '1080p'

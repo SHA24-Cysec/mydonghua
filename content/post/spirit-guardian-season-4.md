@@ -37,7 +37,8 @@ sinopsis : 'Kelanjutan dari Spirit Guardian Season 3.'
 deskripsi : 'Download Batch Spirit Guardian Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Spirit Guardian Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/68062227'
-      button: 'Download'
+      button: 'AceFile'
       size: '699.82 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1-UjEpkBwsBG-hP8ledO5qi8lkPt27J2c&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.24 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1SvDzTjB9OzsuhtQAUc0fjuMIhPNZDZro&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.40 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1SdUz5m_IPHXroIt4qQdOf2Es-wAgGU2u&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.30 GB'
     
     - quality: '4K'

@@ -44,7 +44,8 @@ sinopsis : 'Sepuluh ribu tahun terkubur tidak membuat Chen Nan kehilangan arah. 
 deskripsi : 'Download Batch Tomb of Fallen Gods Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Tomb of Fallen Gods Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -60,17 +61,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/sub18gnd4ihf69e/Anichin.best+Tom.Fa.God.S3.Ep1-10_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.97 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/zaztr7i80drlsso/Anichin.best+Tom.Fa.God.S3.Ep1-10_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.83 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/e1cqbif6ml2stt9/Anichin.best+Tom.Fa.God.S3.Ep1-10_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.71 GB'
     
     - quality: '4K'
@@ -91,17 +92,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/xddcghjrngodbbz/Anichin.best+Tom.Fa.God.S3.Ep11-20_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.16 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/kxo66dxzia0p4kf/Anichin.best+Tom.Fa.God.S3.Ep11-20_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.09 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/unqxqi9t22cw19i/Anichin.best+Tom.Fa.God.S3.Ep11-20_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7.02 GB'
     
     - quality: '4K'
@@ -122,17 +123,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/y2r80h17pqt1b9f/Anichin.best+Tom.Fa.God.S3.Ep21-30_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.12 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/2nscg4cu8siue95/Anichin.best+Tom.Fa.God.S3.Ep21-30_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.02 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/g71fbsbjng99qxi/Anichin.best+Tom.Fa.God.S3.Ep21-30_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.93 GB'
     
     - quality: '4K'
@@ -153,17 +154,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/zzcgwnxj4qqi25h/Anichin.best+Tom.Fa.God.S3.Ep31-40_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.25 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/jewiyvaef34kksl/Anichin.best+Tom.Fa.God.S3.Ep31-40_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4.2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/ki5jbvxek8bh4m2/Anichin.best+Tom.Fa.God.S3.Ep31-40_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6.91 GB'
     
     - quality: '4K'
@@ -183,12 +184,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1I5QdwsNIHgllxlXdbJr0TmxG_dPo17ct&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.81 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1bgkYKVUVo5L9W_qhMKL-y3rUXLsJovyY&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.24 GB'
     
     - quality: '1080p'

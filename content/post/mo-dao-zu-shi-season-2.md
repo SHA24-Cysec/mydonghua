@@ -43,7 +43,8 @@ sinopsis : 'Donghua Mo Dao Zu Shi Season 2 melanjutkan perjalanan Wei Wuxian dan
 deskripsi : 'Download Batch Mo Dao Zu Shi Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Mo Dao Zu Shi Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -59,12 +60,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/34372752'
-      button: 'Download'
+      button: 'AceFile'
       size: '456.67 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/34372749'
-      button: 'Download'
+      button: 'AceFile'
       size: '947.38 MB'
     
     - quality: '1080p'

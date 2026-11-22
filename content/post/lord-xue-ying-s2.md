@@ -39,7 +39,8 @@ sinopsis : 'Setelah melewati di Season 1, Dong Bo Xue Ying semakin mendalami kek
 deskripsi : 'Download Batch Lord Xue Ying S2 Subtitle Indonesia'
 keywords : 'Download Batch Lord Xue Ying S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zfiu9x0vdm0ics8/Anichin-LORDXY_S2_360p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3 GB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/6kmfbkyynv5bbuz/Anichin-LORDXY_S2_480p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '4 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/5bkbpce66gq2vff/Anichin-LORDXY_S2_720p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/paiv6rmial492hu/Anichin-LORDXY_S2_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '8 GB'
     
     - quality: '4K'

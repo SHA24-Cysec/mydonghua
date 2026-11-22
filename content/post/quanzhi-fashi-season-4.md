@@ -39,7 +39,8 @@ sinopsis : 'Mo Fan kembali melanjutkan perjalanannya sebagai penyihir berbakat d
 deskripsi : 'Download Batch Quanzhi Fashi Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Fashi Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/25543142'
-      button: 'Download'
+      button: 'AceFile'
       size: '465.94 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/25543144'
-      button: 'Download'
+      button: 'AceFile'
       size: '929.48 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/25543146'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.94 GB'
     
     - quality: '1080p'

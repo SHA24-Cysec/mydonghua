@@ -38,7 +38,8 @@ sinopsis : 'Dalam Ze Tian Ji Season 3, perjalanan Chen Changsheng memasuki babak
 deskripsi : 'Download Batch Ze Tian Ji Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Ze Tian Ji Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -58,7 +59,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/swCmkU8R'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.30 GB'
     
     - quality: '1080p'

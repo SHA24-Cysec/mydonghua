@@ -50,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/wi6d1uq0f7t14p5/Kuramanime-JRWEST_ZW-360p-Anixlife.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '307 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/7vqo5dk2dxawo3p/Kuramanime-JRWEST_ZW-480p-Anixlife.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '583 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/peg2y57p4qo1im2/Kuramanime-JRWEST_ZW-720p-Anixlife.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/w912356pycu02sq/Kuramanime-JRWEST_ZW-1080p-Anixlife.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2 GB'
     
     - quality: '4K'

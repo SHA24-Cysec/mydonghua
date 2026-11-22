@@ -37,7 +37,8 @@ sinopsis : "Kong Hongjun, pemuda yang tumbuh di Gunung Yao dan membawa pusaka pe
 deskripsi : 'Download Batch Legend of Exorcism Subtitle Indonesia'
 keywords : 'Download Batch Legend of Exorcism Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,22 +48,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/48051771/anichinlegend-of-exorcism01-13360p-zip'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.09 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1StyZDQUwcXYHUVcqnm2oUxm4g9IcaoL7&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.81 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=13j1Fj_3KQHNxOTbA6HCazlwbcJVFBzgk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.77 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1lrkMNEgLgZSrZolKvYByW1vZB_prehda&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '4.02 GB'
     
     - quality: '4K'

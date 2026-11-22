@@ -37,7 +37,8 @@ sinopsis : 'Melanjutkan kisah Zhang Shan, seorang pemuda yang tanpa sengaja terl
 deskripsi : 'Download Batch Spirit Guardian Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Spirit Guardian Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,7 +58,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1V4Cror2OVOC64TO_iUautaYdXSuvqcXl&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.49 GB'
     
     - quality: '1080p'

@@ -41,7 +41,8 @@ sinopsis : 'Meng Qi Shi Shen adalah donghua bergenre komedi, romantis, dan kulin
 deskripsi : 'Download Batch Meng Qi Shi Shen Subtitle Indonesia'
 keywords : 'Download Batch Meng Qi Shi Shen Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -57,12 +58,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1nmtGOt7yRYCyyG6W086oUrpvj1WfU8Su&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '896.92 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/34372592'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.25 GB'
     
     - quality: '1080p'

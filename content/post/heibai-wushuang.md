@@ -38,7 +38,8 @@ sinopsis : 'Ceritanya mengikuti dua karakter utama, Xia He dan Xia Bai, yang mer
 deskripsi : 'Download Batch Heibai Wushuang Subtitle Indonesia'
 keywords : 'Download Batch Heibai Wushuang Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,12 +54,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1c1aeKYd4m4AlhreHoBo-0dFpy0_fQHdt&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '500.94 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1miOUgCliExWMoMBlNeu7IFNEOMcFjWUe&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '720.26 MB'
     
     - quality: '1080p'

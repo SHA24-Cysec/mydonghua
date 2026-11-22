@@ -40,7 +40,8 @@ sinopsis : 'Kisah berlanjut seorang kultivator eksentrik yang dikenal karena kel
 deskripsi : 'Download Batch Yi Nian Yong Heng Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Yi Nian Yong Heng Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,17 +57,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/SxvYoJW3'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.50 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/kW6qpWfe'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.05 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8JDRtfnS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.26 GB'
     
     - quality: '4K'
@@ -86,17 +87,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Gyax2WaH'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.09 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/r7Y9AkLB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.80 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/kwpY7u2w'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.24 GB'
     
     - quality: '4K'

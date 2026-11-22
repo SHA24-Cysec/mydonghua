@@ -38,7 +38,8 @@ sinopsis : 'Melanjutkan Lin Dong, musim ketiga Wu Dong Qian Kun membawa penonton
 deskripsi : 'Download Batch Wu Dong Qian Kun Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Wu Dong Qian Kun Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/AXgd5pw7'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.85 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/EGpe5VBc'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.17 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/PvfNHUnT'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.42 GB'
     
     - quality: '4K'

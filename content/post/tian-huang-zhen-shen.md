@@ -37,7 +37,8 @@ sinopsis : 'Perjalanan seorang kultivator muda yang berjuang menembus batas keku
 deskripsi : 'Download Batch Tian Huang Zhen Shen Subtitle Indonesia'
 keywords : 'Download Batch Tian Huang Zhen Shen Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,22 +49,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/35289382'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.79 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/35289376'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.34 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/35289372'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.14 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/35289367'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.06 GB'
     
     - quality: '4K'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/40642502'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.32 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/40642507'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40642509'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.93 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/40642511'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.2 GB'
     
     - quality: '4K'
@@ -118,7 +119,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1sU4OIOWyCt-7em-Vr7vGQw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.8 GB'
     
     - quality: '1080p'
@@ -138,22 +139,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/53814788'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.01 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/53814792'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.6 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/53814794'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.65 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/53814798'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.88 GB'
     
     - quality: '4K'

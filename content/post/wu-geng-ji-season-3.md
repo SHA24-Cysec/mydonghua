@@ -40,7 +40,8 @@ sinopsis : 'Di musim ketiga ini, perjalanan Wu Geng memasuki tahap yang lebih ge
 deskripsi : 'Download Batch Wu Geng Ji Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Wu Geng Ji Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -51,17 +52,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=12_fSW5xuLZPgiMRXiooQ9kFBrYOpyWuK&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.78 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1DkctokuIHRYxpoDVTmA35P5LzdPbbxGM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1cJ2sAci8EtD7b400jlN4nOyQDQ8ZBEWM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.13 GB'
     
     - quality: '1080p'
@@ -81,22 +82,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1ZPeIlEbGBsGioJ5RnI1BX7B4Donn2reh&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.68 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1sdW4NsDBioku1i-gmF7p9UsnVw10gByt&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.57 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1fBSuRd1gfxTXqQq-Ag50Gqe1Fghl7uJC&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.90 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1DQFTXVB8YHF-jHHxUl4kuj2yHlWAyb2b&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.22 GB'
     
     - quality: '4K'

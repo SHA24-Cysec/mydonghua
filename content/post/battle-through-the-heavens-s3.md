@@ -42,7 +42,8 @@ sinopsis : 'Setelah meninggalkan Akademi Jianan, Xiao Yan memulai perjalanannya 
 deskripsi : 'Download Batch Battle Through the Heavens S3 Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens S3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,17 +53,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1X1KjvkDcbKVuck205DS7ZrSjAH85bZbm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.01 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1VWVVqSMTHawBx9TNKBXZD60Dw3gvJDVo&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.47 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/42839532'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.57 GB'
     
     - quality: '1080p'

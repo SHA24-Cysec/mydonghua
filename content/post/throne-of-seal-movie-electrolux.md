@@ -37,7 +37,8 @@ sinopsis : 'Dalam dunia yang dipenuhi kegelapan dan ancaman iblis, muncul seoran
 deskripsi : 'Download Batch Throne of Seal Movie Electrolux Subtitle Indonesia'
 keywords : 'Download Batch Throne of Seal Movie Electrolux Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,26 +48,26 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/x8qlmv9uyfg9pri/%255BANICHIN.CAFE%255D%255BELECTROLUX_-_CROWNLESS_GOD%255D%255BMOVIE%255D.%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '426 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/v012yoyz0hoop9v/%255BANICHIN.CAFE%255D%255BELECTROLUX_-_CROWNLESS_GOD%255D%255BMOVIE%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '876 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ggzljqspxa8blwg/%255BANICHIN.CAFE%255D%255BELECTROLUX_-_CROWNLESS_GOD%255D%255BMOVIE%255D.%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/r03uo5mutcw8h1r/%255BANICHIN.CAFE%255D%255BELECTROLUX_-_CROWNLESS_GOD%255D%255BMOVIE%255D.%255B1080p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.11 GB'
     
     - quality: '4K'
       link: 'https://drive.usercontent.google.com/download?id=1pnYlwn-KIX78cr14cCY3HX2wbA0OVvyN&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.36 GB'
 ---

@@ -38,7 +38,8 @@ sinopsis : 'Legendary Twins mengisahkan dua saudara kembar yang terpisah sejak b
 deskripsi : 'Download Batch Legendary Twins Subtitle Indonesia'
 keywords : 'Download Batch Legendary Twins Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,12 +50,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/E7GCu37'
-      button: 'Download'
+      button: 'Linkbox'
       size: '598.82 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/AV5UHvI'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.11 GB'
     
     - quality: '720p'
@@ -64,7 +65,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://lbx.to/f/nRWGBps'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.36 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/PyJP2lq'
-      button: 'Download'
+      button: 'Linkbox'
       size: '538.88 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/KXuw1py'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.57 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vbvvmoa'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/eshBRnk'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.77 GB'
     
     - quality: '4K'

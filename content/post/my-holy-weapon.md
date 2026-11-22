@@ -35,7 +35,8 @@ sinopsis : 'Chang Tian, seorang pemuda biasa, tiba-tiba terjerat dalam pertempur
 deskripsi : 'Download Batch My Holy Weapon Subtitle Indonesia'
 keywords : 'Download Batch My Holy Weapon Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -56,7 +57,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1VFIJ1svxtkfdPtfGw0lwp9aUiaj5JBR0&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.39 GB'
     
     - quality: '1080p'

@@ -41,7 +41,8 @@ sinopsis : 'Wonderland Season 2 melanjutkan petualangan Ye Xingyun, murid dari K
 deskripsi : 'Download Batch Wonderland Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Wonderland Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -61,7 +62,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1hsjuyOmIG7MIcDEhRRFzJ1Dj1w7C8SBe&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.63 GB'
     
     - quality: '1080p'

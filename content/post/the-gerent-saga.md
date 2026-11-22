@@ -33,7 +33,8 @@ sinopsis : 'Benua Lingzhou diperintah para Kaisar dan dijaga delapan pangeran se
 deskripsi : 'Download Batch The Gerent Saga Prologue Subtitle Indonesia'
 keywords : 'Download Batch The Gerent Saga Prologue Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,15 +45,15 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/51765723'
-      button: 'Download'
+      button: 'AceFile'
       size: '538.44 MB'
     - quality: '480p'
       link: 'https://acefile.co/f/51765725'
-      button: 'Download'
+      button: 'AceFile'
       size: '960.13 MB'
     - quality: '720p'
       link: 'https://acefile.co/f/51765727'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.11 GB'
     - quality: '1080p'
       link: ''

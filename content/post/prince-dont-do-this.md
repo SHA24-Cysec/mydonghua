@@ -30,7 +30,8 @@ sinopsis : 'Setelah mengalami kecelakaan, seorang wanita modern tanpa sengaja te
 deskripsi : 'Download Batch Prince,dont Do This Subtitle Indonesia'
 keywords : 'Download Batch Prince,dont Do This Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,12 +41,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zltwuv7c20rbv0s/%255BAnichin%255D%255BPrince_Dont_Do_This%2521%255D%255B360p%255D-Kaze.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '510.84 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/65av0qnm4kr6dgy/%255BAnichin%255D%255BPrince_Dont_Do_This%2521%255D%255B480p%255D-Kaze.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '802.52 MB'
     
     - quality: '720p'

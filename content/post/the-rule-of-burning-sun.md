@@ -43,7 +43,8 @@ sinopsis : 'Film animasi Tiongkok dari seri "The Black Troop". Sun Wukong, diken
 deskripsi : 'Download Batch The Rule of Burning Sun Subtitle Indonesia'
 keywords : 'Download Batch The Rule of Burning Sun Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,17 +54,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/f8yqvx9bahzpsl7/%255BAnichinAsia%255D%255BThe_RuleSun%255D%255BMovie%255D%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '325 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/fdtybktjn2a08qg/%255BAnichinAsia%255D%255BThe_RuleSun%255D%255BMovie%255D%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '477 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/0stw32ivof0y2ig/%255BAnichinAsia%255D%255BThe_RuleSun%255D%255BMovie%255D%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '647 MB'
     
     - quality: '1080p'

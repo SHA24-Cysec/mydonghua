@@ -38,7 +38,8 @@ sinopsis : "Setelah melewati berbagai ujian dan pertempuran yang mengubah hidupn
 deskripsi : 'Download Batch Sword of Coming Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Sword of Coming Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/hGuijLpt'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.8 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bMntKV2a'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tvEiRLZB'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.14 GB'
     
     - quality: '4K'
@@ -84,17 +85,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Y6YZNppK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.46 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/nEfdNPSU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LGjEMVmK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '7.77 GB'
     
     - quality: '4K'
@@ -114,17 +115,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tA6TSN2x'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/aNY5Dh5c'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.2 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/11CLG2Ve'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.3 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Di dunia kultivasi yang dipenuhi persaingan brutal, seorang pemuda b
 deskripsi : 'Download Batch Defense Fully Open Subtitle Indonesia'
 keywords : 'Download Batch Defense Fully Open Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/oKArGCQ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '604.92 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/va8Vy6C'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/VclTsqn'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.34 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/JI69y1Z'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.2 GB'
     
     - quality: '4K'
@@ -79,22 +80,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/uIPBsly'
-      button: 'Download'
+      button: 'Linkbox'
       size: '493.69 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/kVeKPxF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '885.16 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/L4DhHmF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.41 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/l7zUjBF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '4.28 GB'
     
     - quality: '4K'

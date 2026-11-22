@@ -50,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/57rxnfpa0r600b1/%255BANICHIN.Baby%255D%255BSwallowed_Star_-_Blood_River_Continent%255D.%255B360p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '530 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/1824sicg6r7s1cj/%255BANICHIN.Baby%255D%255BSwallowed_Star_-_Blood_River_Continent%255D.%255B480p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '731 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/rknyauzgvz2l4tx/%255BANICHIN.Baby%255D%255BSwallowed_Star_-_Blood_River_Continent%255D.%255B720p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '977 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/eao9e9uwt9kgci4/%255BANICHIN.Baby%255D%255BSwallowed_Star_-_Blood_River_Continent%255D.%255B1080p%255D.mp4/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '4K'

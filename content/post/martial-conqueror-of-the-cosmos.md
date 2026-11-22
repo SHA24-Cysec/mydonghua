@@ -38,7 +38,8 @@ sinopsis : 'Tentang perjalanan seorang pemuda berbakat yang tumbuh di dunia kult
 deskripsi : 'Download Batch Martial Conqueror of the Cosmos Subtitle Indonesia'
 keywords : 'Download Batch Martial Conqueror of the Cosmos Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/GS1fFdxQ'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.54 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ChdpmhWN'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/znuwgf741xt9brd/Anichin.best_M.Con.the.Co.Ep1-40_1080p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7.64 GB'
     
     - quality: '4K'
@@ -84,17 +85,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/nELMqT6S'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.29 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bGF82pN5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.54 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/urwyjMdS'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '4.08 GB'
     
     - quality: '4K'

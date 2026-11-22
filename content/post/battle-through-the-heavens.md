@@ -50,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/jk2xrdg5oevag2y/BTTH_360p.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '536.87 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1ffKdr2BEX4JR9nyxOzjiLkDABdQweNBw&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/42839490'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.97 GB'
     
     - quality: '1080p'

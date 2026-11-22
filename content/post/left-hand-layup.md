@@ -28,7 +28,8 @@ sinopsis : 'Mengikuti perjalanan Xu Xing Ze, seorang remaja yang sangat mencinta
 deskripsi : 'Download Batch Left Hand Layup Subtitle Indonesia'
 keywords : 'Download Batch Left Hand Layup Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,17 +44,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://acefile.co/f/102843533'
-      button: 'Download'
+      button: 'AceFile'
       size: '620.94 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/102843536'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.04 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/102843591'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.41 GB'
     
     - quality: '4K'

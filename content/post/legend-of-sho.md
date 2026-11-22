@@ -30,7 +30,8 @@ sinopsis : 'Legend of Sho perjalanan Sho, seorang pemuda pemberani yang hidup di
 deskripsi : 'Download Batch Legend of Sho Subtitle Indonesia'
 keywords : 'Download Batch Legend of Sho Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -40,22 +41,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/67711430'
-      button: 'Download'
+      button: 'AceFile'
       size: '414.48 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1yXEIlH-p3tRIdxJ9KJvNOpS8KQ5HGAVj&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '827.86 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1o1UYnVnRSrbZldKfCNKMBUx95jTSTYsQ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.46 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1_M4hEf9DTVVcPM--PtoTM78m2JPqiPF4&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.40 GB'
     
     - quality: '4K'

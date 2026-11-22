@@ -39,7 +39,8 @@ sinopsis : 'Di Stellar Transformation Season 3, perjalanan Qin Yu memasuki babak
 deskripsi : 'Download Batch Stellar Transformation Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Stellar Transformation Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1F7FcsuOEW6VlJ8FTonAr0cmkOXnCNglT&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.63 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/57186608'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.14 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1abt-PzHX5zOdX9bHEQlaIAzn0cZlShmS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '5.20 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/57186620'
-      button: 'Download'
+      button: 'AceFile'
       size: '7.48 GB'
     
     - quality: '4K'

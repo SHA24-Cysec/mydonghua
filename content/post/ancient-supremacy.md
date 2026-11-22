@@ -42,7 +42,8 @@ sinopsis : 'Lin Yun menghabiskan masa mudanya sebagai budak pedang di Sekte Qing
 deskripsi : 'Download Batch Ancient Supremacy Subtitle Indonesia'
 keywords : 'Download Batch Ancient Supremacy Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,17 +54,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/lncg2k711m19l74/Kuramanime-ANCLORD-1_25-Mp4360.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '620.52 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/muro5042s84fih3/Kuramanime-ANCLORD-1_25-Mp4480.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1.11 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/rh245d62cqa4kuz/Kuramanime-ANCLORD-1_25-Mp4720.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '3.03 GB'
     
     - quality: '1080p'
@@ -83,17 +84,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zloy4g6v94u68q3/Kuramanime-ANCLORD-26_45-Mp4360.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '575.69 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/bqnsdy5ppc2at40/Kuramanime-ANCLORD-26_45-Mp4480.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ughfye69mzovfjg/Kuramanime-ANCLORD-26_45-Mp4720.rar/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '2.56 GB'
     
     - quality: '1080p'

@@ -34,7 +34,8 @@ sinopsis : 'Xie Wang Zhui Qi menceritakan kisah Su Luo, seorang gadis modern yan
 deskripsi : 'Download Batch Xie Wang Zhui Qi Subtitle Indonesia'
 keywords : 'Download Batch Xie Wang Zhui Qi Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -44,17 +45,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1eVTwcon6ekdL99zVZu57IGmVausV_nuk&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '305.87 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1qGxlcGL-SExi5ZjgIsQwsko6T_X5T-n3&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '548.84 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1XHhs7KlCQMmj5C98HUPOFz-LxMG1nTli&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '987.40 MB'
     
     - quality: '1080p'

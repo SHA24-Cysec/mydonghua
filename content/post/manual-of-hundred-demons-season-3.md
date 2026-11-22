@@ -40,7 +40,8 @@ sinopsis : '"Manual of Hundred Demons" (Bai Yao Pu) Season 3 melanjutkan petuala
 deskripsi : 'Download Batch Manual of Hundred Demons Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Manual of Hundred Demons Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1RuTAKbsVNGTn1Vs54Dlmx-HeRIHmo8yC&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '609 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1Jn1jLa98xf8x9v6WO894vT3yRLlQSUnV&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.02 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1VGdflXFIxnHbY60eMVwaSaf_x_pOoH3A&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.73 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1HH56mheq_3T3ZpQDluTWEqgKwn5yr7_n&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.60 GB'
     
     - quality: '4K'

@@ -38,7 +38,8 @@ sinopsis : 'Season kedua Quanzhi Gaoshou melanjutkan perjalanan Ye Xiu setelah s
 deskripsi : 'Download Batch Quanzhi Gaoshou Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Quanzhi Gaoshou Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=15566vn7l1Ik3dENeYPVuhBIxbl5PTyRY&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.10 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1hTBxEmR5k3fw2V9JNeG_SdF296wY0-4a&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.82 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1F4I8r6i87PXzIY6b1H4YP2qwBzzjs_gM&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.74 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1WfxN4AwYxQRG1TQH-MthLwoBAtW0-7Ue&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.61 GB'
     
     - quality: '4K'

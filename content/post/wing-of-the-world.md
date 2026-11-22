@@ -31,7 +31,8 @@ sinopsis : '"Wings of the World" (万国志) adalah sebuah donghua yang berlatar
 deskripsi : 'Download Batch Wing of the World Subtitle Indonesia'
 keywords : 'Download Batch Wing of the World Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,17 +42,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1DdZBU19mA-4RUJFUoPwkgTQlhzhXVCkS&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '942.05 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1969z0jbO3QWABxYhsStwfjEomDYGOq63&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.50 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1oDaM897mn-NW66zhoQq7CK-1M6Jp9XgJ&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.34 GB'
     
     - quality: '1080p'

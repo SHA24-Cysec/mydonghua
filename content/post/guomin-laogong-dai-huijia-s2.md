@@ -39,7 +39,8 @@ sinopsis : '"Guomin Laogong Dai Huijia Season 2" melanjutkan kisah cinta rumit a
 deskripsi : 'Download Batch Guomin Laogong Dai Huijia S2 Subtitle Indonesia'
 keywords : 'Download Batch Guomin Laogong Dai Huijia S2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/103893559'
-      button: 'Download'
+      button: 'AceFile'
       size: '242.10 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/NNkJ8xsW'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '439 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/30902349'
-      button: 'Download'
+      button: 'AceFile'
       size: '631.97 MB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/103893565'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.98 GB'
     
     - quality: '4K'

@@ -39,7 +39,8 @@ sinopsis : 'The Daily Life of the Immortal King Season 2 melanjutkan kisah Wang 
 deskripsi : 'Download Batch The Daily Life of the Immortal King Season 2 Subtitle Indonesia'
 keywords : 'Download Batch The Daily Life of the Immortal King Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,17 +50,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/hyDmFnM8'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '826 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/hHjMs41A'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.app/sharing/link?surl=c_-ynTnPpIE4ZbLCn9Xm3g'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.60 GB'
     
     - quality: '1080p'

@@ -33,7 +33,8 @@ sinopsis : 'Tang San, pemuda berbakat yang dilatih ilmu bela diri dan kekuatan r
 deskripsi : 'Download Batch Soul Land Live Action Subtitle Indonesia'
 keywords : 'Download Batch Soul Land Live Action Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,7 +55,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/iowwqt7jngz6cul/Anichin.best_SL.Liv.Ac.Ep1-20_720p-Anix.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '7 GB'
     
     - quality: '1080p'
@@ -84,7 +85,7 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mgm2nje5g30qpii/Anichin.best_SL.Liv.Ac.Ep21-40_720p-Anix.zip/file'
-      button: 'Download'
+      button: 'MediaFire'
       size: '6 GB'
     
     - quality: '1080p'

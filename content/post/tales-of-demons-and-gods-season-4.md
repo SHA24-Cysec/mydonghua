@@ -41,7 +41,8 @@ sinopsis : 'Di musim keempat ini, perjalanan Nie Li semakin menegangkan setelah 
 deskripsi : 'Download Batch Tales of Demons and Gods Season 4 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 4 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,22 +53,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1dtzbDJ4loDCfS_DogoCS4BX2-ae-8Qu2&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '864.57 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1q2FNOWaz2zpUQrkZwIYufl-2o2Flq9M8&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SscQ34Dt'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.69 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1ztJ86CX_L0y7Tqk5NJfyOyBFK8OFWZ3K&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.00 GB'
     
     - quality: '4K'
@@ -82,22 +83,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/30926763'
-      button: 'Download'
+      button: 'AceFile'
       size: '831.69 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1b8lodFYIC0-YlLk4Zz0glnitOaDOImYN&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.18 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/gAGtH9XK'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.84 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/30381592/kusonime-tales-of-demons-and-gods-s4-026-052-1080p-rar'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.39 GB'
     
     - quality: '4K'
@@ -112,22 +113,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=14K_kl0qLy8EdFxQkA5xhgV5dFGKLPPhd&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '674.76 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1DlNSUtQvKO2mjoEn7C74hq0x7ESO7RbN&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/MjHCaHQ5'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.43 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1PYsz3KI9329fDZcH8L5pDcJcMk8Dly7f&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.66 GB'
     
     - quality: '4K'

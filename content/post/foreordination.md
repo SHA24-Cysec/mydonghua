@@ -29,7 +29,8 @@ sinopsis : 'Kisahnya berpusat pada Li Yuesu, seorang pengembara kosmik yang seca
 deskripsi : 'Download Batch Foreordination Subtitle Indonesia'
 keywords : 'Download Batch Foreordination Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://1024terabox.com/s/1QJ16XHLPAxQfLBiWZImcAg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '539.1 MB'
     
     - quality: '480p'
       link: 'https://1024terabox.com/s/1szwZ3BGrgoOc0JSueSsRtw'
-      button: 'Download'
+      button: 'TeraBox'
       size: '962.3 MB'
     
     - quality: '720p'
       link: 'https://1024terabox.com/s/1bLfTXILxiSlOx_UxZK4Avg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.9 GB'
     
     - quality: '1080p'
       link: 'https://1024terabox.com/s/1uD47p_qtfb3sTjHkQcdAbQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3 GB'
     
     - quality: '4K'

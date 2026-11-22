@@ -40,7 +40,8 @@ sinopsis : 'Berlatar zaman awal Dinasti Ming, setelah Zhu Yuanzhang mendirikan b
 deskripsi : 'Download Batch The Young Imperial Guards Season 2 Subtitle Indonesia'
 keywords : 'Download Batch The Young Imperial Guards Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -55,12 +56,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1yvqQ42YXX-u4_Z5wU8C-HF9-TWiTA8dU&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1zYu-zpB5WOoAA3aA6ZwPTYX-_8lQsD0P&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.64 GB'
     
     - quality: '1080p'

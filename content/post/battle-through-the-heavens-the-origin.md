@@ -40,7 +40,8 @@ sinopsis : '"Battle Through the Heavens: The Origin" merupakan remake dari seri 
 deskripsi : 'Download Batch Battle Through the Heavens the Origin Subtitle Indonesia'
 keywords : 'Download Batch Battle Through the Heavens the Origin Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,12 +51,12 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/80482653'
-      button: 'Download'
+      button: 'AceFile'
       size: '167.44 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1hXhZGRUEfHMaA465j0bqPLbEpJXfjw7J&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '369.18 MB'
     
     - quality: '720p'
@@ -65,7 +66,7 @@ downloadGroups:
     
     - quality: '1080p'
       link: 'https://acefile.co/f/80482659'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.34 GB'
     
     - quality: '4K'

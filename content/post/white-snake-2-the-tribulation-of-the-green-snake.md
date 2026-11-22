@@ -38,7 +38,8 @@ sinopsis : 'White Snake 2: The Tribulation of the Green Snake Verta, siluman ula
 deskripsi : 'Download Batch White Snake 2: The Tribulation of the Green Snake Subtitle Indonesia'
 keywords : 'Download Batch White Snake 2: The Tribulation of the Green Snake Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/55090799'
-      button: 'Download'
+      button: 'AceFile'
       size: '412.64 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55089950'
-      button: 'Download'
+      button: 'AceFile'
       size: '758.63 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55089953'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.49 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55089955'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.97 GB'
     
     - quality: '4K'

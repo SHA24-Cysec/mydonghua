@@ -59,7 +59,8 @@ sinopsis : 'Di dunia gim, Xiao Wujin adalah pendekar pedang terkuat di server. I
 deskripsi : 'Download Batch To Be Winner Subtitle Indonesia'
 keywords : 'Download Batch To Be Winner Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -70,22 +71,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://pixeldrain.com/u/pGaDoQ4p'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '768 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/xDt1bipu'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.69 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/d8j5bqRu'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.29 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/JCqx2fpi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.43 GB'
     
     - quality: '4K'

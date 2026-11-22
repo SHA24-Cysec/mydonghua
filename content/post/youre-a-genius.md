@@ -37,7 +37,8 @@ sinopsis : "You're A Genius! mengisahkan seorang pemuda jenius yang memiliki dal
 deskripsi : 'Download Batch Ni Zhenshi Ge Tiancai Subtitle Indonesia'
 keywords : 'Download Batch Ni Zhenshi Ge Tiancai Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,17 +49,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=7w8-Kjl_FJm2B9Keubz7vQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '480p'
       link: 'https://www.terabox.com/sharing/link?surl=rJNsDaYsifrJfeVG5oVYzg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.42 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=bA1W4TlTPaDOGD3y3pSkZA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '-'
     
     - quality: '1080p'
@@ -78,22 +79,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '172.6 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '356.1 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '693 MB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.1 GB'
     
     - quality: '4K'

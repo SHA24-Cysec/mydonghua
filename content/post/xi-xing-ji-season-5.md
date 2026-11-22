@@ -38,7 +38,8 @@ sinopsis : 'Petualangan epik Tang Sanzang bersama para muridnya berlanjut dalam 
 deskripsi : 'Download Batch Xi Xing Ji Season 5 Subtitle Indonesia'
 keywords : 'Download Batch Xi Xing Ji Season 5 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -54,17 +55,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/SAtvDAgi'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.08 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/8gKJtxWP'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '6.29 GB'
     
     - quality: '1080p'
       link: 'https://1024terabox.com/s/1B4DVDvdQzpVAj59Y1DmLCQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '9.13 GB'
     
     - quality: '4K'
@@ -84,17 +85,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Zy3iPXm6'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.33 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/yapKRLsf'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.05 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/4PZACERg'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '8.93 GB'
     
     - quality: '4K'
@@ -114,17 +115,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ej89io9x'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.85 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qeBaDwkV'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '5.45 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/TB7QaerU'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '10.4 GB'
     
     - quality: '4K'

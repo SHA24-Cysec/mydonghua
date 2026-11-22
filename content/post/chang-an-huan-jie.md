@@ -28,7 +28,8 @@ sinopsis : 'Chang An Huan Jie berlatar di kota Chang’an, pusat kekuasaan dan i
 deskripsi : 'Download Batch Chang an Huan Jie Subtitle Indonesia'
 keywords : 'Download Batch Chang an Huan Jie Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -39,22 +40,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1h3wrfHYe25BEuiwbkGeagGRUFbSAAxSb&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.98 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/38873324'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.98 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/38873327'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.10 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/38873331'
-      button: 'Download'
+      button: 'AceFile'
       size: '5.74 GB'
     
     - quality: '4K'
@@ -69,17 +70,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/44977563'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.36 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44977565'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.27 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44977569'
-      button: 'Download'
+      button: 'AceFile'
       size: '3.83 GB'
     
     - quality: '1080p'

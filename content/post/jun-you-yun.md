@@ -31,7 +31,8 @@ sinopsis : 'Perjalanan sekelompok pemuda yang berasal dari latar belakang berbed
 deskripsi : 'Download Batch Jun You Yun Subtitle Indonesia'
 keywords : 'Download Batch Jun You Yun Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -42,22 +43,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/fcbwj3k'
-      button: 'Download'
+      button: 'Linkbox'
       size: '601 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/iaztvyT'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.2 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/XcVhJmg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.33 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/YI0jhmK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.87 GB'
     
     - quality: '4K'
@@ -72,22 +73,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/fJ0VHiF'
-      button: 'Download'
+      button: 'Linkbox'
       size: '558 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Ba7ACQo'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/bx3iKzR'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.93 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/MipAar9'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3 GB'
     
     - quality: '4K'
@@ -102,22 +103,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/lTOidW2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '205 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/t63SJzC'
-      button: 'Download'
+      button: 'Linkbox'
       size: '386 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eVxtPbg'
-      button: 'Download'
+      button: 'Linkbox'
       size: '719 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/pq1X0ss'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1 GB'
     
     - quality: '4K'

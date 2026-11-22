@@ -42,7 +42,8 @@ sinopsis : 'Jun Jiu dikenal sebagai dokter ajaib paling cemerlang di masanya, sa
 deskripsi : 'Download Batch Great Doctor Miss Nine Subtitle Indonesia'
 keywords : 'Download Batch Great Doctor Miss Nine Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,22 +54,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/66368715'
-      button: 'Download'
+      button: 'AceFile'
       size: '891.51 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/66368717'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/66368718'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.8 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/66368720'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.47 GB'
     
     - quality: '4K'
@@ -83,22 +84,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/71872962'
-      button: 'Download'
+      button: 'AceFile'
       size: '799.52 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/71872963'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/71873581'
-      button: 'Download'
+      button: 'AceFile'
       size: '2.76 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/71872968'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.52 GB'
     
     - quality: '4K'
@@ -113,22 +114,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=zlY7Mpf2GQJY7uPiHWAKPA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '777 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=DY92qmYi6wTjLQwP5Zmxsg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.48 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=B_F5cT6O6sVdqTP7XBbutg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.70 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=1eIyml37hiq6_o2XNmNlKQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.38 GB'
     
     - quality: '4K'

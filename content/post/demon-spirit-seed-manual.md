@@ -33,7 +33,8 @@ sinopsis : 'Yuan Ding, seorang pemuda dari dunia modern yang terlempar ke dunia 
 deskripsi : 'Download Batch Demon Spirit Seed Manual Subtitle Indonesia'
 keywords : 'Download Batch Demon Spirit Seed Manual Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -43,7 +44,7 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1LRm0fAUvSpf1zw3622v3-qKC3JqxaT3b&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '764.08 MB'
     
     - quality: '480p'
@@ -53,12 +54,12 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Wqx6sK_DIXuW3oqm28StJb3qiGcR_MnU&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.66 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1w4UuWF1CvNjQ38tZpUhBSuNL2wp1VO8c&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.21 GB'
     
     - quality: '4K'

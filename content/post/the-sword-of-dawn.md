@@ -30,7 +30,8 @@ sinopsis : 'Petualangan seorang pahlawan muda yang berusaha melindungi dunia dar
 deskripsi : 'Download Batch The Sword of Dawn Subtitle Indonesia'
 keywords : 'Download Batch The Sword of Dawn Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -45,17 +46,17 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://lbx.to/f/ZxQZbOK'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.14 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/jCQUpxV'
-      button: 'Download'
+      button: 'Linkbox'
       size: '5.01 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/SkUT4oo'
-      button: 'Download'
+      button: 'Linkbox'
       size: '7.38 GB'
     
     - quality: '4K'

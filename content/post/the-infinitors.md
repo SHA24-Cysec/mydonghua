@@ -31,7 +31,8 @@ sinopsis : '"The Infinitors" menceritakan kisah Zhao Xu, seorang pemuda yang mer
 deskripsi : 'Download Batch The Infinitors Subtitle Indonesia'
 keywords : 'Download Batch The Infinitors Subtitle Indonesia, The Infinitors Batch Sub Indo, Batch Donghua The Infinitors Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/J4jt5ic'
-      button: 'Download'
+      button: 'Linkbox'
       size: '607.91 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/75BIqig'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.02 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/IoQnc3B'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.26 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/dXF39Vk'
-      button: 'Download'
+      button: 'Linkbox'
       size: '3.77 GB'
     
     - quality: '4K'

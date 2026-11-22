@@ -32,7 +32,8 @@ sinopsis : 'Chinese Mystery Man adalah sebuah donghua bergenre aksi, misteri, da
 deskripsi : 'Download Batch Chinese Mystery Man Subtitle Indonesia'
 keywords : 'Download Batch Chinese Mystery Man Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -48,7 +49,7 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1rgVclNT2Zd6BKQ1DjwLjPVox_UIswWUA&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '654.22 MB'
     
     - quality: '720p'

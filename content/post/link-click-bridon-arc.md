@@ -60,7 +60,8 @@ sinopsis : 'Lu Guang kembali ke masa lalu dan pergi ke kota Bridon untuk membant
 deskripsi : 'Download Batch Link Click: Bridon Arc Subtitle Indonesia'
 keywords : 'Download Batch Link Click: Bridon Arc Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -71,22 +72,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=OnOotTShEdQHNFKlbaWNCg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '243.90 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=OnOotTShEdQHNFKlbaWNCg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '451.30 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=OnOotTShEdQHNFKlbaWNCg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.10 GB'
     
     - quality: '1080p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=OnOotTShEdQHNFKlbaWNCg'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.60 GB'
     
     - quality: '4K'

@@ -39,7 +39,8 @@ sinopsis : 'Pada musim kelima, kisah berlanjut dengan Nie Li yang semakin matang
 deskripsi : 'Download Batch Tales of Demons and Gods Season 5 Dan 6 Subtitle Indonesia'
 keywords : 'Download Batch Tales of Demons and Gods Season 5 Dan 6 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '636.3 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.90 GB'
     
     - quality: '4K'
@@ -80,22 +81,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Sf28wPmc63Y7Bqy3rEqiFoL8gjnU221-&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '565.96 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11kfnXimdxKekXrN5IK0qHkOTVmOVinjf&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.05 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/waKGMfRe'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '1.84 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=17YxWJYTpGWrLrk47EwH8ktezoSolh2dW&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.61 GB'
     
     - quality: '4K'
@@ -110,22 +111,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
-      button: 'Download'
+      button: 'TeraBox'
       size: '542.4 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
-      button: 'Download'
+      button: 'TeraBox'
       size: '961.5 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.90 GB'
     
     - quality: '4K'
@@ -140,22 +141,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '483 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '961.5 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.60 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.60 GB'
     
     - quality: '4K'
@@ -170,22 +171,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '619.6 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '1.20 GB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '2.20 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
-      button: 'Download'
+      button: 'TeraBox'
       size: '3.30 GB'
     
     - quality: '4K'

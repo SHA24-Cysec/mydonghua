@@ -31,7 +31,8 @@ sinopsis : '"Xi Zitang Seizes the Whole Country Power" adalah sebuah donghua yan
 deskripsi : 'Download Batch Xi Zitang Seizes the Whole Country Power Subtitle Indonesia'
 keywords : 'Download Batch Xi Zitang Seizes the Whole Country Power Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -41,22 +42,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://lbx.to/f/DdaimKZ'
-      button: 'Download'
+      button: 'Linkbox'
       size: '563.31 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/DTSSIai'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/UDMXibO'
-      button: 'Download'
+      button: 'Linkbox'
       size: '1.99 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9ZQPCP2'
-      button: 'Download'
+      button: 'Linkbox'
       size: '2.93 GB'
     
     - quality: '4K'

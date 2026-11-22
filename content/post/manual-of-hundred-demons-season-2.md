@@ -40,7 +40,8 @@ sinopsis : 'Tao Yao, seorang dokter roh yang ahli dalam menyembuhkan makhluk sup
 deskripsi : 'Download Batch Manual of Hundred Demons Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Manual of Hundred Demons Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -50,22 +51,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1CpdH4jgtMlOqY5e2W_QdXgfTkFKB01JE&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '612 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1vrjeaydClVD_-ezPEtlqmvDtp1y8xwMq&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1HWkWen48yIBloJXMxdH2oRx3EECOoO1R&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.50 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=11Y0ry8VVu0Q40BBylZtUmSUeoydPFpKE&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '3.70 GB'
     
     - quality: '4K'

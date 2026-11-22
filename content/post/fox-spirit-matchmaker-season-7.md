@@ -41,7 +41,8 @@ sinopsis : 'Di musim ketujuh ini, kisah perjalanan cinta lintas dunia roh dan ma
 deskripsi : 'Download Batch Fox Spirit Matchmaker Season 7 Subtitle Indonesia'
 keywords : 'Download Batch Fox Spirit Matchmaker Season 7 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -52,17 +53,17 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1zAONNg09Q0veISz_B71kZcYUVOA5ZxMX&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '359.29 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1vE7W1-Hz5X4LP8fjloIre1rlR6jD8UAm&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '828.58 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1xwIbxSZtdyNRMdwpffDeEsHaXtsYnqW_&export=download&authuser=0'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.18 GB'
     
     - quality: '1080p'

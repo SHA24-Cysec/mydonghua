@@ -42,7 +42,8 @@ sinopsis : 'Hitori no Shita: The Outcast Season 3 melanjutkan kisah Zhang Chulan
 deskripsi : 'Download Batch Hitori no Shita: The Outcast Season 3 Subtitle Indonesia'
 keywords : 'Download Batch Hitori no Shita: The Outcast Season 3 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -53,22 +54,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/30902497'
-      button: 'Download'
+      button: 'AceFile'
       size: '468.64 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/30902501'
-      button: 'Download'
+      button: 'AceFile'
       size: '727.39 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/30902498'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.15 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/30902503'
-      button: 'Download'
+      button: 'AceFile'
       size: '1.57 GB'
     
     - quality: '4K'

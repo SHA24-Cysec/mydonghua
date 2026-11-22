@@ -32,7 +32,8 @@ sinopsis : 'Petualangan Ling Yao, seorang penjaga hutan, dan Ji Kuang, seorang t
 deskripsi : 'Download Batch Guan Hai Ce Subtitle Indonesia'
 keywords : 'Download Batch Guan Hai Ce Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -47,12 +48,12 @@ downloadGroups:
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1iqrpFHDZXyRZn-tXl97VabH9SApGQXwD&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '1.24 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1BshfJD37A8lSQOXsK8MOCbqlfNm0COA6&export=download'
-      button: 'Download'
+      button: 'Google Drive'
       size: '2.14 GB'
     
     - quality: '1080p'

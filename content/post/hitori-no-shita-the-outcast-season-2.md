@@ -38,7 +38,8 @@ sinopsis : 'Pada musim kedua Hitori no Shita: The Outcast, kisah Chou Soran berl
 deskripsi : 'Download Batch Hitori No Shita the Outcast Season 2 Subtitle Indonesia'
 keywords : 'Download Batch Hitori No Shita the Outcast Season 2 Subtitle Indonesia'
 
-# Jika Link Download Belum Ada, Gunakan Tag "Belum Tersedia", Jika Ada Gunakan Tag "Download"
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
   
@@ -49,22 +50,22 @@ downloadGroups:
     
     - quality: '360p'
       link: 'https://acefile.co/f/58841658'
-      button: 'Download'
+      button: 'AceFile'
       size: '868.41 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/N6przY52'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '2.34 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/J9JjUjxY'
-      button: 'Download'
+      button: 'PixelDrain'
       size: '3.86 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/58841666'
-      button: 'Download'
+      button: 'AceFile'
       size: '4.59 GB'
     
     - quality: '4K'
