@@ -16,7 +16,7 @@ type : 'Donghua'
 status : 'Ongoing'
 sub : 'Anichin'
 durasi : '20 Menit'
-episode : '26 Episode'
+episode : '78 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
 release : 'Dec 28, 2025'
 # Rating 1-10

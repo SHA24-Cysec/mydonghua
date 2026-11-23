@@ -11,7 +11,7 @@ genre :
     - 'Psychological'
     - 'Supernatural'
     - 'Urban Fantasy'
-type : 'Donghua'
+type : 'Donghua Movie'
 status : 'Completed'
 sub : 'Anichin'
 durasi : '1 Jam 10 Menit'

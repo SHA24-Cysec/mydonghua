@@ -9,7 +9,7 @@ genre :
     - 'Action'
     - 'Adventure'
     - 'Sci-Fi'
-type : 'Donghua'
+type : 'Donghua Movie'
 status : 'Completed'
 sub : 'Anichin'
 durasi : '1 Jam 24 Menit'
