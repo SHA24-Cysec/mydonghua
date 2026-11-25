@@ -61,9 +61,9 @@ downloadGroups:
       size: ''
     
     - quality: '720p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/UqM8ornU'
+      button: 'PixelDrain'
+      size: '4.16 GB'
     
     - quality: '1080p'
       link: ''
