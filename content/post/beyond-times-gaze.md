@@ -127,9 +127,9 @@ downloadGroups:
       size: '4.44 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/XY9TmBeh'
+      button: 'PixelDrain'
+      size: '7.51 GB'
     
     - quality: '4K'
       link: ''
@@ -157,9 +157,9 @@ downloadGroups:
       size: '4.52 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/Zn6MykH7'
+      button: 'PixelDrain'
+      size: '7.37 GB'
     
     - quality: '4K'
       link: ''
