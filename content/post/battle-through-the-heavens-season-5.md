@@ -525,4 +525,34 @@ downloadGroups:
       link: ''
       button: 'Belum Tersedia'
       size: ''
+
+  # Batch 17
+  - title: 'Battle Through the Heavens Season 5 Batch Subtitle Indonesia Episode 211-219 [END]'
+
+    downloads:
+
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+    - quality: '480p'
+      link: 'https://pixeldrain.com/u/LipeFCdM'
+      button: 'PixelDrain'
+      size: '2.23 GB'
+
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/jiZYtg4H'
+      button: 'PixelDrain'
+      size: '4.10 GB'
+
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
 ---
