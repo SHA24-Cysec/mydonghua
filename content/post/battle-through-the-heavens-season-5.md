@@ -12,18 +12,18 @@ genre :
     - 'Martial Arts'
     - 'Romance'
 type : 'Donghua'
-status : 'Ongoing'
+status : 'Completed'
 sub : 'Anichin'
 durasi : '20 Menit'
-episode : '215 Episode'
+episode : '219 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
 release : 'Jul 16, 2023'
 # Rating 1-10
 rating : 9.2
 
 # Jika ada Season selanjutnya, hilangkan komentar
-# linkSeasonSelanjutnya : ''
-# judulSeasonSelanjutnya : ''
+linkSeasonSelanjutnya : '/battle-through-the-heavens-movie-battle-of-two-emperors'
+judulSeasonSelanjutnya : 'Battle Through the Heavens Movie: Battle of Two Emperors Subtitle Indonesia'
 
 # Jika ada Season sebelumnya, hilangkan komentar
 linkSeasonSebelumnya : '/battle-through-the-heavens-s4'
