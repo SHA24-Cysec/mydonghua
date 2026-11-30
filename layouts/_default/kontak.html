@@ -1,9 +1,11 @@
 {{ define "main" }}
+{{- $emailAdmin := site.Params.emailAdmin -}}
+{{- $sloganKontak := site.Params.sloganKontak -}}
+{{- $etikaKontak := site.Params.etikaKontak -}}
 <div class="kontak-page w-full max-w-7xl mx-auto px-3 lg:px-0 mt-4 mb-0">
 
   <div class="panel-neon p-3 sm:p-5 w-full">
 
-    {{/* ===== Header ===== */}}
     <div class="mb-5 sm:mb-6">
       {{ partial "page-header" (dict
         "context" .
@@ -14,35 +16,30 @@
       ) }}
     </div>
 
-    {{/* ===== Split Layout ===== */}}
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-5">
 
-      {{/* ---------- Kiri: Deskripsi ---------- */}}
       <div class="lg:col-span-5">
         <div class="kontak-info panel-neon-inset p-4 sm:p-5 h-full flex flex-col justify-center">
 
-          {{/* Accent bar */}}
           <div class="w-12 h-0.75 rounded-full bg-linear-to-r from-cyan-400 via-sky-400 to-purple-500 border border-cyan-400/30 mb-5"></div>
 
-          {{/* Ikon */}}
           <div class="kontak-icon-wrap flex items-center justify-center w-14 h-14 rounded-2xl bg-linear-to-br from-cyan-500/15 to-purple-500/15 border border-cyan-500/20 mb-4 shadow-[0_0_18px_rgba(34,211,238,0.08)]">
-            <i class="fa-solid fa-headset text-2xl text-cyan-400"></i>
+            <i class="fa-solid fa-headset text-2xl text-cyan-400" aria-hidden="true"></i>
           </div>
 
           <h2 class="text-white font-extrabold text-lg sm:text-xl mb-2 leading-tight tracking-tight">Punya pertanyaan atau laporan?</h2>
 
           <p class="text-[#9fb1c9] text-sm leading-relaxed mb-4">
-            Sampaikan pertanyaan, masukan, atau laporan link mati lewat form di samping. Setiap pesan yang masuk kami baca.
+            Sampaikan pertanyaan, masukan, atau laporan link mati langsung ke email admin di samping. Setiap pesan yang masuk kami baca.
           </p>
 
-          {{/* Info singkat */}}
           <div class="flex flex-col gap-2.5 mt-auto pt-3 border-t border-white/5">
             <div class="flex items-center gap-2.5 text-xs text-[#8899b0]">
-              <i class="fa-solid fa-clock text-cyan-500/70 w-4 text-center"></i>
+              <i class="fa-solid fa-clock text-cyan-500/70 w-4 text-center" aria-hidden="true"></i>
               <span>Respons dalam 1×24 jam</span>
             </div>
             <div class="flex items-center gap-2.5 text-xs text-[#8899b0]">
-              <i class="fa-solid fa-shield-halved text-purple-400/70 w-4 text-center"></i>
+              <i class="fa-solid fa-shield-halved text-purple-400/70 w-4 text-center" aria-hidden="true"></i>
               <span>Data kamu tidak dibagikan ke pihak lain</span>
             </div>
           </div>
@@ -50,36 +47,65 @@
         </div>
       </div>
 
-      {{/* ---------- Kanan: Form ---------- */}}
       <div class="lg:col-span-7">
-        <form class="kontak-form panel-neon-inset p-4 sm:p-5 flex flex-col gap-4" action="https://formspree.io/f/xregejlg" method="POST" data-email-guard>
+        <div class="kontak-admin panel-neon-inset p-4 sm:p-5 h-full flex flex-col justify-center">
 
-          <label class="flex flex-col gap-2 w-full">
-            <span class="text-cyan-300 font-bold text-sm uppercase tracking-wider">Alamat Email</span>
-            <input required placeholder="nama@email.com" class="cyber-input-search" type="email" name="email" autocomplete="email" spellcheck="false" aria-describedby="kontakEmailFeedback">
-            <span id="kontakEmailFeedback" class="form-email-feedback" role="status" aria-live="polite" data-email-feedback hidden></span>
-          </label>
-
-          <label class="flex flex-col gap-2 w-full">
-            <span class="text-purple-300 font-bold text-sm uppercase tracking-wider">Pesan Kamu</span>
-            <textarea required rows="5" placeholder="Tulis pesan atau saran kamu di sini..." class="cyber-textarea-message" name="message"></textarea>
-          </label>
-
-          {{/* Honeypot Formspree. Bot mengisinya, manusia tidak.
-               Formspree mengabaikan kiriman yang field _gotcha-nya terisi. */}}
-          <div class="form-honeypot" aria-hidden="true">
-            <label for="kontakKolomTambahan">Kolom tambahan</label>
-            <input id="kontakKolomTambahan" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          <div class="kontak-icon-wrap flex items-center justify-center w-14 h-14 rounded-2xl bg-linear-to-br from-cyan-500/15 to-purple-500/15 border border-cyan-500/20 mb-4 shadow-[0_0_18px_rgba(34,211,238,0.08)]">
+            <i class="fa-solid fa-envelope text-2xl text-cyan-400" aria-hidden="true"></i>
           </div>
 
-          <button class="cyber-button cursor-pointer w-full rounded-xl p-3.5 uppercase tracking-wider font-extrabold text-sm" type="submit">
-            <i class="fa-solid fa-paper-plane mr-2"></i>Kirim Pesan
-          </button>
+          <h2 class="text-white font-extrabold text-lg sm:text-xl mb-2 leading-tight tracking-tight">Hubungi Admin</h2>
 
-        </form>
+          <p class="text-[#9fb1c9] text-sm leading-relaxed mb-4">
+            Email ini untuk pertanyaan umum, masukan, permintaan judul, dan laporan seputar DonghuaBatch.
+          </p>
+
+          <p class="text-cyan-300 font-bold text-sm uppercase tracking-wider mb-2">Email Admin</p>
+
+          <a class="kontak-admin-email" href="mailto:{{ $emailAdmin }}">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span>{{ replace $emailAdmin "@" "<wbr>@" | safeHTML }}</span>
+          </a>
+
+          <div class="kontak-admin-actions">
+            <button class="kontak-admin-copy" type="button" data-kontak-copy="{{ $emailAdmin }}" aria-label="Salin alamat email admin">
+              <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              <span data-kontak-copy-label>Salin email</span>
+            </button>
+            <span class="kontak-admin-copy-feedback" role="status" aria-live="polite" data-kontak-copy-feedback></span>
+          </div>
+
+        </div>
       </div>
 
     </div>
+
+    {{- with $sloganKontak }}
+    <section class="kontak-etika panel-neon-inset p-4 sm:p-5 mt-4 text-center" aria-labelledby="kontakEtikaJudul">
+      <span class="badge-neon kontak-etika-kicker">
+        <i class="fa-solid fa-shield-halved text-cyan-400" aria-hidden="true"></i>
+        <span>Etika Berkomunikasi</span>
+      </span>
+
+      <h2 class="heading-neon kontak-slogan" id="kontakEtikaJudul">{{ . }}</h2>
+
+      <p class="text-[#9fb1c9] text-sm leading-relaxed kontak-etika-intro">
+        Supaya pesanmu cepat ditindaklanjuti, perhatikan tiga hal berikut.
+      </p>
+
+      {{- with $etikaKontak }}
+      <ol class="kontak-etika-list">
+        {{- range $i, $poin := . }}
+        <li class="kontak-etika-item">
+          <span class="kontak-etika-nomor" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
+          <span>{{ $poin }}</span>
+        </li>
+        {{- end }}
+      </ol>
+      {{- end }}
+    </section>
+    {{- end }}
+
   </div>
 
 </div>

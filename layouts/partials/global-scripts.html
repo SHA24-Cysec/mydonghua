@@ -80,12 +80,16 @@
 {{- template "minjs" "js/site-diskusi.js" -}}
 {{ end }}
 
-{{/* Guard email (format, disposable, DNS MX) dipakai halaman Kontak,
-     halaman Laporkan Link Mati, dan halaman Request Donghua.
+{{/* Guard email (format, disposable, DNS MX) dipakai halaman Laporkan
+     Link Mati, Request Donghua, dan DMCA.
      Dimuat lebih dulu supaya halaman yang memakainya bisa memasangnya
      lewat window.SiteEmailGuard.attach(). */}}
-{{ if or $isKontak $isLaporkan $isRequest $isDmca }}
+{{ if or $isLaporkan $isRequest $isDmca }}
 {{- template "minjs" "js/site-kontak-email.js" -}}
+{{ end }}
+
+{{ if $isKontak }}
+{{- template "minjs" "js/site-kontak-admin.js" -}}
 {{ end }}
 
 {{ if $isDmca }}

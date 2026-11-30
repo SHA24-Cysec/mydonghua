@@ -12,10 +12,8 @@
         Gagal jaringan dianggap lolos (fail-open) supaya form
         tetap bisa dipakai walau DoH tidak terjangkau.
 
-     Dipakai dua halaman:
-     - Halaman Kontak: email wajib, form dikirim native ke Formspree.
-     - Halaman Laporkan Link Mati: email opsional, pengiriman lewat
-       fetch dan ditangani site-laporan-link-mati.js.
+     Dipakai halaman Laporkan Link Mati, Request Donghua, dan DMCA.
+     Ketiganya mengirim lewat fetch dan menangani hasilnya sendiri.
 
      API publik:
        window.SiteEmailGuard.attach(form, options)
@@ -23,8 +21,6 @@
          options.submitHandler     : dijalankan setelah email valid
          options.feedbackSelector  : pemilih elemen umpan balik
          returns { validate, clear, isInvalid, setState }
-       window.SiteEmailGuard.init()
-         Memasang otomatis ke semua form[data-email-guard].
      ========================================================== */
 
   var STRICT_EMAIL_RE = /^[A-Za-z0-9](?:[A-Za-z0-9._%+-]{0,62}[A-Za-z0-9])?@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
@@ -326,14 +322,6 @@
       event.preventDefault();
       clearTimeout(debounceTimer);
 
-      /* Form Kontak memakai textarea bernama message sebagai pesan wajib. */
-      var message = form.querySelector('textarea[name="message"]');
-      if (message && !message.value.trim()) {
-        message.focus();
-        if (typeof message.reportValidity === 'function') message.reportValidity();
-        return;
-      }
-
       setBusy(true);
 
       validate(true).then(function (ok) {
@@ -370,24 +358,10 @@
     return api;
   }
 
-  function init() {
-    var forms = document.querySelectorAll('form[data-email-guard]');
-    Array.prototype.forEach.call(forms, function (form) {
-      if (form.__emailGuard) return;
-      attach(form, { emailOptional: form.hasAttribute('data-email-optional') });
-    });
-  }
-
   window.SiteEmailGuard = {
     attach: attach,
     isStrictEmail: function (value) {
       return STRICT_EMAIL_RE.test(String(value || '').trim());
     }
   };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
 })();

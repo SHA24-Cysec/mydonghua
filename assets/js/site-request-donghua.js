@@ -2,12 +2,11 @@
   'use strict';
 
   var FORM_SELECTOR = '[data-request-form]';
-  var TIPE_DONATUR = 'donatur';
   var MIN_JUDUL = 2;
   var MAX_CATATAN = 800;
   var COOLDOWN_MS = 30000;
   var TIMEOUT_MS = 30000;
-  var STORAGE_PREFIX = 'donghuabatch:request-donghua:terakhir:';
+  var STORAGE_KEY = 'donghuabatch:request-donghua:terakhir';
 
   var MESSAGES = {
     judulKosong: 'Judul donghua wajib diisi supaya requestnya bisa ditindaklanjuti.',
@@ -28,10 +27,6 @@
     var field = form.elements[name];
     if (!field) return '';
     return String(field.value == null ? '' : field.value);
-  }
-
-  function getType(form) {
-    return form.getAttribute('data-request-type') === TIPE_DONATUR ? TIPE_DONATUR : 'umum';
   }
 
   function getParam(name) {
@@ -194,22 +189,17 @@
   }
 
   function validateForm(form) {
-    var type = getType(form);
     var invalidLabels = [];
+    var judul = trimText(getValue(form, 'judul_donghua'));
 
-    if (type === TIPE_DONATUR) {
-      clearFieldError(form, 'judul_donghua');
+    if (!judul) {
+      setFieldError(form, 'judul_donghua', MESSAGES.judulKosong);
+      invalidLabels.push('Judul Donghua');
+    } else if (judul.length < MIN_JUDUL) {
+      setFieldError(form, 'judul_donghua', MESSAGES.judulPendek);
+      invalidLabels.push('Judul Donghua');
     } else {
-      var judul = trimText(getValue(form, 'judul_donghua'));
-      if (!judul) {
-        setFieldError(form, 'judul_donghua', MESSAGES.judulKosong);
-        invalidLabels.push('Judul Donghua');
-      } else if (judul.length < MIN_JUDUL) {
-        setFieldError(form, 'judul_donghua', MESSAGES.judulPendek);
-        invalidLabels.push('Judul Donghua');
-      } else {
-        clearFieldError(form, 'judul_donghua');
-      }
+      clearFieldError(form, 'judul_donghua');
     }
 
     var catatan = String(getValue(form, 'catatan') || '');
@@ -234,7 +224,6 @@
 
   function sidikRequest(form) {
     var teks = [
-      getType(form),
       trimText(getValue(form, 'judul_donghua')),
       trimText(getValue(form, 'email')).toLowerCase(),
       trimText(getValue(form, 'resolusi')),
@@ -248,13 +237,9 @@
     return String(hash);
   }
 
-  function storageKey(form) {
-    return STORAGE_PREFIX + getType(form);
-  }
-
   function simpanSidik(form) {
     try {
-      window.localStorage.setItem(storageKey(form), JSON.stringify({
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
         t: Date.now(),
         s: sidikRequest(form)
       }));
@@ -263,7 +248,7 @@
 
   function sisaTahan(form) {
     try {
-      var raw = window.localStorage.getItem(storageKey(form));
+      var raw = window.localStorage.getItem(STORAGE_KEY);
       if (!raw) return 0;
 
       var data = JSON.parse(raw);
@@ -302,7 +287,6 @@
   }
 
   function handleSuccess(form) {
-    var type = getType(form);
     var judul = trimText(getValue(form, 'judul_donghua'));
 
     simpanSidik(form);
@@ -316,9 +300,7 @@
     }
 
     showStatus(form, 'success', 'Request terkirim. Terima kasih!', [
-      type === TIPE_DONATUR
-        ? 'Terima kasih sudah berdonasi. Requestmu kami dahulukan di antrean.'
-        : 'Requestmu sudah masuk antrean dan akan kami baca bergantian.',
+      'Requestmu sudah masuk antrean dan akan kami baca bergantian.',
       judul ? 'Admin akan menindaklanjuti request "' + judul + '".' : 'Admin akan menindaklanjuti request kamu.',
       'Mohon bersabar ya, setiap request kami baca bergantian.'
     ]);
@@ -438,19 +420,13 @@
     feedback.appendChild(text);
   }
 
-  function fallbackEmailCheck(form, emailOptional) {
+  function fallbackEmailCheck(form) {
     var email = form.elements.email;
     if (!email) return true;
 
     var value = trimText(email.value);
 
     if (!value) {
-      if (emailOptional) {
-        email.classList.remove('is-invalid');
-        email.removeAttribute('aria-invalid');
-        setEmailFeedback(form, '');
-        return true;
-      }
       email.classList.add('is-invalid');
       email.setAttribute('aria-invalid', 'true');
       setEmailFeedback(form, MESSAGES.emailKosong);
@@ -481,13 +457,11 @@
     if (!form || form.__requestForm) return;
     form.__requestForm = true;
 
-    var type = getType(form);
-    var emailOptional = type !== TIPE_DONATUR;
-
     form.setAttribute('novalidate', '');
 
     bindCounter(form);
     bindFieldBehaviour(form);
+    applyPrefill(form);
 
     form.addEventListener('submit', function (event) {
       if (validateForm(form)) return;
@@ -503,7 +477,7 @@
     var guard = window.SiteEmailGuard;
     if (guard && typeof guard.attach === 'function') {
       guard.attach(form, {
-        emailOptional: emailOptional,
+        emailOptional: false,
         submitHandler: function () {
           submitRequest(form);
         }
@@ -511,119 +485,10 @@
     } else {
       form.addEventListener('submit', function (event) {
         event.preventDefault();
-        if (!fallbackEmailCheck(form, emailOptional)) return;
+        if (!fallbackEmailCheck(form)) return;
         submitRequest(form);
       }, false);
     }
-  }
-
-  function panelDari(tipe) {
-    return document.querySelector('[data-request-panel="' + tipe + '"]');
-  }
-
-  function kartuDari(tombol) {
-    var node = tombol.parentNode;
-    while (node && node.classList && !node.classList.contains('request-card')) {
-      node = node.parentNode;
-    }
-    return node && node.classList ? node : null;
-  }
-
-  function gulirKe(el) {
-    if (!el || typeof el.scrollIntoView !== 'function') return;
-    try {
-      el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
-    } catch (error) {
-      try {
-        el.scrollIntoView();
-      } catch (error2) {}
-    }
-  }
-
-  function tutupSemua(tombolList, panelList) {
-    Array.prototype.forEach.call(tombolList, function (tombol) {
-      var kartu = kartuDari(tombol);
-      tombol.setAttribute('aria-expanded', 'false');
-      if (kartu) kartu.classList.remove('is-selected', 'is-muted');
-    });
-    Array.prototype.forEach.call(panelList, function (panel) {
-      panel.hidden = true;
-    });
-  }
-
-  function bukaPilihan(tipe, tombolList, panelList, fokus) {
-    var panel = panelDari(tipe);
-    if (!panel) return;
-
-    tutupSemua(tombolList, panelList);
-
-    Array.prototype.forEach.call(tombolList, function (tombol) {
-      var kartu = kartuDari(tombol);
-      var aktif = tombol.getAttribute('data-request-pick') === tipe;
-      tombol.setAttribute('aria-expanded', aktif ? 'true' : 'false');
-      if (kartu) kartu.classList.add(aktif ? 'is-selected' : 'is-muted');
-    });
-
-    panel.hidden = false;
-
-    var form = panel.querySelector(FORM_SELECTOR);
-    if (form && !form.__prefilled) {
-      form.__prefilled = true;
-      applyPrefill(form);
-    }
-
-    if (fokus !== false) {
-      gulirKe(panel);
-      var pertama = panel.querySelector('input:not([type="hidden"]):not([tabindex="-1"]), select, textarea');
-      if (pertama && typeof pertama.focus === 'function') {
-        window.setTimeout(function () {
-          try {
-            pertama.focus({ preventScroll: true });
-          } catch (error) {
-            pertama.focus();
-          }
-        }, prefersReducedMotion() ? 0 : 320);
-      }
-    }
-  }
-
-  function initPemilih() {
-    var tombolList = document.querySelectorAll('[data-request-pick]');
-    var panelList = document.querySelectorAll('[data-request-panel]');
-    if (!tombolList.length || !panelList.length) return;
-
-    tutupSemua(tombolList, panelList);
-
-    Array.prototype.forEach.call(tombolList, function (tombol) {
-      tombol.addEventListener('click', function () {
-        var tipe = tombol.getAttribute('data-request-pick');
-        var panel = panelDari(tipe);
-        if (panel && !panel.hidden) {
-          tutupSemua(tombolList, panelList);
-          gulirKe(tombol);
-          return;
-        }
-        bukaPilihan(tipe, tombolList, panelList, true);
-      });
-    });
-
-    Array.prototype.forEach.call(document.querySelectorAll('[data-request-change]'), function (tombol) {
-      tombol.addEventListener('click', function () {
-        tutupSemua(tombolList, panelList);
-        var stack = document.querySelector('.request-stack');
-        gulirKe(stack);
-        var pertama = document.querySelector('[data-request-pick]');
-        if (pertama && typeof pertama.focus === 'function') {
-          window.setTimeout(function () {
-            try {
-              pertama.focus({ preventScroll: true });
-            } catch (error) {
-              pertama.focus();
-            }
-          }, prefersReducedMotion() ? 0 : 320);
-        }
-      });
-    });
   }
 
   function init() {
@@ -631,7 +496,6 @@
     Array.prototype.forEach.call(forms, function (form) {
       initForm(form);
     });
-    initPemilih();
   }
 
   if (document.readyState === 'loading') {

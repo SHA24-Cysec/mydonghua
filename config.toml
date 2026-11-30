@@ -29,8 +29,14 @@ enableGitInfo = true
     author = 'Admin'
     img = '/img/DonghuaBatch.webp'
     disqusShortname = 'mydonghua'
-    formspreeRequestDonatur = 'https://formspree.io/f/xregejlg'
-    formspreeRequestUmum = 'https://formspree.io/f/xregejlg'
+    emailAdmin = 'donghuabatch.adm@gmail.com'
+    sloganKontak = 'Anda Sopan, Kami Segan'
+    etikaKontak = [
+      'Kirim pesan dengan bahasa yang sopan. Setiap pesan kami baca dan balas dengan sebaik mungkin.',
+      'Kalau kamu menemui kesulitan, tulis saja apa adanya. Kami siap membantu semampunya.',
+      'Hinaan, makian, atau kata-kata tidak pantas tidak akan kami tanggapi.'
+    ]
+    formspreeRequest = 'https://formspree.io/f/xregejlg'
     formspreeDmca = 'https://formspree.io/f/xregejlg'
 
 [sitemap]

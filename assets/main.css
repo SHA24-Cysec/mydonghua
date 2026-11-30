@@ -5563,10 +5563,10 @@
   .kontak-page, .kontak-page * {
     box-sizing: border-box;
   }
-  .kontak-info, .kontak-form, .laporkan-info, .laporkan-form {
+  .kontak-info, .kontak-admin, .laporkan-info, .laporkan-form {
     animation: kontakFadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
-  .kontak-form, .laporkan-form {
+  .kontak-admin, .laporkan-form {
     animation-delay: 0.06s;
   }
   .kontak-icon-wrap {
@@ -5582,21 +5582,179 @@
     .kontak-page .panel-neon, .laporkan-page .panel-neon {
       border-radius: var(--site-radius-lg);
     }
-    .kontak-info, .kontak-form, .laporkan-info, .laporkan-form {
+    .kontak-info, .kontak-admin, .laporkan-info, .laporkan-form {
       padding: 0.85rem !important;
     }
   }
-  :is(.kontak-form, .laporkan-form) .cyber-input-search.is-invalid {
+  .kontak-admin-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    max-width: 100%;
+    padding: 0.8rem 1.1rem;
+    border: 1px solid rgba(34, 211, 238, 0.32);
+    border-radius: var(--site-radius-md);
+    background: rgba(34, 211, 238, 0.07);
+    color: var(--site-cyan);
+    font-size: 0.95rem;
+    font-weight: 800;
+    line-height: 1.2;
+    text-decoration: none;
+    overflow-wrap: break-word;
+    transition: border-color var(--site-transition-med), background var(--site-transition-med), box-shadow var(--site-transition-med);
+  }
+  .kontak-admin-email i {
+    flex-shrink: 0;
+  }
+  .kontak-admin-email:hover, .kontak-admin-email:focus-visible {
+    border-color: rgba(34, 211, 238, 0.55);
+    background: rgba(34, 211, 238, 0.12);
+    box-shadow: 0 0 18px rgba(34, 211, 238, 0.14);
+  }
+  .kontak-admin-email:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.55);
+    outline-offset: 3px;
+  }
+  @media (max-width: 420px) {
+    .kontak-admin-email {
+      gap: 0.45rem;
+      padding: 0.65rem 0.7rem;
+      font-size: 0.74rem;
+    }
+  }
+  .kontak-admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 0.9rem;
+    margin-top: 0.9rem;
+  }
+  .kontak-admin-copy {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    padding: 0.55rem 0.95rem;
+    border: 1px solid rgba(251, 191, 36, 0.34);
+    border-radius: var(--site-radius-md);
+    outline: none;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.92), rgba(217, 119, 6, 0.92));
+    color: #1a1206;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.20);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 850;
+    line-height: 1;
+    white-space: nowrap;
+    transition: transform var(--site-transition-med), filter 0.2s ease, box-shadow 0.2s ease;
+  }
+  .kontak-admin-copy:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.06);
+  }
+  .kontak-admin-copy:active {
+    transform: translateY(0);
+  }
+  .kontak-admin-copy.is-copied {
+    border-color: rgba(52, 211, 153, 0.44);
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.92), rgba(5, 150, 105, 0.92));
+    color: #04150f;
+  }
+  .kontak-admin-copy:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.55);
+    outline-offset: 3px;
+  }
+  .kontak-admin-copy-feedback {
+    min-height: 1rem;
+    color: #a7f3d0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.3;
+    opacity: 0;
+    transform: translateY(-2px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .kontak-admin-copy-feedback.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .kontak-admin-copy-feedback.is-error {
+    color: #fda4af;
+  }
+  .kontak-etika-kicker {
+    margin-bottom: 0.85rem;
+  }
+  .kontak-slogan {
+    margin: 0 auto 0.85rem;
+    text-wrap: balance;
+    font-size: clamp(1.5rem, 4.2vw, 2.35rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    background-image: linear-gradient(90deg, var(--site-cyan), #93c5fd 25%, #c084fc 50%, #93c5fd 75%, var(--site-cyan));
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    animation: kontakSloganShine 7s ease-in-out infinite;
+  }
+  .kontak-etika-intro {
+    max-width: 38rem;
+    margin: 0 auto 1.15rem;
+    color: #9fb1c9;
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+  .kontak-etika-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+  }
+  .kontak-etika-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    padding: 0.85rem 0.95rem;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: var(--site-radius-md);
+    background: rgba(2, 6, 23, 0.45);
+    color: #cbd5e1;
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+  .kontak-etika-nomor {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    border-radius: 0.55rem;
+    background: rgba(34, 211, 238, 0.1);
+    color: var(--site-cyan);
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+  @media (min-width: 1024px) {
+    .kontak-etika-list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  :is(.laporkan-form) .cyber-input-search.is-invalid {
     border-color: rgba(244, 63, 94, 0.65);
     box-shadow: 0 0 14px rgba(244, 63, 94, 0.16);
   }
-  :is(.kontak-form, .laporkan-form) .cyber-input-search.is-invalid:focus {
+  :is(.laporkan-form) .cyber-input-search.is-invalid:focus {
     border-color: rgba(244, 63, 94, 0.8);
   }
-  :is(.kontak-form, .laporkan-form) .cyber-input-search.is-checking {
+  :is(.laporkan-form) .cyber-input-search.is-checking {
     border-color: rgba(56, 189, 248, 0.45);
   }
-  :is(.kontak-form, .laporkan-form) .cyber-input-search.is-valid {
+  :is(.laporkan-form) .cyber-input-search.is-valid {
     border-color: rgba(34, 211, 238, 0.55);
     box-shadow: 0 0 14px rgba(34, 211, 238, 0.12);
   }
@@ -6188,18 +6346,6 @@
   .request-page, .request-page * {
     box-sizing: border-box;
   }
-  .request-stack {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-    margin-top: 1rem;
-  }
-  @media (min-width: 860px) {
-    .request-stack {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: stretch;
-    }
-  }
   .request-notice {
     display: flex;
     align-items: flex-start;
@@ -6240,91 +6386,6 @@
     color: #a7b6cc;
     font-size: 0.8rem;
     line-height: 1.55;
-  }
-  .request-card {
-    display: flex;
-    flex-direction: column;
-    border: 1px solid rgba(148, 163, 184, 0.16);
-    border-radius: var(--site-radius-lg);
-    background: linear-gradient(160deg, rgba(15, 23, 42, 0.86), rgba(2, 6, 23, 0.92));
-    padding: 1rem;
-    animation: kontakFadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-  .request-card--priority {
-    border-color: rgba(251, 191, 36, 0.3);
-    background: radial-gradient(circle at 100% 0%, rgba(251, 191, 36, 0.09), transparent 48%), linear-gradient(160deg, rgba(15, 23, 42, 0.88), rgba(2, 6, 23, 0.94));
-    box-shadow: 0 0 26px rgba(251, 191, 36, 0.06);
-  }
-  .request-card-head {
-    display: flex;
-    flex-direction: column;
-    gap: 0.7rem;
-    padding-bottom: 0.95rem;
-    margin-bottom: 1rem;
-    border-bottom: 1px solid rgba(148, 163, 184, 0.14);
-  }
-  .request-card-headline {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .request-card-heading {
-    margin: 0;
-    color: #f8fafc;
-    font-size: 1.05rem;
-    font-weight: 800;
-    line-height: 1.3;
-    letter-spacing: -0.01em;
-  }
-  .request-card-desc {
-    margin: 0;
-    color: #9fb1c9;
-    font-size: 0.82rem;
-    line-height: 1.6;
-  }
-  .request-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    padding: 0.2rem 0.6rem;
-    border-radius: 9999px;
-    font-size: 0.68rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-  .request-badge--priority {
-    border: 1px solid rgba(251, 191, 36, 0.4);
-    background: rgba(251, 191, 36, 0.14);
-    color: #fcd34d;
-  }
-  .request-badge--umum {
-    border: 1px solid rgba(34, 211, 238, 0.32);
-    background: rgba(34, 211, 238, 0.1);
-    color: #67e8f9;
-  }
-  .request-checklist {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.45rem;
-  }
-  .request-checklist li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
-    color: #cbd8ea;
-    font-size: 0.78rem;
-    line-height: 1.5;
-  }
-  .request-checklist i {
-    flex: none;
-    margin-top: 0.15rem;
-    color: rgba(34, 211, 238, 0.8);
-    font-size: 0.78rem;
   }
   .request-form {
     display: flex;
@@ -6489,126 +6550,21 @@
     .request-page .panel-neon {
       border-radius: var(--site-radius-lg);
     }
-    .request-card {
+    .request-panel {
       padding: 0.85rem;
     }
   }
-  .request-card-head {
-    flex: 1 1 auto;
-  }
-  .request-card.is-selected {
-    border-color: rgba(34, 211, 238, 0.55);
-    box-shadow: 0 0 26px rgba(34, 211, 238, 0.14);
-  }
-  .request-card.is-muted {
-    opacity: 0.55;
-  }
-  .request-card.is-muted:hover, .request-card.is-muted:focus-within {
-    opacity: 1;
-  }
-  .request-pick {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    width: 100%;
-    margin-top: 1rem;
-    padding: 0.7rem 1rem;
-    cursor: pointer;
-    font-weight: 800;
-    font-size: 0.82rem;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--site-cyan);
-    background: rgba(34, 211, 238, 0.08);
-    border: 1px solid rgba(34, 211, 238, 0.4);
-    border-radius: var(--site-radius-md, 0.75rem);
-    transition: background var(--site-transition-med), color var(--site-transition-med), box-shadow var(--site-transition-med);
-  }
-  .request-pick:hover {
-    color: #06121a;
-    background: var(--site-cyan);
-    box-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
-  }
-  .request-card--priority .request-pick {
-    color: var(--site-amber);
-    background: rgba(251, 191, 36, 0.09);
-    border-color: rgba(251, 191, 36, 0.42);
-  }
-  .request-card--priority .request-pick:hover {
-    color: #1a1203;
-    background: var(--site-amber);
-    box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
-  }
-  .request-card.is-selected .request-pick {
-    color: #06121a;
-    background: var(--site-cyan);
-  }
-  .request-card--priority.is-selected .request-pick {
-    color: #1a1203;
-    background: var(--site-amber);
-  }
-  .request-panels {
-    margin-top: 1.25rem;
-  }
   .request-panel {
+    margin-top: 1rem;
     border: 1px solid rgba(34, 211, 238, 0.28);
     border-radius: var(--site-radius-lg);
     background: linear-gradient(160deg, rgba(15, 23, 42, 0.9), rgba(2, 6, 23, 0.95));
     padding: 1rem;
     animation: kontakFadeUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
-  .request-panel--priority {
-    border-color: rgba(251, 191, 36, 0.34);
-    box-shadow: 0 0 26px rgba(251, 191, 36, 0.06);
-  }
-  .request-panel-head {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
-    padding-bottom: 0.85rem;
-    margin-bottom: 1rem;
-    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
-  }
-  .request-panel-headline {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .request-panel-heading {
-    margin: 0;
-    font-size: 1.05rem;
-    font-weight: 800;
-    color: #e2e8f0;
-  }
-  .request-change {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    padding: 0.45rem 0.8rem;
-    cursor: pointer;
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: #cbd5e1;
-    background: rgba(148, 163, 184, 0.1);
-    border: 1px solid rgba(148, 163, 184, 0.28);
-    border-radius: 999px;
-    transition: color var(--site-transition-med), background var(--site-transition-med), border-color var(--site-transition-med);
-  }
-  .request-change:hover {
-    color: #e2e8f0;
-    background: rgba(148, 163, 184, 0.2);
-    border-color: rgba(148, 163, 184, 0.45);
-  }
   @media (prefers-reduced-motion: reduce) {
-    .request-notice, .request-card, .request-panel, .request-status, .request-form .cyber-input-search.is-prefilled {
+    .request-notice, .request-panel, .request-status, .request-form .cyber-input-search.is-prefilled {
       animation: none;
-    }
-    .request-pick, .request-change {
-      transition: none;
     }
   }
 }
@@ -8739,6 +8695,16 @@ html body .site-empty-state.hidden, html body .site-empty-state[hidden] {
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
+  }
+}
+@keyframes kontakSloganShine {
+  0%, 100% {
+    background-position: 0% 50%;
+    filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.28));
+  }
+  50% {
+    background-position: 100% 50%;
+    filter: drop-shadow(0 0 16px rgba(192, 132, 252, 0.4));
   }
 }
 @keyframes kontakFadeUp {
