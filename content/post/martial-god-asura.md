@@ -15,7 +15,7 @@ sub : 'Anichin'
 durasi : '20 Menit'
 episode : '16 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Spe 26, 2023'
+release : 'Sep 26, 2023'
 # Rating 1-10
 rating : 8.8
 

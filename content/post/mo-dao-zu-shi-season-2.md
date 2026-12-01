@@ -20,7 +20,7 @@ sub : 'Anichin'
 durasi : '24 Menit'
 episode : '8 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Aug 3, 2019'
+release : 'Aug 03, 2019'
 # Rating 1-10
 rating : 8
 

@@ -18,7 +18,7 @@ sub : 'Anichin'
 durasi : '15 Menit'
 episode : '15 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Spe 20,2017'
+release : 'Sep 20, 2017'
 # Rating 1-10
 rating : 7
 

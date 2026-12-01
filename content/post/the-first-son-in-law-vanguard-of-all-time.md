@@ -20,7 +20,7 @@ episode : '60 Episode'
 # episodeCount : 
 
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Mar 27, 2022 dan Aug 26, 2023'
+release : 'Mar 27, 2022'
 # Rating 1-10
 rating : 7.8
 

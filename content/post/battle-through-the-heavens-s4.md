@@ -18,7 +18,7 @@ sub : 'Anichin'
 durasi : '20 Menit'
 episode : '24 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'March 29, 2021'
+release : 'Mar 29, 2021'
 # Rating 1-10
 rating : 9.8
 

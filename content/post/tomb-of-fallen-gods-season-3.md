@@ -21,7 +21,7 @@ episode : '52 Episode'
 # episodeCount : 
 
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Aug 8, 2025'
+release : 'Aug 08, 2025'
 # Rating 1-10
 rating : 9.2
 

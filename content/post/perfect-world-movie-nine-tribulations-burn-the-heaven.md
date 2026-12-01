@@ -32,7 +32,7 @@ episode : '1 Episode'
 # episodeCount : 15
 
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Aug 8, 2026'
+release : 'Aug 08, 2026'
 # Rating 1-10
 rating : 9.6
 

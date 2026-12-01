@@ -16,7 +16,7 @@ sub : 'Anichin'
 durasi : '20 Menit'
 episode : '3 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'March 04, 2018'
+release : 'Mar 04, 2018'
 # Rating 1-10
 rating : 9.8
 

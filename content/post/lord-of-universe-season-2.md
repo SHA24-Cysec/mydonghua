@@ -14,7 +14,7 @@ sub : 'Anichin'
 durasi : '11 Menit'
 episode : '48 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Feb 1, 2020'
+release : 'Feb 01, 2020'
 # Rating 1-10
 rating : 7
 

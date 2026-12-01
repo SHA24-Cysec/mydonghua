@@ -40,7 +40,7 @@ episode : '1 Episode'
 # password : ''
 
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'November 5, 2026'
+release : 'Nov 05, 2026'
 # Rating 1-10
 rating : 10
 

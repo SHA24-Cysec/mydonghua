@@ -17,7 +17,7 @@ sub : 'Anichin'
 durasi : '20 Menit'
 episode : '26 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Jun 10,2025'
+release : 'Jun 10, 2025'
 # Rating 1-10
 rating : 8
 

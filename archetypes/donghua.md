@@ -36,7 +36,16 @@ episode : ' Episode'
 # - Jika arsip tidak dikunci, biarkan baris ini tetap dikomentari.
 # password : ''
 
-# Penulisan tanggal 'bulan tanggal, tahun'
+# Tanggal rilis. PAKAI FORMAT BAKU: 'Mon DD, YYYY' dengan nama bulan
+# singkat bahasa INGGRIS (Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec),
+# tanggal dua digit, dan koma diikuti satu spasi.
+#   benar : 'Sep 26, 2023'   'Jan 05, 2018'   'Nov 05, 2026'
+#   salah : 'Spe 26, 2023'   'Fen 06, 2019'   'Okt, 2020'
+#           'March 04, 2018' 'Apr 01,2020'    'Aug 3, 2019'
+# Bila hanya tahun yang diketahui, tulis empat digit saja: '2021'
+# Bila satu judul punya dua tanggal rilis (seri + sekuel), pisahkan dengan
+# kata 'lanjutan': 'Mar 27, 2022, lanjutan Aug 26, 2023'
+# Jika belum diketahui, kosongkan ('') — situs menampilkan "Belum diketahui".
 release : ''
 # Rating 1-10
 rating : 

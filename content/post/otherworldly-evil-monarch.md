@@ -15,7 +15,7 @@ sub : 'Anichin'
 durasi : '24 Menit'
 episode : '12 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'jan 24, 2024'
+release : 'Jan 24, 2024'
 # Rating 1-10
 rating : 8.4
 

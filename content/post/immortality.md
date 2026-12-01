@@ -15,7 +15,7 @@ sub : 'Anichin'
 durasi : '20 Menit'
 episode : '12 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'jan 29, 2022'
+release : 'Jan 29, 2022'
 # Rating 1-10
 rating : 8
 

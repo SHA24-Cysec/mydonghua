@@ -14,7 +14,7 @@ durasi : '14 Menit'
 episode : '12 Episode'
 password : 'kf'
 # Penulisan tanggal 'bulan tanggal, tahun'
-release : 'Dec 8, 2016'
+release : 'Dec 08, 2016'
 # Rating 1-10
 rating : 6.8
 
