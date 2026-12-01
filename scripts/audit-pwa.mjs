@@ -172,9 +172,7 @@ function daftarArray(sumber, nama) {
   return [...cocok[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
 }
 
-const catalogDocuments = daftarArray(serviceWorker, 'CATALOG_DOCUMENTS');
-const appShell = daftarArray(serviceWorker, 'APP_SHELL');
-const jalurPrecache = [...new Set([...catalogDocuments, ...appShell])];
+const jalurPrecache = [...new Set(daftarArray(serviceWorker, 'CATALOG_DOCUMENTS').concat(daftarArray(serviceWorker, 'APP_SHELL')))];
 if (jalurPrecache.length < 10) {
   errors.push(`Service worker: daftar precache hanya ${jalurPrecache.length} entri, terlalu sedikit.`);
 }

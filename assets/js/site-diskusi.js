@@ -29,7 +29,6 @@
 
     var state = 'idle';
     var scriptInjected = false;
-    var scriptOk = false;
     var countInjected = false;
     var loadTimer = null;
     var toastTimer = null;
@@ -132,7 +131,6 @@
 
     function finishReady() {
       if (state !== 'loading') return;
-      scriptOk = true;
       clearLoadTimer();
       clearPoll();
       setState('ready');
@@ -191,11 +189,9 @@
       script.setAttribute('data-shortname', shortname);
       script.async = true;
       script.onload = function () {
-        scriptOk = true;
         if (state === 'loading' && thread.querySelector('iframe')) finishReady();
       };
       script.onerror = function () {
-        scriptOk = false;
         showError();
       };
       (document.head || document.body).appendChild(script);
@@ -205,7 +201,6 @@
       var old = document.getElementById('diskusi-embed');
       if (old && old.parentNode) old.parentNode.removeChild(old);
       scriptInjected = false;
-      scriptOk = false;
     }
 
     function startLoad() {
