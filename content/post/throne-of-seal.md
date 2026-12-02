@@ -10,7 +10,7 @@ genre :
     - 'Adventure'
     - 'Fantasy'
 type : 'Donghua'
-status : 'Ongoing'
+status : 'Complete'
 sub : 'Anichin'
 durasi : '20 Menit'
 episode : '208 Episode'
@@ -397,6 +397,96 @@ downloadGroups:
       link: 'https://pixeldrain.com/u/BTRJDWdC'
       button: 'PixelDrain'
       size: '9.42 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 13
+  - title: 'Throne of Seal Batch Subtitle Indonesia Episode 181-190'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/L6Pn814u'
+      button: 'PixelDrain'
+      size: '4.94 GB'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/JuEoNmnG'
+      button: 'PixelDrain'
+      size: '8.11 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 14
+  - title: 'Throne of Seal Batch Subtitle Indonesia Episode 191-200'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/iuEQQsnz'
+      button: 'PixelDrain'
+      size: '5.11 GB'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/N7iWxDKH'
+      button: 'PixelDrain'
+      size: '8.21 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 15
+  - title: 'Throne of Seal Batch Subtitle Indonesia Episode 201-208 [END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/9nfMgoLF'
+      button: 'PixelDrain'
+      size: '4.40 GB'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/LnbySEFB'
+      button: 'PixelDrain'
+      size: '6.90 GB'
     
     - quality: '4K'
       link: ''
