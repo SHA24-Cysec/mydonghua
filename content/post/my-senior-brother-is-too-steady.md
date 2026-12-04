@@ -13,10 +13,10 @@ genre :
     - 'Martial Arts'
     - 'Romance'
 type : 'Donghua'
-status : 'Ongoing'
+status : 'Completed'
 sub : 'Anichin'
 durasi : '20 Menit'
-episode : '? Episode'
+episode : '169 Episode'
 # Penulisan tanggal 'bulan tanggal, tahun'
 release : 'Jan 19, 2023'
 # Rating 1-10
@@ -44,23 +44,23 @@ downloadGroups:
     downloads:
     
     - quality: '360p'
-      link: 'https://lbx.to/f/giSOHiw'
-      button: 'Linkbox'
+      link: 'https://mega.nz/file/qqJDQS7T#SBpdhXFN9qvjtCyIJuPcpBYSY6rfJOJVsXVLoKAYzpQ'
+      button: 'MEGA'
       size: '534.61 MB'
     
     - quality: '480p'
-      link: 'https://lbx.to/f/mHk3pTQ'
-      button: 'Linkbox'
+      link: 'https://mega.nz/file/ijoGgIJR#VAaar8ERDabdKsGqapbF3u3CTpqANXv6KQ1ByfzbXfU'
+      button: 'MEGA'
       size: '985.13 MB'
     
     - quality: '720p'
-      link: 'https://lbx.to/f/34L7shl'
-      button: 'Linkbox'
+      link: 'https://mega.nz/file/XjATUAjZ#q8cS14gvS9smXp4xxcu_hDQQXFum9moSgZtNDJquQsc'
+      button: 'MEGA'
       size: '2.11 GB'
     
     - quality: '1080p'
-      link: 'https://lbx.to/f/7Lj2rNS'
-      button: 'Linkbox'
+      link: 'https://mega.nz/file/aqIBGTqD#KUpBqyqWFzjoohueHLKAWu5DdjZvwtWKVCpl9tOS5PU'
+      button: 'MEGA'
       size: '3.52 GB'
     
     - quality: '4K'
@@ -74,24 +74,24 @@ downloadGroups:
     downloads:
     
     - quality: '360p'
-      link: 'https://lbx.to/f/HXTHHKH'
-      button: 'Linkbox'
-      size: '149.95 MB'
+      link: 'https://pixeldrain.com/u/gUXGQTyb'
+      button: 'PixelDrain'
+      size: '157.20 MB'
     
     - quality: '480p'
-      link: 'https://lbx.to/f/ES8MMhU'
-      button: 'Linkbox'
-      size: '278.30 MB'
+      link: 'https://pixeldrain.com/u/zUeDcfu6'
+      button: 'PixelDrain'
+      size: '291.80 MB'
     
     - quality: '720p'
-      link: 'https://lbx.to/f/1dIZ5Pp'
-      button: 'Linkbox'
-      size: '737.81 MB'
+      link: 'https://pixeldrain.com/u/Pg9696E5'
+      button: 'PixelDrain'
+      size: '773.70 MB'
     
     - quality: '1080p'
-      link: 'https://lbx.to/f/LDUvQ5e'
-      button: 'Linkbox'
-      size: '1.18 GB'
+      link: 'https://pixeldrain.com/u/1VDsHyfh'
+      button: 'PixelDrain'
+      size: '1.27 GB'
     
     - quality: '4K'
       link: ''
@@ -302,6 +302,126 @@ downloadGroups:
       link: 'https://www.mediafire.com/file/ho9ih9xjizsff80/Anichin.best_My.Seni.Bro.Stea.Ep116-125_1080p.zip/file'
       button: 'MediaFire'
       size: '7 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 10
+  - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 126-135'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/b62BqYgY'
+      button: 'PixelDrain'
+      size: '4.12 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 11
+  - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 136-145'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/pu9vizPC'
+      button: 'PixelDrain'
+      size: '4.39 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 12
+  - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 146-157'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/xKgUq7ym'
+      button: 'PixelDrain'
+      size: '4.77 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 13
+  - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 158-169 [END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/xNksMaoP'
+      button: 'PixelDrain'
+      size: '5.12 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
     
     - quality: '4K'
       link: ''
