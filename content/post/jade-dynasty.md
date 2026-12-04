@@ -172,9 +172,9 @@ downloadGroups:
       size: '1.11 GB'
     
     - quality: '720p'
-      link: 'https://www.mediafire.com/file/i8ycry2khmtlsns/Anichin.best_Jade.Dy.Ep71-78_720p.zip/file'
+      link: 'https://pixeldrain.com/u/xVGN4VDw'
       button: 'MediaFire'
-      size: '2.03 GB'
+      size: '2.17 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/8gp4qavaidk5x7b/Anichin.best_Jade.Dy.Ep71-78_1080p.zip/file'

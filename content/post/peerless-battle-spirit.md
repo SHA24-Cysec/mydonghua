@@ -118,9 +118,9 @@ downloadGroups:
       size: '2.92 GB'
     
     - quality: '720p'
-      link: 'https://www.mediafire.com/file/q4xus1yls7wtqup/Anichin.best_Jade.Dy.Ep53-70_720p.zip/file'
-      button: 'MediaFire'
-      size: '4.95 GB'
+      link: 'https://pixeldrain.com/u/hjsy4e1G'
+      button: 'PixelDrain'
+      size: '6.15 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/gdjqpd2sobnwcvu/Anichin.best_Peer.Bat.Spir.Ep71-120_1080p.zip/file'
@@ -148,14 +148,14 @@ downloadGroups:
       size: '1.14 GB'
     
     - quality: '720p'
-      link: 'https://www.mediafire.com/file/i8ycry2khmtlsns/Anichin.best_Jade.Dy.Ep71-78_720p.zip/file'
-      button: 'MediaFire'
+      link: 'https://pixeldrain.com/u/7NojcYZc'
+      button: 'PixelDrain'
       size: '2.03 GB'
     
     - quality: '1080p'
-      link: 'https://www.mediafire.com/file/8gp4qavaidk5x7b/Anichin.best_Jade.Dy.Ep71-78_1080p.zip/file'
-      button: 'MediaFire'
-      size: '3.79 GB'
+      link: 'https://pixeldrain.com/u/J9sPBCpP'
+      button: 'PixelDrain'
+      size: '3.62 GB'
     
     - quality: '4K'
       link: ''
