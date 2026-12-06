@@ -36,3 +36,5 @@
 /post/page / 301
 /post/page/ / 301
 /post/page/* / 301
+/terms-of-conditions / 301
+/terms-of-conditions/ / 301

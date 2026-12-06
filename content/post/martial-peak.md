@@ -66,14 +66,14 @@ keywords : 'Download Batch Martial Peak Subtitle Indonesia'
 downloadGroups:
   
   # Batch 1
-  - title: 'Martial Peak Batch Subtitle Indonesia Episode 01-24'
+  - title: 'Martial Peak Batch Subtitle Indonesia Episode 01-10'
     
     downloads:
     
     - quality: '360p'
-      link: 'https://drive.usercontent.google.com/download?id=1CzQF_DRhCSiYWwWH3tmdRj7fpR65ijAt&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '861 MB'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
     
     - quality: '480p'
       link: ''
@@ -81,14 +81,14 @@ downloadGroups:
       size: ''
     
     - quality: '720p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://drive.usercontent.google.com/download?id=1pYWOjPj0dpldcqDJY4qRt6UDAP9vml5O&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '1.48 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://drive.usercontent.google.com/download?id=1e_RA5DYiJzv1mZ8QasCIgewGz2abNmyx&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '2.44 GB'
     
     - quality: '4K'
       link: ''
@@ -96,14 +96,14 @@ downloadGroups:
       size: ''
 
   # Batch 2
-  - title: 'Martial Peak Batch Subtitle Indonesia Episode 25-48 [END]'
+  - title: 'Martial Peak Batch Subtitle Indonesia Episode 11-20'
     
     downloads:
     
     - quality: '360p'
-      link: 'https://drive.usercontent.google.com/download?id=1TdRhDMseAZRJYbDgjhaRTJif83qX9Xg2&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '890 MB'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
     
     - quality: '480p'
       link: ''
@@ -111,14 +111,74 @@ downloadGroups:
       size: ''
     
     - quality: '720p'
+      link: 'https://drive.usercontent.google.com/download?id=1I0AS_oo9kcCtY279W7X7EdWoB4pW8Pp8&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '1.47 GB'
+    
+    - quality: '1080p'
+      link: 'https://drive.usercontent.google.com/download?id=1p9skBtBixEGrKxkLlqPYZ2XCLBNbFwtS&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '2.66 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 3
+  - title: 'Martial Peak Batch Subtitle Indonesia Episode 21-30'
+    
+    downloads:
+    
+    - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
       size: ''
     
-    - quality: '1080p'
+    - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
       size: ''
+    
+    - quality: '720p'
+      link: 'https://drive.usercontent.google.com/download?id=17QCJQKgioXuDRnyDcYVJCOsXvwINUBCf&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '1.53 GB'
+    
+    - quality: '1080p'
+      link: 'https://drive.usercontent.google.com/download?id=14fkSjb-4Pyl8vghiJLDXRydtDog0q2eS&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '2.75 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 4
+  - title: 'Martial Peak Batch Subtitle Indonesia Episode 31-48 [END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://drive.usercontent.google.com/download?id=1X5zlecbdtDaHqFKtzwcgrjy56GlvgeIL&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '2.59 GB'
+    
+    - quality: '1080p'
+      link: 'https://drive.usercontent.google.com/download?id=1jd5krg5Sne85JKzFsfEiyeeNi9uid8XU&export=download&authuser=0'
+      button: 'Google Drive'
+      size: '4.85 GB'
     
     - quality: '4K'
       link: ''
