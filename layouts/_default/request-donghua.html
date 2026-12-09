@@ -44,58 +44,73 @@
           <input id="requestGotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
         </div>
 
+        <p class="request-hint">Kolom bertanda bintang <span id="requestWajib">wajib diisi.</span> Hanya Catatan Tambahan yang opsional.</p>
+
         <div class="request-field-grid">
 
-          <label class="request-field request-field--full" for="requestEmail">
-            <span class="request-label request-label--cyan">
+          <div class="request-field request-field--full">
+            <label class="request-label request-label--cyan" for="requestEmail">
               Email <span class="request-required" aria-hidden="true">*</span>
-            </span>
+            </label>
             <input id="requestEmail" name="email" type="email" required class="cyber-input-search"
                    placeholder="nama@email.com" autocomplete="email" spellcheck="false"
                    aria-describedby="requestEmailHint requestEmailFeedback">
             <span id="requestEmailHint" class="request-hint">Wajib diisi, dipakai admin untuk membalas requestmu.</span>
-            <span id="requestEmailFeedback" class="form-email-feedback" role="status" aria-live="polite" data-email-feedback hidden></span>
-          </label>
+            <span id="requestEmailFeedback" class="form-email-feedback" role="status" aria-live="polite" data-email-feedback data-request-error="email" hidden></span>
+          </div>
 
-          <label class="request-field" for="requestNama">
-            <span class="request-label request-label--purple">Nama atau Username (opsional)</span>
-            <input id="requestNama" name="nama" type="text" maxlength="80" class="cyber-input-search"
-                   placeholder="Nama panggilan kamu" autocomplete="nickname" spellcheck="false">
-          </label>
+          <div class="request-field">
+            <label class="request-label request-label--purple" for="requestNama">
+              Nama atau Username <span class="request-required" aria-hidden="true">*</span>
+            </label>
+            <input id="requestNama" name="nama" type="text" required minlength="2" maxlength="80" class="cyber-input-search"
+                   placeholder="Nama panggilan kamu" autocomplete="nickname" spellcheck="false"
+                   aria-describedby="requestNamaError">
+            <span id="requestNamaError" class="request-field-error" data-request-error="nama" hidden></span>
+          </div>
 
-          <label class="request-field" for="requestJudul">
-            <span class="request-label request-label--cyan">
+          <div class="request-field">
+            <label class="request-label request-label--cyan" for="requestJudul">
               Judul Donghua <span class="request-required" aria-hidden="true">*</span>
-            </span>
-            <input id="requestJudul" name="judul_donghua" type="text" required maxlength="160" class="cyber-input-search"
+            </label>
+            <input id="requestJudul" name="judul_donghua" type="text" required minlength="2" maxlength="160" class="cyber-input-search"
                    placeholder="Contoh: Battle Through the Heavens Season 5" autocomplete="off" spellcheck="false"
                    aria-describedby="requestJudulHint requestJudulError">
             <span id="requestJudulHint" class="request-hint">Tulis judulnya sedetail mungkin, series dan season ikut ditulis.</span>
             <span id="requestJudulError" class="request-field-error" data-request-error="judul_donghua" hidden></span>
-          </label>
+          </div>
 
-          <label class="request-field" for="requestSeason">
-            <span class="request-label request-label--purple">Season atau Episode (opsional)</span>
-            <input id="requestSeason" name="season_episode" type="text" maxlength="120" class="cyber-input-search"
-                   placeholder="Contoh: Season 2 episode 5 sampai 12" autocomplete="off">
-          </label>
+          <div class="request-field">
+            <label class="request-label request-label--purple" for="requestSeason">
+              Season atau Episode <span class="request-required" aria-hidden="true">*</span>
+            </label>
+            <input id="requestSeason" name="season_episode" type="text" required maxlength="120" class="cyber-input-search"
+                   placeholder="Contoh: Season 2 episode 5 sampai 12" autocomplete="off"
+                   aria-describedby="requestSeasonError">
+            <span id="requestSeasonError" class="request-field-error" data-request-error="season_episode" hidden></span>
+          </div>
 
-          <label class="request-field" for="requestJenis">
-            <span class="request-label request-label--purple">Jenis Request (opsional)</span>
-            <select id="requestJenis" name="jenis_request" class="cyber-select">
-              <option value="" selected>Pilih jenis request, boleh dikosongkan</option>
+          <div class="request-field">
+            <label class="request-label request-label--purple" for="requestJenis">
+              Jenis Request <span class="request-required" aria-hidden="true">*</span>
+            </label>
+            <select id="requestJenis" name="jenis_request" required class="cyber-select" aria-describedby="requestWajib requestJenisError">
+              <option value="" disabled selected>Pilih jenis request</option>
               <option value="Judul donghua baru">Judul donghua baru</option>
               <option value="Season baru dari judul yang sudah ada">Season baru dari judul yang sudah ada</option>
               <option value="Episode lanjutan atau batch berikutnya">Episode lanjutan atau batch berikutnya</option>
               <option value="Lainnya">Lainnya</option>
             </select>
-          </label>
+            <span id="requestJenisError" class="request-field-error" data-request-error="jenis_request" hidden></span>
+          </div>
 
-          <label class="request-field" for="requestResolusi">
-            <span class="request-label request-label--purple">Resolusi (opsional)</span>
-            <select id="requestResolusi" name="resolusi" class="cyber-select"
-                    aria-describedby="requestResolusiHint">
-              <option value="" selected>Pilih resolusi, boleh dikosongkan</option>
+          <div class="request-field">
+            <label class="request-label request-label--purple" for="requestResolusi">
+              Resolusi <span class="request-required" aria-hidden="true">*</span>
+            </label>
+            <select id="requestResolusi" name="resolusi" required class="cyber-select"
+                    aria-describedby="requestWajib requestResolusiHint requestResolusiError">
+              <option value="" disabled selected>Pilih resolusi</option>
               <option value="360p">360p</option>
               <option value="480p">480p</option>
               <option value="720p">720p</option>
@@ -103,21 +118,26 @@
               <option value="4K jika tersedia">4K, kalau tersedia</option>
             </select>
             <span id="requestResolusiHint" class="request-hint">4K tidak selalu ada. Kalau memilih 4K dan sumbernya tidak tersedia, kami kirimkan resolusi tertinggi yang ada.</span>
-          </label>
+            <span id="requestResolusiError" class="request-field-error" data-request-error="resolusi" hidden></span>
+          </div>
 
-          <label class="request-field request-field--full" for="requestCatatan">
-            <span class="request-label request-label--purple">Catatan Tambahan (opsional)</span>
+          <div class="request-field request-field--full">
+            <label class="request-label request-label--purple" for="requestCatatan">Catatan Tambahan (opsional)</label>
             <textarea id="requestCatatan" name="catatan" rows="4" maxlength="800"
                       class="cyber-textarea-message"
                       placeholder="Contoh: subtitle Mandarin, kualitas 1080p, cover yang dicari warna merahnya."
                       aria-describedby="requestCatatanHint requestCatatanError"></textarea>
             <span id="requestCatatanHint" class="request-hint"><span data-request-counter>0</span>/800 karakter terpakai.</span>
             <span id="requestCatatanError" class="request-field-error" data-request-error="catatan" hidden></span>
-          </label>
+          </div>
 
         </div>
 
-        <div class="request-status" role="status" aria-live="polite" tabindex="-1" data-request-status hidden></div>
+        <div class="sr-only" role="status" aria-live="polite" aria-atomic="false" data-request-status>
+          <span class="sr-only" data-request-announcement></span>
+          <i aria-hidden="true"></i>
+          <div class="request-status-body" aria-hidden="true"></div>
+        </div>
 
         <button class="cyber-button cursor-pointer w-full rounded-xl p-3.5 uppercase tracking-wider font-extrabold text-sm"
                 type="submit" data-request-submit>

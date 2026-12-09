@@ -2,13 +2,33 @@
   'use strict';
 
   var FORM_SELECTOR = '[data-request-form]';
-  var MIN_JUDUL = 2;
+  const FIELD_LABELS = {
+    email: 'Email',
+    nama: 'Nama atau Username',
+    judul_donghua: 'Judul Donghua',
+    season_episode: 'Season atau Episode',
+    jenis_request: 'Jenis Request',
+    resolusi: 'Resolusi',
+    catatan: 'Catatan Tambahan'
+  };
+  const JENIS_REQUEST = new Set([
+    'Judul donghua baru',
+    'Season baru dari judul yang sudah ada',
+    'Episode lanjutan atau batch berikutnya',
+    'Lainnya'
+  ]);
+  const RESOLUSI = new Set(['360p', '480p', '720p', '1080p', '4K jika tersedia']);
   var MAX_CATATAN = 800;
   var COOLDOWN_MS = 30000;
   var TIMEOUT_MS = 30000;
   var STORAGE_KEY = 'donghuabatch:request-donghua:terakhir';
 
   var MESSAGES = {
+    namaKosong: 'Nama atau username wajib diisi.',
+    namaPendek: 'Nama atau username minimal 2 karakter.',
+    seasonKosong: 'Season atau episode wajib diisi. Contoh: Season 2 episode 5 sampai 12.',
+    jenisKosong: 'Pilih jenis request terlebih dahulu.',
+    resolusiKosong: 'Pilih resolusi terlebih dahulu.',
     judulKosong: 'Judul donghua wajib diisi supaya requestnya bisa ditindaklanjuti.',
     judulPendek: 'Judul donghua minimal 2 karakter.',
     catatanPanjang: 'Catatan maksimal ' + MAX_CATATAN + ' karakter.',
@@ -46,44 +66,21 @@
     }
   }
 
-  function getStatusBox(form) {
-    var box = form.querySelector('[data-request-status]');
-    if (!box) {
-      box = document.createElement('div');
-      box.className = 'request-status';
-      box.setAttribute('role', 'status');
-      box.setAttribute('aria-live', 'polite');
-      box.tabIndex = -1;
-      box.hidden = true;
-      form.appendChild(box);
-    }
-    return box;
-  }
+  function showStatus(form, type, title, lines = [], scroll = true) {
+    const box = form.querySelector('[data-request-status]');
+    delete box.dataset.invalidFields;
+    const body = box.querySelector('.request-status-body');
+    body.replaceChildren();
+    box.className = type ? 'request-status request-status--' + type : 'sr-only';
+    box.querySelector('[data-request-announcement]').textContent = type ? [title, ...lines].join(' ') : '';
+    if (!type) return;
 
-  function showStatus(form, type, title, lines) {
-    var box = getStatusBox(form);
-    box.className = 'request-status';
-    box.textContent = '';
-
-    if (!type) {
-      box.hidden = true;
-      return;
-    }
-
-    box.hidden = false;
-    box.className = 'request-status request-status--' + type;
-
-    var icon = document.createElement('i');
-    icon.setAttribute('aria-hidden', 'true');
+    const icon = box.querySelector('i');
     icon.className = type === 'success'
       ? 'fa-solid fa-circle-check'
       : type === 'warning'
         ? 'fa-solid fa-circle-info'
         : 'fa-solid fa-triangle-exclamation';
-    box.appendChild(icon);
-
-    var body = document.createElement('div');
-    body.className = 'request-status-body';
 
     if (title) {
       var strong = document.createElement('strong');
@@ -91,15 +88,13 @@
       body.appendChild(strong);
     }
 
-    (lines || []).forEach(function (line) {
+    lines.forEach(function (line) {
       var p = document.createElement('p');
       p.textContent = line;
       body.appendChild(p);
     });
 
-    box.appendChild(body);
-
-    if (typeof box.scrollIntoView === 'function') {
+    if (scroll && typeof box.scrollIntoView === 'function') {
       try {
         box.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
       } catch (error) {
@@ -110,14 +105,28 @@
     }
   }
 
+  function showFieldSummary(form, names) {
+    if (!names.length) {
+      showStatus(form, null);
+      return;
+    }
+    showStatus(form, 'error', 'Ada kolom yang belum lengkap.', [
+      'Periksa: ' + names.map(name => FIELD_LABELS[name]).join(', ') + '.',
+      MESSAGES.ringkas
+    ], false);
+    form.querySelector('[data-request-status]').dataset.invalidFields = names.join(' ');
+  }
+
   function setFieldError(form, name, message) {
     var field = form.elements[name];
     if (field) {
+      if (name === 'email') form.__emailGuard?.clear();
       field.classList.add('is-invalid');
       field.setAttribute('aria-invalid', 'true');
     }
     var box = form.querySelector('[data-request-error="' + name + '"]');
     if (box) {
+      if (name === 'email') box.classList.add('form-email-feedback--error');
       box.textContent = message;
       box.hidden = false;
     }
@@ -131,16 +140,14 @@
     }
     var box = form.querySelector('[data-request-error="' + name + '"]');
     if (box) {
+      if (name === 'email') box.classList.remove('form-email-feedback--error');
       box.hidden = true;
       box.textContent = '';
     }
   }
 
   function fokuskanKolomSalah(form) {
-    var invalid = form.querySelector('.is-invalid');
-    if (invalid && typeof invalid.focus === 'function') {
-      invalid.focus({ preventScroll: true });
-    }
+    form.querySelector('[name][aria-invalid="true"]')?.focus();
   }
 
   function tandaiTerisi(input) {
@@ -173,59 +180,72 @@
   }
 
   function bindFieldBehaviour(form) {
-    form.addEventListener('input', function (event) {
-      var field = event.target;
-      if (!field || !field.name) return;
-      if (field.name === 'email') return;
-      if (!field.classList || !field.classList.contains('is-invalid')) return;
-      clearFieldError(form, field.name);
-    });
-
-    form.addEventListener('change', function (event) {
-      var field = event.target;
-      if (!field || !field.name || field.name === 'email') return;
-      clearFieldError(form, field.name);
-    });
+    function onEdit(event) {
+      const field = event.target;
+      if (!Object.hasOwn(FIELD_LABELS, field.name)) return;
+      if (field.classList.contains('is-invalid') && (field.name !== 'email' || !form.__emailGuard)) {
+        clearFieldError(form, field.name);
+      }
+      const status = form.querySelector('[data-request-status]');
+      const names = status.dataset.invalidFields?.split(' ');
+      if (names?.includes(field.name) && !field.classList.contains('is-invalid')) {
+        showFieldSummary(form, names.filter(name => name !== field.name));
+      }
+    }
+    form.addEventListener('input', onEdit);
+    form.addEventListener('change', onEdit);
   }
 
-  function validateForm(form) {
-    var invalidLabels = [];
-    var judul = trimText(getValue(form, 'judul_donghua'));
-
-    if (!judul) {
-      setFieldError(form, 'judul_donghua', MESSAGES.judulKosong);
-      invalidLabels.push('Judul Donghua');
-    } else if (judul.length < MIN_JUDUL) {
-      setFieldError(form, 'judul_donghua', MESSAGES.judulPendek);
-      invalidLabels.push('Judul Donghua');
-    } else {
-      clearFieldError(form, 'judul_donghua');
-    }
-
-    var catatan = String(getValue(form, 'catatan') || '');
-    if (catatan.length > MAX_CATATAN) {
-      setFieldError(form, 'catatan', MESSAGES.catatanPanjang);
-      invalidLabels.push('Catatan Tambahan');
-    } else {
-      clearFieldError(form, 'catatan');
-    }
-
-    if (invalidLabels.length) {
-      showStatus(form, 'error', 'Ada kolom yang belum lengkap.', [
-        'Periksa: ' + invalidLabels.join(', ') + '.',
-        MESSAGES.ringkas
-      ]);
+  async function validateEmail(form, guard) {
+    const field = form.elements.email;
+    if (!guard) {
+      const message = !trimText(field.value) ? MESSAGES.emailKosong
+        : field.validity.typeMismatch ? MESSAGES.emailFormat
+        : 'Pemeriksaan email belum tersedia. Muat ulang halaman, lalu coba lagi.';
+      setFieldError(form, 'email', message);
       return false;
     }
 
-    showStatus(form, null);
-    return true;
+    let value, valid;
+    do {
+      value = field.value;
+      valid = await guard.validate(true);
+    } while (value !== field.value || (!valid && !guard.isInvalid()));
+    return valid;
+  }
+
+  async function validateForm(form, guard) {
+    const emailValid = await validateEmail(form, guard);
+    const invalid = emailValid ? [] : ['email'];
+    const nama = trimText(getValue(form, 'nama'));
+    const judul = trimText(getValue(form, 'judul_donghua'));
+    const season = trimText(getValue(form, 'season_episode'));
+    const errors = {
+      nama: !nama ? MESSAGES.namaKosong : nama.length < 2 ? MESSAGES.namaPendek : '',
+      judul_donghua: !judul ? MESSAGES.judulKosong : judul.length < 2 ? MESSAGES.judulPendek : '',
+      season_episode: !season && MESSAGES.seasonKosong,
+      jenis_request: !JENIS_REQUEST.has(getValue(form, 'jenis_request')) && MESSAGES.jenisKosong,
+      resolusi: !RESOLUSI.has(getValue(form, 'resolusi')) && MESSAGES.resolusiKosong,
+      catatan: getValue(form, 'catatan').length > MAX_CATATAN && MESSAGES.catatanPanjang
+    };
+    for (const [name, message] of Object.entries(errors)) {
+      if (message) {
+        setFieldError(form, name, message);
+        invalid.push(name);
+      } else {
+        clearFieldError(form, name);
+      }
+    }
+    showFieldSummary(form, invalid);
+    return !invalid.length;
   }
 
   function sidikRequest(form) {
     var teks = [
       trimText(getValue(form, 'judul_donghua')),
       trimText(getValue(form, 'email')).toLowerCase(),
+      trimText(getValue(form, 'season_episode')),
+      trimText(getValue(form, 'jenis_request')),
       trimText(getValue(form, 'resolusi')),
       trimText(getValue(form, 'catatan'))
     ].join('\u0001');
@@ -237,23 +257,23 @@
     return String(hash);
   }
 
-  function simpanSidik(form) {
+  function simpanSidik(sidik) {
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
         t: Date.now(),
-        s: sidikRequest(form)
+        s: sidik
       }));
     } catch (error) {}
   }
 
-  function sisaTahan(form) {
+  function sisaTahan(sidik) {
     try {
       var raw = window.localStorage.getItem(STORAGE_KEY);
       if (!raw) return 0;
 
       var data = JSON.parse(raw);
       if (!data || typeof data.t !== 'number') return 0;
-      if (data.s !== sidikRequest(form)) return 0;
+      if (data.s !== sidik) return 0;
 
       var sisa = COOLDOWN_MS - (Date.now() - data.t);
       return sisa > 0 ? Math.ceil(sisa / 1000) : 0;
@@ -262,7 +282,7 @@
     }
   }
 
-  function setBusy(form, busy) {
+  function setBusy(form, busy, busyLabel = 'Mengirim request...') {
     var button = form.querySelector('[data-request-submit]') || form.querySelector('button[type="submit"]');
     var label = form.querySelector('[data-request-submit-label]');
     if (button) {
@@ -270,7 +290,7 @@
       button.setAttribute('aria-busy', busy ? 'true' : 'false');
     }
     if (label) {
-      label.textContent = busy ? 'Mengirim request...' : 'Kirim Request';
+      label.textContent = busy ? busyLabel : 'Kirim Request';
     }
   }
 
@@ -286,18 +306,13 @@
     if (catatan) catatan.value = String(catatan.value || '').trim().slice(0, MAX_CATATAN);
   }
 
-  function handleSuccess(form) {
-    var judul = trimText(getValue(form, 'judul_donghua'));
-
-    simpanSidik(form);
+  function handleSuccess(form, judul, sidik) {
+    simpanSidik(sidik);
     form.reset();
-    clearFieldError(form, 'judul_donghua');
-    var counter = form.querySelector('[data-request-counter]');
+    for (const name of Object.keys(FIELD_LABELS)) clearFieldError(form, name);
+    form.__emailGuard?.clear();
+    const counter = form.querySelector('[data-request-counter]');
     if (counter) counter.textContent = '0';
-
-    if (form.__emailGuard && typeof form.__emailGuard.clear === 'function') {
-      form.__emailGuard.clear();
-    }
 
     showStatus(form, 'success', 'Request terkirim. Terima kasih!', [
       'Requestmu sudah masuk antrean dan akan kami baca bergantian.',
@@ -315,8 +330,10 @@
       var field = item && item.field ? String(item.field) : '';
       var message = item && item.message ? String(item.message) : '';
 
-      if (field) {
-        lines.push(field + ': ' + message);
+      if (message && Object.hasOwn(FIELD_LABELS, field)) {
+        setFieldError(form, field, message);
+        adaErrorKolom = true;
+        lines.push(FIELD_LABELS[field] + ': ' + message);
         return;
       }
 
@@ -329,166 +346,72 @@
         : 'Server menolak request ini. Coba lagi sebentar lagi atau kirim lewat halaman Kontak.');
     }
 
-    showStatus(form, 'error', 'Request gagal dikirim.', lines);
+    showStatus(form, 'error', 'Request gagal dikirim.', lines, !adaErrorKolom);
     if (adaErrorKolom) fokuskanKolomSalah(form);
   }
 
-  function submitRequest(form) {
+  async function submitRequest(form, guard) {
     if (isSending) return;
-
-    if (!validateForm(form)) {
-      fokuskanKolomSalah(form);
-      return;
-    }
-
-    var sisa = sisaTahan(form);
-    if (sisa > 0) {
-      showStatus(form, 'warning', 'Request ini baru saja dikirim.', [
-        'Isi request masih sama dengan kiriman sebelumnya. Ubah sedikit isinya atau coba lagi dalam ' + sisa + ' detik.'
-      ]);
-      return;
-    }
-
-    normalizeValues(form);
     isSending = true;
-    setBusy(form, true);
+    let timer;
+    try {
+      setBusy(form, true, 'Memeriksa isian...');
+      if (!await validateForm(form, guard)) {
+        fokuskanKolomSalah(form);
+        return;
+      }
 
-    var controller = typeof AbortController === 'function' ? new AbortController() : null;
-    var timer = window.setTimeout(function () {
-      if (controller) controller.abort();
-    }, TIMEOUT_MS);
-
-    var options = {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { Accept: 'application/json' }
-    };
-    if (controller) options.signal = controller.signal;
-
-    fetch(form.action, options)
-      .then(function (response) {
-        return response.json()
-          .catch(function () { return null; })
-          .then(function (payload) {
-            return { ok: response.ok, status: response.status, payload: payload };
-          });
-      })
-      .then(function (result) {
-        if (result.ok) {
-          handleSuccess(form);
-        } else {
-          handleFailure(form, result.payload, result.status);
-        }
-      })
-      .catch(function (error) {
-        var aborted = error && error.name === 'AbortError';
-        showStatus(form, 'error', aborted ? 'Pengiriman terlalu lama.' : 'Request gagal dikirim.', [
-          aborted
-            ? 'Jaringan terputus saat mengirim. Coba lagi ya.'
-            : 'Periksa koneksi internet, lalu kirim ulang requestnya.'
+      normalizeValues(form);
+      const sidik = sidikRequest(form);
+      const sisa = sisaTahan(sidik);
+      if (sisa > 0) {
+        showStatus(form, 'warning', 'Request ini baru saja dikirim.', [
+          'Isi request masih sama dengan kiriman sebelumnya. Ubah sedikit isinya atau coba lagi dalam ' + sisa + ' detik.'
         ]);
-      })
-      .finally(function () {
-        window.clearTimeout(timer);
-        isSending = false;
-        setBusy(form, false);
+        return;
+      }
+
+      const judul = getValue(form, 'judul_donghua');
+      setBusy(form, true);
+      const controller = new AbortController();
+      timer = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+        signal: controller.signal
       });
-  }
-
-  function setEmailFeedback(form, message) {
-    var feedback = form.querySelector('[data-email-feedback]');
-    if (!feedback) return;
-
-    if (!message) {
-      feedback.hidden = true;
-      feedback.className = 'form-email-feedback';
-      feedback.textContent = '';
-      return;
+      const payload = await response.json().catch(() => null);
+      if (response.ok) handleSuccess(form, judul, sidik);
+      else handleFailure(form, payload, response.status);
+    } catch (error) {
+      const aborted = error.name === 'AbortError';
+      showStatus(form, 'error', aborted ? 'Pengiriman terlalu lama.' : 'Request gagal dikirim.', [
+        aborted
+          ? 'Jaringan terputus saat mengirim. Coba lagi ya.'
+          : 'Periksa koneksi internet, lalu kirim ulang requestnya.'
+      ]);
+    } finally {
+      window.clearTimeout(timer);
+      isSending = false;
+      setBusy(form, false);
     }
-
-    feedback.hidden = false;
-    feedback.className = 'form-email-feedback form-email-feedback--error';
-    feedback.textContent = '';
-
-    var icon = document.createElement('i');
-    icon.className = 'fa-solid fa-triangle-exclamation';
-    icon.setAttribute('aria-hidden', 'true');
-    feedback.appendChild(icon);
-
-    var text = document.createElement('span');
-    text.textContent = message;
-    feedback.appendChild(text);
-  }
-
-  function fallbackEmailCheck(form) {
-    var email = form.elements.email;
-    if (!email) return true;
-
-    var value = trimText(email.value);
-
-    if (!value) {
-      email.classList.add('is-invalid');
-      email.setAttribute('aria-invalid', 'true');
-      setEmailFeedback(form, MESSAGES.emailKosong);
-      email.focus();
-      return false;
-    }
-
-    var guard = window.SiteEmailGuard;
-    var valid = guard && typeof guard.isStrictEmail === 'function'
-      ? guard.isStrictEmail(value)
-      : /^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/.test(value);
-
-    if (!valid) {
-      email.classList.add('is-invalid');
-      email.setAttribute('aria-invalid', 'true');
-      setEmailFeedback(form, MESSAGES.emailFormat);
-      email.focus();
-      return false;
-    }
-
-    email.classList.remove('is-invalid');
-    email.removeAttribute('aria-invalid');
-    setEmailFeedback(form, '');
-    return true;
   }
 
   function initForm(form) {
     if (!form || form.__requestForm) return;
     form.__requestForm = true;
+    form.noValidate = true;
 
-    form.setAttribute('novalidate', '');
-
+    const guard = window.SiteEmailGuard?.attach?.(form, { emailOptional: false, bindSubmit: false });
     bindCounter(form);
     bindFieldBehaviour(form);
     applyPrefill(form);
 
-    form.addEventListener('submit', function (event) {
-      if (validateForm(form)) return;
+    form.addEventListener('submit', event => {
       event.preventDefault();
-      if (typeof event.stopImmediatePropagation === 'function') {
-        event.stopImmediatePropagation();
-      } else {
-        event.stopPropagation();
-      }
-      fokuskanKolomSalah(form);
-    }, false);
-
-    var guard = window.SiteEmailGuard;
-    if (guard && typeof guard.attach === 'function') {
-      guard.attach(form, {
-        emailOptional: false,
-        submitHandler: function () {
-          submitRequest(form);
-        }
-      });
-    } else {
-      form.addEventListener('submit', function (event) {
-        event.preventDefault();
-        if (!fallbackEmailCheck(form)) return;
-        submitRequest(form);
-      }, false);
-    }
+      submitRequest(form, guard);
+    });
   }
 
   function init() {

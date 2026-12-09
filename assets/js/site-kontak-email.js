@@ -247,6 +247,7 @@
 
     /* Mengembalikan Promise<boolean>: email boleh dikirim atau tidak. */
     function validate(fromSubmit) {
+      if (fromSubmit) clearTimeout(debounceTimer);
       var seq = ++checkSeq;
       var email = emailInput.value.trim();
 
@@ -293,11 +294,12 @@
       });
     }
 
-    emailInput.addEventListener('blur', function () {
+    emailInput.addEventListener('blur', function (event) {
       clearTimeout(debounceTimer);
+      if (settings.bindSubmit === false && event.relatedTarget === submitButton) return;
       if (emailInput.value.trim()) {
         validate(false);
-      } else {
+      } else if (settings.bindSubmit !== false || !emailInput.classList.contains('is-invalid')) {
         /* Kolom dikosongkan: umpan balik lama ikut dibersihkan. */
         setState(null);
       }
@@ -318,9 +320,8 @@
       }, 700);
     });
 
-    form.addEventListener('submit', function (event) {
+    function onSubmit(event) {
       event.preventDefault();
-      clearTimeout(debounceTimer);
 
       setBusy(true);
 
@@ -339,7 +340,9 @@
         setBusy(false);
         emailInput.focus();
       });
-    });
+    }
+
+    if (settings.bindSubmit !== false) form.addEventListener('submit', onSubmit);
 
     var api = {
       form: form,

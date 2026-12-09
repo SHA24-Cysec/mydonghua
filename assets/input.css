@@ -6566,7 +6566,7 @@ body.search-filter-lock {
 }
 
 .request-required {
-  color: #f472b6;
+  color: #fda4af;
 }
 
 .request-hint {
@@ -6609,10 +6609,6 @@ body.search-filter-lock {
   font-size: 0.8rem;
   line-height: 1.5;
   animation: kontakFadeUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.request-status[hidden] {
-  display: none;
 }
 
 .request-status > i {
@@ -6690,21 +6686,23 @@ body.search-filter-lock {
 .request-form .cyber-input-search.is-invalid,
 .request-form .cyber-textarea-message.is-invalid,
 .request-form .cyber-select.is-invalid {
-  border-color: rgba(244, 63, 94, 0.65);
+  border-color: #fb7185;
   box-shadow: 0 0 14px rgba(244, 63, 94, 0.16);
 }
 
 .request-form .cyber-input-search.is-invalid:focus,
 .request-form .cyber-textarea-message.is-invalid:focus,
 .request-form .cyber-select.is-invalid:focus {
-  border-color: rgba(244, 63, 94, 0.8);
+  border-color: #fda4af;
+  outline: 2px solid #fda4af;
+  outline-offset: 2px;
 }
 
 .request-form .cyber-input-search.is-checking {
   border-color: rgba(56, 189, 248, 0.45);
 }
 
-.request-form .cyber-input-search.is-prefilled {
+.request-form .cyber-input-search.is-prefilled:not(.is-invalid) {
   border-color: rgba(34, 211, 238, 0.75);
   animation: laporkanPrefillPulse 1.6s cubic-bezier(0.22, 1, 0.36, 1) 1;
 }
@@ -6744,7 +6742,7 @@ body.search-filter-lock {
   .request-notice,
   .request-panel,
   .request-status,
-  .request-form .cyber-input-search.is-prefilled {
+  .request-form .cyber-input-search.is-prefilled:not(.is-invalid) {
     animation: none;
   }
 }
