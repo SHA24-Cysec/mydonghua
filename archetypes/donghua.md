@@ -69,7 +69,7 @@ sinopsis : ''
 deskripsi : 'Download Batch {{ replace .File.ContentBaseName "-" " " | title }} Subtitle Indonesia'
 keywords : 'Download Batch {{ replace .File.ContentBaseName "-" " " | title }} Subtitle Indonesia'
 
-# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain).
+# Field button diisi nama tempat file di-hosting (contoh: MediaFire, Google Drive, PixelDrain, AceFile).
 # Jika link belum ada, isi button dengan 'Belum Tersedia'.
 
 downloadGroups:
