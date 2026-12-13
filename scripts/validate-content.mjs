@@ -3,6 +3,7 @@ import { join, resolve } from 'node:path';
 
 const contentDirectory = resolve('content/post');
 const invalidTaxonomyValues = new Set(['-', 'n/a', 'none', 'null']);
+const validStatuses = new Set(['Completed', 'Ongoing']);
 const canonicalValues = new Map([
   ['Sci-fi', 'Sci-Fi'],
   ['B.Cmay Pictures', 'B.CMAY Pictures'],
@@ -109,6 +110,11 @@ for (const name of files) {
   }
   if (episodeNumbers.length > 1 && !episodeCountRaw) {
     errors.push(`${file}: episode memiliki beberapa angka; tambahkan episodeCount dengan jumlah total.`);
+  }
+
+  const status = scalar(front, 'status');
+  if (!validStatuses.has(status)) {
+    errors.push(`${file}: status "${status}" tidak sah. Gunakan "Completed" atau "Ongoing".`);
   }
 
   for (const field of ['thumbnail', 'image']) {

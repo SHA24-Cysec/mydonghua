@@ -10,7 +10,7 @@ genre :
     - 'Adventure'
     - 'Fantasy'
 type : 'Donghua'
-status : 'Complete'
+status : 'Completed'
 sub : 'Anichin'
 durasi : '20 Menit'
 episode : '208 Episode'
