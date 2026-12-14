@@ -173,9 +173,9 @@ downloadGroups:
       size: ''
     
     - quality: '480p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/1Z5pRA3f'
+      button: 'PixelDrain'
+      size: '1.15 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/mLuEMCUs'
@@ -203,9 +203,9 @@ downloadGroups:
       size: ''
     
     - quality: '480p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/WgKGuhh8'
+      button: 'PixelDrain'
+      size: '1.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/jkM1pPyA'
