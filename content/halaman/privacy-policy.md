@@ -77,7 +77,6 @@ Preferensi dan riwayat disimpan di penyimpanan lokal peramban (`localStorage` da
 | `donghuabatch_search_history` | Riwayat kata kunci | Saran pencarian berikutnya |
 | `donghuabatch:laporan-link-mati:terakhir` | Waktu kirim laporan terakhir | Membatasi kiriman laporan berulang |
 | `donghuabatch:request-donghua:terakhir` | Waktu dan sidik isi request terakhir | Membatasi request berulang dengan isi yang sama |
-| `site_floating_ad_closed` | Penanda sesi | Menghindari menampilkan kembali iklan mengambang yang sudah kamu tutup |
 
 Versi situs sebelumnya menyimpan pilihan panel Google dengan kunci `donghuabatch_consent`. Versi saat ini tidak lagi membaca kunci itu. Jika nilainya masih ada di perambanmu, kamu bisa menghapusnya bersama data situs.
 

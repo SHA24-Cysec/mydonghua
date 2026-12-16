@@ -255,7 +255,7 @@
   }
 
   function initAds() {
-    var widgets = document.querySelectorAll('[data-ad-widget]:not([data-floating-ad])');
+    var widgets = document.querySelectorAll('[data-ad-widget]');
     if (!widgets.length) return;
 
     for (var i = 0; i < widgets.length; i++) {

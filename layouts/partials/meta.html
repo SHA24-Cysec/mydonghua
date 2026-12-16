@@ -3,23 +3,16 @@
 <meta name="yandex-verification" content="93946b270f7251a2" />
 <meta name="google-site-verification" content="frhxc_MnIg6D9e_VKvjf8hsIhgQn9ULKrVoTi9HL0_8" />
 <meta http-equiv="X-UA-Compatible" content="ie=edge">
-{{/* SEO guard: archive internal dan page 2+ tidak ditujukan untuk index. */}}
-{{- $seoHalamanIndex := slice "halaman" "kontak" "request-donghua" "dmca" -}}
 {{- $pagination := partial "pagination-context" . -}}
-{{- $seoNoindexExact := slice "/post/" "/halaman/" "/genre/" "/studio/" "/season/" "/season/-/" "/studio/-/" "/genre/-/" "/season/2d-animation/" "/season/3d-animation/" -}}
-{{- $seoNoindexPrefix := or (strings.HasPrefix .RelPermalink "/post/page/") (strings.HasPrefix .RelPermalink "/halaman/page/") -}}
-{{- $seoNoindex := or $pagination.isPaged (or (in $seoNoindexExact .RelPermalink) $seoNoindexPrefix) -}}
-{{ if $seoNoindex }}
-    {{ if $pagination.isPaged }}
-        <meta name="description" content="Halaman {{ $pagination.pageNumber }} dari daftar donghua batch subtitle Indonesia di DonghuaBatch.">
-    {{ else }}
-        <meta name="description" content="Halaman arsip internal DonghuaBatch ini tidak ditujukan untuk hasil pencarian.">
-    {{ end }}
-    <meta name="robots" content="noindex, follow">
+{{- $bolehIndex := and (not $pagination.isPaged) (partial "seo-boleh-index" .) -}}
+<meta name="robots" content="{{ cond $bolehIndex "index, follow" "noindex, follow" }}">
+{{ if $pagination.isPaged }}
+    <meta name="description" content="Halaman {{ $pagination.pageNumber }} dari daftar donghua batch subtitle Indonesia di DonghuaBatch.">
+{{ else if or (eq .Kind "taxonomy") (eq .RelPermalink "/season/2d-animation/" "/season/3d-animation/") }}
+    <meta name="description" content="Halaman arsip internal DonghuaBatch ini tidak ditujukan untuk hasil pencarian.">
 {{ else if .IsHome }}
     <meta name="description" content="{{ .Site.Params.deskripsi }}">
     <meta name="keywords" content="{{ .Site.Params.keywords }}">
-    <meta name="robots" content="index, follow">
 {{ else if eq .Layout "postingan-donghua" }}
     {{/* Ambil kandidat terpanjang dari deskripsi, sinopsis, dan intro,
          supaya halaman yang deskripsi pendeknya hanya mengulang judul tetap
@@ -36,26 +29,17 @@
     {{ with .Params.studio }}{{ $kw = $kw | append . }}{{ end }}
     {{ if not $kw }}{{ $kw = slice (.Site.Params.keywords) }}{{ end }}
     <meta name="keywords" content="{{ delimit $kw ", " }}">
-    <meta name="robots" content="index, follow">
 {{ else if eq .Kind "404" }}
     <meta name="description" content="Halaman tidak ditemukan. Gunakan pencarian DonghuaBatch untuk menemukan batch donghua subtitle Indonesia yang kamu cari.">
-    <meta name="robots" content="noindex, follow">
 {{ else if .IsSection }}
     <meta name="description" content="Daftar {{ .Title }} donghua batch subtitle Indonesia di DonghuaBatch.">
     <meta name="keywords" content="{{ .Title }}, Donghua, Batch, Subtitle Indonesia">
-    <meta name="robots" content="index, follow">
 {{ else if .Data.Singular }}
     <meta name="description" content="Daftar donghua {{ .Data.Singular }} {{ .Title }} batch subtitle Indonesia.">
     <meta name="keywords" content="{{ .Title }}, {{ .Data.Singular }}, Donghua, Batch, Subtitle Indonesia">
-    <meta name="robots" content="index, follow">
-{{ else if in $seoHalamanIndex .Layout }}
-    {{ $desc := .Params.deskripsi | default .Site.Params.deskripsi | plainify | truncate 160 }}
-    <meta name="description" content="{{ $desc }}">
-    <meta name="robots" content="index, follow">
 {{ else }}
     {{ $desc := .Params.deskripsi | default .Site.Params.deskripsi | plainify | truncate 160 }}
     <meta name="description" content="{{ $desc }}">
-    <meta name="robots" content="noindex, follow">
 {{ end }}
 <meta name="author" content="{{ .Site.Params.author | default "Admin" }}">
 <meta name="application-name" content="DonghuaBatch">

@@ -1126,7 +1126,7 @@
 .btt-wrapper {
   --btt-base-bottom: 1.5rem;
   position: fixed;
-  bottom: calc(var(--btt-base-bottom) + var(--btt-ad-height, 0px) + env(safe-area-inset-bottom));
+  bottom: calc(var(--btt-base-bottom) + env(safe-area-inset-bottom));
   right: 1rem;
   margin-right: 16px;
   z-index: 40;
@@ -1150,10 +1150,6 @@
   visibility: visible;
   transform: translateY(0) scale(1);
   pointer-events: auto;
-}
-
-body.has-floating-ad .btt-wrapper {
-  --btt-base-bottom: 1rem;
 }
 
 .btt-wrapper:hover {
@@ -3606,10 +3602,6 @@ body .post-bookmark-icon {
         min-height: 170px;
     }
 
-    /* Catatan: gaya kartu ad fallback (adblock/house) sudah dihapus
-       bersama fiturnya. Slot yang gagal terisi kini ditutup senyap
-       oleh site-ads.js dan site-floating-ad.js. */
-
     /* 300x250: host scale agar tidak overflow di kolom sempit. */
     .ad-neon-body.ad-size-300 .ad-neon-scroll {
         --ad-creative-width: 300px;
@@ -4365,183 +4357,6 @@ html body .site-home-hero-actions {
 }
 
 /* ==========================================================
-   FLOATING BOTTOM AD: PRODUCTION UNIT
-   Global, mobile-first, close state persisted per browser tab.
-   ========================================================== */
-.site-floating-ad,
-.site-floating-ad * {
-  box-sizing: border-box;
-}
-
-.site-floating-ad {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  z-index: 900;
-  display: flex;
-  justify-content: center;
-  padding-left: max(0.5rem, env(safe-area-inset-left));
-  padding-right: max(0.5rem, env(safe-area-inset-right));
-  overflow: hidden;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transform: translateY(calc(100% + 1.5rem));
-  transition:
-    opacity 0.24s ease,
-    visibility 0.24s ease,
-    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.site-floating-ad.is-visible {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-.site-floating-ad__panel {
-  position: relative;
-  display: grid;
-  gap: 0.42rem;
-  width: min(100%, 47.5rem);
-  padding: 0.42rem 0.48rem max(0.48rem, env(safe-area-inset-bottom));
-  border: 1px solid rgba(125, 211, 252, 0.24);
-  border-bottom: 0;
-  border-radius: 1rem 1rem 0 0;
-  background:
-    radial-gradient(circle at 15% 0%, rgba(34, 211, 238, 0.1), transparent 34%),
-    radial-gradient(circle at 92% 0%, rgba(139, 92, 246, 0.1), transparent 36%),
-    linear-gradient(145deg, rgba(15, 23, 42, 1), rgba(6, 8, 22, 1));
-  box-shadow:
-    0 -18px 48px rgba(0, 0, 0, 0.4),
-    0 0 24px rgba(34, 211, 238, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  pointer-events: auto;
-}
-
-.site-floating-ad__panel::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 1rem;
-  left: 1rem;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, #22d3ee 28%, #8b5cf6 72%, transparent);
-  border: 1px solid rgba(34, 211, 238, 0.48);
-  pointer-events: none;
-}
-
-/* Header menyatu: tombol close di dalam panel. */
-.site-floating-ad__toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.55rem;
-  min-height: 2rem;
-  padding: 0.05rem 0.1rem 0.05rem 0.28rem;
-}
-
-.site-floating-ad__slot {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.65rem;
-  width: 100%;
-  min-height: 3.125rem;
-  overflow: hidden;
-  padding: 0.4rem 0.55rem;
-  border: 1px dashed rgba(125, 211, 252, 0.24);
-  border-radius: 0.72rem;
-  background:
-    linear-gradient(rgba(34, 211, 238, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(34, 211, 238, 0.035) 1px, transparent 1px),
-    rgba(2, 6, 23, 0.72);
-  background-size: 18px 18px;
-  color: #dcecff;
-  text-align: left;
-}
-
-/* Bilah alat dan slot adalah item grid panel; tanpa min-width:0 keduanya
-   menolak menyusut di bawah min-content dan panel melebihi lebar layar. */
-.site-floating-ad__panel > * {
-  min-width: 0;
-}
-
-.site-floating-ad__unit {
-  /* Default mobile-first 320x50; JS sets exact vars per active unit. */
-  --ad-creative-width: 320px;
-  --ad-creative-height: 50px;
-  --ad-scale: 1;
-  position: relative;
-  display: block;
-  width: 100%;
-  min-height: 0;
-  height: calc(var(--ad-creative-height) * var(--ad-scale));
-  overflow: hidden;
-  isolation: isolate;
-  contain: layout paint;
-}
-
-@media (min-width: 768px) {
-  .site-floating-ad__unit.is-desktop-unit {
-    --ad-creative-width: 728px;
-    --ad-creative-height: 90px;
-  }
-}
-
-html body .site-floating-ad__unit iframe,
-html body .site-floating-ad__unit > div,
-html body .site-floating-ad__unit > ins {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  display: block;
-  width: var(--ad-creative-width);
-  max-width: none;
-  height: var(--ad-creative-height);
-  margin: 0;
-  border: 0;
-  transform: translateX(-50%) scale(var(--ad-scale));
-  transform-origin: top center;
-}
-
-@media (min-width: 640px) {
-  .site-floating-ad {
-    padding-left: max(0.75rem, env(safe-area-inset-left));
-    padding-right: max(0.75rem, env(safe-area-inset-right));
-  }
-
-  .site-floating-ad__panel {
-    gap: 0.5rem;
-    padding: 0.5rem 0.6rem max(0.55rem, env(safe-area-inset-bottom));
-    border-radius: 1.15rem 1.15rem 0 0;
-  }
-
-  .site-floating-ad__toolbar {
-    min-height: 2.15rem;
-  }
-
-  .site-floating-ad__slot {
-    min-height: 5.625rem;
-    gap: 0.85rem;
-    border-radius: 0.82rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .site-floating-ad__unit {
-    min-height: 5.625rem;
-  }
-}
-
-@media (max-width: 767px) {
-  .site-floating-ad__unit {
-    min-height: 3.125rem;
-  }
-}
-
-/* ==========================================================
    NAVBAR QUICK ACTIONS: ACAK + FAVORIT BEFORE MENU
    Icon-only on every viewport; Support remains in the menu sheet.
    ========================================================== */
@@ -4624,29 +4439,10 @@ body {
 [data-ad-widget],
 .ad-neon-shell,
 .ad-neon-body,
-.ad-neon-scroll,
-.site-floating-ad,
-.site-floating-ad__panel,
-.site-floating-ad__slot,
-.site-floating-ad__unit {
+.ad-neon-scroll {
   max-width: 100%;
   min-width: 0;
   box-sizing: border-box;
-}
-
-/* Close sudah di dalam panel, jadi clip horizontal aman di floating shell. */
-.site-floating-ad {
-  overflow-x: hidden;
-  overflow-y: visible;
-}
-
-.site-floating-ad__panel {
-  overflow: hidden;
-}
-
-.site-floating-ad__slot,
-.site-floating-ad__unit {
-  overflow-x: hidden;
 }
 
 html body [data-ad-widget],
@@ -4661,11 +4457,8 @@ html body .ad-neon-scroll {
   max-width: 100%;
 }
 
-/* Creative fixed-size di scale-host / floating: biarkan width asli, di-clip parent. */
-
 .ad-neon-body.ad-size-300 .ad-neon-scroll > *:not(script),
-.ad-neon-body.ad-size-banner .ad-neon-scroll > *:not(script),
-.site-floating-ad__unit > *:not(script) {
+.ad-neon-body.ad-size-banner .ad-neon-scroll > *:not(script) {
   max-width: none;
 }
 
@@ -4680,8 +4473,7 @@ html body .ad-neon-scroll {
    visual theme are retained without sampling the page underneath.
 */
 html body .panel-neon,
-html body .site-navbar,
-html body .site-floating-ad__panel {
+html body .site-navbar {
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
@@ -8502,70 +8294,6 @@ html body :is(
   }
 }
 
-html body .site-floating-ad[hidden] {
-  display: none;
-}
-
-html body .site-floating-ad__close {
-  position: relative;
-  top: auto;
-  right: auto;
-  z-index: 2;
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  margin: 0;
-  padding: 0;
-  border: 1px solid rgba(125, 211, 252, 0.28);
-  border-radius: 0.65rem;
-  outline: none;
-  appearance: none;
-  -webkit-appearance: none;
-  background: rgba(255, 255, 255, 0.04);
-  color: #e2e8f0;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  cursor: pointer;
-  pointer-events: auto;
-  -webkit-tap-highlight-color: transparent;
-  transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
-}
-
-.site-floating-ad__close svg {
-  width: 0.95rem;
-  height: 0.95rem;
-  pointer-events: none;
-}
-
-.site-floating-ad__close:focus-visible {
-  outline: 2px solid #67e8f9;
-  outline-offset: 2px;
-}
-
-.site-floating-ad__close:disabled {
-  cursor: default;
-  opacity: 0.7;
-}
-
-.site-floating-ad.is-visible .site-floating-ad__close {
-  visibility: visible;
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.site-floating-ad__unit[hidden] {
-  display: none;
-}
-
-@media (hover: hover) {
-.site-floating-ad__close:hover {
-    border-color: rgba(34, 211, 238, 0.5);
-    background: rgba(34, 211, 238, 0.1);
-    color: #67e8f9;
-    transform: translateY(-1px);
-  }
-}
-
 .site-navbar-actions .site-navbar-action {
   position: relative;
   display: inline-grid;
@@ -9317,7 +9045,6 @@ html body .donghua-card-bookmark,
   .search-filter-close,
   .search-filter-backdrop,
   .genre-sheet-close,
-  .site-floating-ad__close,
   .btt-btn,
   .donghua-card-bookmark
 ) {
@@ -9337,7 +9064,6 @@ html body .donghua-card-bookmark,
   .site-random-close,
   .search-filter-close,
   .genre-sheet-close,
-  .site-floating-ad__close,
   .btt-btn,
   .donghua-card-bookmark
 ) svg,
@@ -9347,7 +9073,6 @@ html body .donghua-card-bookmark,
   .site-random-close,
   .search-filter-close,
   .genre-sheet-close,
-  .site-floating-ad__close,
   .btt-btn,
   .donghua-card-bookmark
 ) i {
@@ -9402,7 +9127,6 @@ html body .donghua-card-bookmark,
   .site-random-close,
   .search-filter-close,
   .genre-sheet-close,
-  .site-floating-ad__close,
   .btt-btn,
   .donghua-card-bookmark,
   .pagination-dock-button,
@@ -9439,7 +9163,6 @@ html body .donghua-card-bookmark,
     .site-random-close,
     .search-filter-close,
     .genre-sheet-close,
-    .site-floating-ad__close,
     .btt-btn,
     .donghua-card-bookmark
   ) {
@@ -9457,7 +9180,6 @@ html body .donghua-card-bookmark,
     .site-random-close,
     .search-filter-close,
     .genre-sheet-close,
-    .site-floating-ad__close,
     .btt-btn,
     .donghua-card-bookmark,
     .pagination-dock-button,
@@ -9535,13 +9257,6 @@ html body .site-nav-grid .site-pwa-install:hover {
   align-items: center;
   min-height: 24px;
   padding-block: 0.2rem;
-}
-
-html body .site-floating-ad__close {
-  width: 44px;
-  min-width: 44px;
-  height: 44px;
-  min-height: 44px;
 }
 
 @media (max-width: 1023px), (pointer: coarse) {

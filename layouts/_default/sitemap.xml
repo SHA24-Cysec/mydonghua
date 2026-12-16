@@ -1,11 +1,8 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  {{ $seoNoindexExact := slice "/post/" "/halaman/" "/genre/" "/studio/" "/season/" "/season/-/" "/studio/-/" "/genre/-/" "/season/2d-animation/" "/season/3d-animation/" }}
   {{ range .Pages }}
-    {{ $seoNoindexPrefix := or (strings.HasPrefix .RelPermalink "/post/page/") (strings.HasPrefix .RelPermalink "/halaman/page/") }}
-    {{ $seoNoindex := or (in $seoNoindexExact .RelPermalink) $seoNoindexPrefix }}
-    {{ if and .Permalink (not $seoNoindex) }}
+    {{ if and .Permalink (partial "seo-boleh-index" .) }}
       <url>
         <loc>{{ .Permalink }}</loc>
         {{ $waktuUpdate := partial "waktu-update" . }}

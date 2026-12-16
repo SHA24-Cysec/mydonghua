@@ -29,10 +29,7 @@
 {{ if .IsHome }}
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" href='{{ "img/Huo-Linger.webp" | relURL }}'>
 {{ end }}
-{{- $seoNoindexExact := slice "/post/" "/halaman/" "/genre/" "/studio/" "/season/" "/season/-/" "/studio/-/" "/genre/-/" "/season/2d-animation/" "/season/3d-animation/" -}}
-{{- $seoNoindexPrefix := or (strings.HasPrefix .RelPermalink "/post/page/") (strings.HasPrefix .RelPermalink "/halaman/page/") -}}
-{{- $seoNoindex := or $pagination.isPaged (or (in $seoNoindexExact .RelPermalink) $seoNoindexPrefix) -}}
-{{- if not $seoNoindex -}}
+{{- if and (not $pagination.isPaged) (partial "seo-boleh-index" .) -}}
   {{- with .OutputFormats.Get "rss" -}}
     {{ printf `<link rel=%q type=%q href=%q title=%q>` .Rel .MediaType.Type .Permalink site.Title | safeHTML }}
   {{ end }}
