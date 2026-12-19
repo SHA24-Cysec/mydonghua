@@ -522,4 +522,34 @@ downloadGroups:
       link: ''
       button: 'Belum Tersedia'
       size: ''
+
+  # Batch 17
+  - title: 'Perfect World Batch Subtitle Indonesia Episode 241-250'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: 'https://pixeldrain.com/u/V59ukGoo'
+      button: 'PixelDrain'
+      size: '2.39 GB'
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/AE2PCB5A'
+      button: 'PixelDrain'
+      size: '4.52 GB'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/kpExGwBA'
+      button: 'PixelDrain'
+      size: '7.43 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
 ---
