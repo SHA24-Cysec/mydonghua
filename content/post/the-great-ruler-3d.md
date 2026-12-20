@@ -14,7 +14,7 @@ type : 'Donghua'
 status : 'Ongoing'
 sub : 'Anichin'
 durasi : '20 Menit'
-episode : '103 Episode'
+episode : '104 Episode'
 
 # episodeCount bersifat opsional dan hanya dipakai untuk JSON-LD/SEO.
 # episodeCount : 
@@ -192,9 +192,9 @@ downloadGroups:
       size: '2.79 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/bBxUJjB1'
+      button: 'PixelDrain'
+      size: '5.08 GB'
     
     - quality: '4K'
       link: ''
@@ -222,13 +222,42 @@ downloadGroups:
       size: '2 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/tKzSd4df'
+      button: 'PixelDrain'
+      size: '3.99 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
       size: ''
     
+  # Batch 7
+  - title: 'The Great Ruler 3D Batch Subtitle Indonesia Episode 91-104 [Season 2 END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/G7jNBQxM'
+      button: 'PixelDrain'
+      size: '8.62 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
 ---
