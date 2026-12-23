@@ -21,8 +21,8 @@ release : 'Sep 14, 2024'
 rating : 9.20
 
 # Jika ada Season selanjutnya, hilangkan komentar
-# linkSeasonSelanjutnya : ''
-# judulSeasonSelanjutnya : ''
+linkSeasonSelanjutnya : '/perfect-world-movie-nine-tribulations-burn-the-heaven'
+judulSeasonSelanjutnya : 'Perfect World Movie: Nine Tribulations Burn the Heaven Subtitle Indonesia'
 
 # Jika ada Season sebelumnya, hilangkan komentar
 linkSeasonSebelumnya : '/perfect-world'

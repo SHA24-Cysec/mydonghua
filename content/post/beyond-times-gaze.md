@@ -165,4 +165,34 @@ downloadGroups:
       link: ''
       button: 'Belum Tersedia'
       size: ''
+
+  # Batch 4
+  - title: 'Beyond Time’s Gaze Batch Subtitle Indonesia Episode 41-50'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/Jc2EKftG'
+      button: 'PixelDrain'
+      size: '4.61 GB'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/quLfNY1t'
+      button: 'PixelDrain'
+      size: '7.70 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
 ---

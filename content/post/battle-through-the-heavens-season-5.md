@@ -447,14 +447,14 @@ downloadGroups:
       size: ''
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=1c4Uz_depPjjSENtMjQk6R7D1UEcNGGgQ&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '2.04 GB'
+      link: 'https://pixeldrain.com/u/yioRxYpV'
+      button: 'PixelDrain'
+      size: '2.19 GB'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=1a7BaDvq8lwtj4bu0GxIDjWtvXGW6Gy25&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '3.96 GB'
+      link: 'https://pixeldrain.com/u/aUHmhDUf'
+      button: 'PixelDrain'
+      size: '4.25 GB'
 
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/M6RqbNVt'
@@ -477,14 +477,14 @@ downloadGroups:
       size: ''
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=1jUuINbe1fSnSu37IqA4F-MpHlU1Tqtx7&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '1.96 GB'
+      link: 'https://pixeldrain.com/u/a1KN4tuT'
+      button: 'PixelDrain'
+      size: '2.10 GB'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=16hWR-PZfb8B0779DX6bc6ednmetst-un&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '3.78 GB'
+      link: 'https://pixeldrain.com/u/UFGJeY6N'
+      button: 'PixelDrain'
+      size: '4.06 GB'
 
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ny5ZpLU3'
@@ -507,14 +507,14 @@ downloadGroups:
       size: ''
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=1akh4JVOAiOmFuyYYBMbphR1n3vubTBNx&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '2.04 GB'
+      link: 'https://pixeldrain.com/u/QhwULvdc'
+      button: 'PixelDrain'
+      size: '2.19 GB'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=1kaPCluyoNis4orhE6hy1aVgiOLMNvs_J&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '3.96 GB'
+      link: 'https://pixeldrain.com/u/jv8dQ8D4'
+      button: 'PixelDrain'
+      size: '4.25 GB'
 
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/2JMuFTYD'

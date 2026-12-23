@@ -64,14 +64,14 @@ keywords : 'Download Batch Purple River Season 2 Subtitle Indonesia'
 downloadGroups:
   
   # Batch 1
-  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 1-26'
+  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 1-10'
     
     downloads:
     
     - quality: '360p'
-      link: 'https://drive.usercontent.google.com/download?id=1Fdst_0Ae7EfzN7zXlgwUZEpVcFWKa--Z&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '2.30 GB'
+      link: 'https://pixeldrain.com/u/1EahrPzQ'
+      button: 'PixelDrain'
+      size: '996.5 MB'
     
     - quality: '480p'
       link: ''
@@ -94,14 +94,104 @@ downloadGroups:
       size: ''
 
   # Batch 2
-  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 27-52 [END]'
+  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 11-20'
     
     downloads:
     
     - quality: '360p'
-      link: 'https://drive.usercontent.google.com/download?id=1CBENt9lBAajw-lRf6t9zAFsfI0JHdgFV&export=download&authuser=0'
-      button: 'Google Drive'
-      size: '2.70 GB'
+      link: 'https://pixeldrain.com/u/HVLJtQcp'
+      button: 'PixelDrain'
+      size: '912.9 MB'
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 3
+  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 21-30'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: 'https://pixeldrain.com/u/5BD43Lcr'
+      button: 'PixelDrain'
+      size: '1.04 GB'
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 4
+  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 31-40'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: 'https://pixeldrain.com/u/err4DWjV'
+      button: 'PixelDrain'
+      size: '1.10 GB'
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 5
+  - title: 'Purple River Season 2 Batch Subtitle Indonesia Episode 41-52 [END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: 'https://pixeldrain.com/u/MVusJJCU'
+      button: 'PixelDrain'
+      size: '1.38 GB'
     
     - quality: '480p'
       link: ''
