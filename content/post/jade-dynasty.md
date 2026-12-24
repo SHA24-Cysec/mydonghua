@@ -157,7 +157,7 @@ downloadGroups:
       size: ''
 
   # Batch 5
-  - title: 'Jade Dynasty Batch Subtitle Indonesia Episode 71-78 [Season 3] (END)'
+  - title: 'Jade Dynasty Batch Subtitle Indonesia Episode 71-78 [Season 3 END]'
     
     downloads:
     
@@ -173,13 +173,103 @@ downloadGroups:
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/xVGN4VDw'
-      button: 'MediaFire'
+      button: 'PixelDrain'
       size: '2.17 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/8gp4qavaidk5x7b/Anichin.best_Jade.Dy.Ep71-78_1080p.zip/file'
       button: 'MediaFire'
       size: '3.79 GB'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 6
+  - title: 'Jade Dynasty Batch Subtitle Indonesia Episode 79-88 [Season 4]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/JWqRZGff'
+      button: 'PixelDrain'
+      size: '3.16 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 7
+  - title: 'Jade Dynasty Batch Subtitle Indonesia Episode 89-98 [Season 4]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/5CVNiizD'
+      button: 'PixelDrain'
+      size: '3.39 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+
+  # Batch 8
+  - title: 'Jade Dynasty Batch Subtitle Indonesia Episode 99-104 [Season 4 END]'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/NE4a8cXs'
+      button: 'PixelDrain'
+      size: '2.26 GB'
+    
+    - quality: '1080p'
+      link: ''
+      button: 'Belum Tersedia'
+      size: ''
     
     - quality: '4K'
       link: ''
