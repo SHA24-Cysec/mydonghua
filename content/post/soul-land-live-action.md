@@ -46,27 +46,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/iowwqt7jngz6cul/Anichin.best_SL.Liv.Ac.Ep1-20_720p-Anix.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Soul Land Live Action Batch Subtitle Indonesia'
@@ -76,25 +71,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mgm2nje5g30qpii/Anichin.best_SL.Liv.Ac.Ep21-40_720p-Anix.zip/file'
       button: 'MediaFire'
-      size: '6 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/55621149'
       button: 'AceFile'
-      size: '845.33 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621151'
       button: 'AceFile'
-      size: '1.28 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621153'
       button: 'AceFile'
-      size: '2.80 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'You Are My Glory Batch Subtitle Indonesia Episode 11-20'
@@ -74,27 +69,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/55621409'
       button: 'AceFile'
-      size: '816.34 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621412'
       button: 'AceFile'
-      size: '1.23 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55621414'
       button: 'AceFile'
-      size: '1.92 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621417'
       button: 'AceFile'
-      size: '2.88 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'You Are My Glory Batch Subtitle Indonesia 21-32 END'
@@ -104,25 +94,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/55621422'
       button: 'AceFile'
-      size: '1 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55621425'
       button: 'AceFile'
-      size: '1.62 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55621427'
       button: 'AceFile'
-      size: '1.92 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55621433'
       button: 'AceFile'
-      size: '3.86 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

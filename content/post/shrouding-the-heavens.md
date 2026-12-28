@@ -48,27 +48,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/XjmzYRjN'
       button: 'PixelDrain'
-      size: '1.9 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ABX1v7rz'
       button: 'PixelDrain'
-      size: '4.21 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/YcgBimUd'
       button: 'PixelDrain'
-      size: '6.74 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 16-30'
@@ -78,27 +73,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tNfrMmsF'
       button: 'PixelDrain'
-      size: '4.12 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/CVra89PQ'
       button: 'PixelDrain'
-      size: '6.86 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NqV6tQge'
       button: 'PixelDrain'
-      size: '10.2 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 31-44'
@@ -108,27 +98,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/grnbSMrx'
       button: 'PixelDrain'
-      size: '4.02 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fvgL62tR'
       button: 'PixelDrain'
-      size: '6.41 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hJXK36Wk'
       button: 'PixelDrain'
-      size: '10.1 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 45-58'
@@ -138,27 +123,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/eTQ8ycA5'
       button: 'PixelDrain'
-      size: '3.05 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/n1reQRws'
       button: 'PixelDrain'
-      size: '6.04 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/9RAaz6Gq'
       button: 'PixelDrain'
-      size: '10.5 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 59-65'
@@ -168,27 +148,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Tf9bMkTe'
       button: 'PixelDrain'
-      size: '1.63 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/P2WjhCDx'
       button: 'PixelDrain'
-      size: '3.13 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/qZwUMzLP'
       button: 'PixelDrain'
-      size: '5.46 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 66-79'
@@ -198,27 +173,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/p46WCzoo'
       button: 'PixelDrain'
-      size: '3.41 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/G8g1RkRy'
       button: 'PixelDrain'
-      size: '6.09 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3VetZS41'
       button: 'PixelDrain'
-      size: '10.6 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 7
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 80-90'
@@ -228,27 +198,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/fGEa17dF'
       button: 'PixelDrain'
-      size: '2.76 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/KPAbhpxs'
       button: 'PixelDrain'
-      size: '4.92 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NDfAQeDg'
       button: 'PixelDrain'
-      size: '8.27 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 8
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 91-100'
@@ -258,27 +223,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/RhfWXqjB'
       button: 'PixelDrain'
-      size: '2.45 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/AQCxM12f'
       button: 'PixelDrain'
-      size: '4.43 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/MtxYozaL'
       button: 'PixelDrain'
-      size: '7.43 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 9
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 101-110'
@@ -288,27 +248,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ue1orABw'
       button: 'PixelDrain'
-      size: '2.45 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/vA9nWpCA'
       button: 'PixelDrain'
-      size: '4.53 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/7CyAmWpv'
       button: 'PixelDrain'
-      size: '7.58 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 10
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 111-120'
@@ -318,27 +273,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ZwwKn7XA'
       button: 'PixelDrain'
-      size: '2.30 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/keW5Es9L'
       button: 'PixelDrain'
-      size: '4.36 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/oDwp92xg'
       button: 'PixelDrain'
-      size: '7.5 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 11
   - title: 'Shrouding the Heavens Batch Subtitle Indonesia Episode 121-130'
@@ -348,25 +298,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/19aVBzMy'
       button: 'PixelDrain'
-      size: '2.49 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/LmPtGyjk'
       button: 'PixelDrain'
-      size: '4.65 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/zzKddUxn'
       button: 'PixelDrain'
-      size: '7.86 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

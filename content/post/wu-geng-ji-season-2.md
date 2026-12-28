@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=131Oz9WMLN7jbsdG1hxDUoFaoKO-On2Ix&export=download&authuser=0'
       button: 'Google Drive'
-      size: '964.79 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1x49-oxK8ib7xwrUBtTvp-Z2SShlBRKaR&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.62 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wu Geng Ji Season 2 Batch Subtitle Indonesia Episode 11-20'
@@ -83,27 +78,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1bFbu_tVOhN47EhShZbpv1U6rK9iIrBhh&export=download&authuser=0'
       button: 'Google Drive'
-      size: '808.66 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40210936'
       button: 'AceFile'
-      size: '1.38 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Wu Geng Ji Season 2 Batch Subtitle Indonesia Episode 21-30'
@@ -113,27 +103,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1FbP7s1tnmvKjDfIUESNDFBT-3-WqUXzM&export=download&authuser=0'
       button: 'Google Drive'
-      size: '809.52 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40210946'
       button: 'AceFile'
-      size: '1.37 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Wu Geng Ji Season 2 Batch Subtitle Indonesia Episode 31-42 END'
@@ -143,25 +128,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1bFmBZ6uY_IaAGWyKl_GA8xLNsLchtdn5&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1QxjDec2Jrb63InJX3Y6Bsjcv-HbGCOcq&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.89 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

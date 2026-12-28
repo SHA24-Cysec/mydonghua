@@ -73,27 +73,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/YAYALDoA'
       button: 'PixelDrain'
-      size: '1.59 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8SWNCcTr'
       button: 'PixelDrain'
-      size: '2.62 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Martial Peak Batch Subtitle Indonesia Episode 11-20'
@@ -103,27 +98,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ZWGmynPA'
       button: 'PixelDrain'
-      size: '1.57 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/zEqBzUge'
       button: 'PixelDrain'
-      size: '2.85 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Martial Peak Batch Subtitle Indonesia Episode 21-30'
@@ -133,27 +123,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/CQMFBkmZ'
       button: 'PixelDrain'
-      size: '1.64 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8ozBz2sG'
       button: 'PixelDrain'
-      size: '2.95 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Martial Peak Batch Subtitle Indonesia Episode 31-48 [END]'
@@ -163,25 +148,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/3Le1Pe4c'
       button: 'PixelDrain'
-      size: '2.78 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3Nbg3bit'
       button: 'PixelDrain'
-      size: '5.21 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

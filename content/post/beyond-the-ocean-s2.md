@@ -46,25 +46,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/tnkqxynpoaxy17b/Kuramanime-BYTOCN_S2-1_24-Mkv480.rar/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/i960lnm50d1wt6y/Kuramanime-BYTOCN_S2-1_24-Mp4720.rar/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

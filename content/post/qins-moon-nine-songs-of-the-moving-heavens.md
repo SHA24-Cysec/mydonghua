@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11PKSuoOhUG545ZXvM1dQOZfPBFsnvwjG&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.19 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: "Qin's Moon Nine Songs of the Moving Heavens Batch Subtitle Indonesia Episode 21-40"
@@ -74,27 +69,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=12Eof06kpejvGSn1u5p3RySdYPyr1QgPH&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.33 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: "Qin's Moon Nine Songs of the Moving Heavens Batch Subtitle Indonesia Episode 41-60"
@@ -104,25 +94,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1n3IELQj8oE7dYQ5VMPp2EgrHr92OoIDq&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.55 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

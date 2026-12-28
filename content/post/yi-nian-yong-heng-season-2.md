@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/SxvYoJW3'
       button: 'PixelDrain'
-      size: '2.50 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/kW6qpWfe'
       button: 'PixelDrain'
-      size: '5.05 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8JDRtfnS'
       button: 'PixelDrain'
-      size: '8.26 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Yi Nian Yong Heng Season 2 Batch Subtitle Indonesia Episode 81-106'
@@ -83,25 +78,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Gyax2WaH'
       button: 'PixelDrain'
-      size: '2.09 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/r7Y9AkLB'
       button: 'PixelDrain'
-      size: '4.80 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/kwpY7u2w'
       button: 'PixelDrain'
-      size: '8.24 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

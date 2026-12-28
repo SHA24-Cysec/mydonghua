@@ -59,26 +59,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/0ixko1ligqf64lw/Anichin.best+TofD.GodsS9.Ep1-52_480p.zip/file'
       button: 'MediaFire'
-      size: '2.9 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/44l6fvwexf1pys9/Anichin.best+TofD.GodsS9.Ep1-52_720p.zip/file'
       button: 'MediaFire'
-      size: '5.43 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/xnikea3pzp31nkw/Anichin.best+TofD.GodsS9.Ep1-52_1080p.zip/file'
       button: 'MediaFire'
-      size: '8.74 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
       button: 'TeraBox'
-      size: '636.3 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
       button: 'TeraBox'
-      size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
       button: 'TeraBox'
-      size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=ezRE0t7DxL7i9WK193-1VA'
       button: 'TeraBox'
-      size: '2.90 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Tales of Demons and Gods Season 5 Batch Subtitle Indonesia Episode 21-40'
@@ -82,27 +77,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Sf28wPmc63Y7Bqy3rEqiFoL8gjnU221-&export=download&authuser=0'
       button: 'Google Drive'
-      size: '565.96 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=11kfnXimdxKekXrN5IK0qHkOTVmOVinjf&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.05 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/waKGMfRe'
       button: 'PixelDrain'
-      size: '1.84 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=17YxWJYTpGWrLrk47EwH8ktezoSolh2dW&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.61 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Tales of Demons and Gods Season 5 Batch Subtitle Indonesia Episode 41-60'
@@ -112,27 +102,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
       button: 'TeraBox'
-      size: '542.4 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
       button: 'TeraBox'
-      size: '961.5 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
       button: 'TeraBox'
-      size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=ft7dT_zS5KQgGg4H5Jmr4A'
       button: 'TeraBox'
-      size: '2.90 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Tales of Demons and Gods Season 6 Batch Subtitle Indonesia Episode 61-80'
@@ -142,27 +127,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
       button: 'TeraBox'
-      size: '483 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
       button: 'TeraBox'
-      size: '961.5 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
       button: 'TeraBox'
-      size: '1.60 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=CF2QFSYfj5zHvfC1QkOdMQ'
       button: 'TeraBox'
-      size: '2.60 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Tales of Demons and Gods Season 6 Batch Subtitle Indonesia Episode 81-104 [END]'
@@ -172,25 +152,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
       button: 'TeraBox'
-      size: '619.6 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
       button: 'TeraBox'
-      size: '1.20 GB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
       button: 'TeraBox'
-      size: '2.20 GB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=TwAwE6marvcStMvyAT3LVQ'
       button: 'TeraBox'
-      size: '3.30 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

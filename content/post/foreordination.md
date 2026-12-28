@@ -41,25 +41,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://1024terabox.com/s/1QJ16XHLPAxQfLBiWZImcAg'
       button: 'TeraBox'
-      size: '539.1 MB'
     
     - quality: '480p'
       link: 'https://1024terabox.com/s/1szwZ3BGrgoOc0JSueSsRtw'
       button: 'TeraBox'
-      size: '962.3 MB'
     
     - quality: '720p'
       link: 'https://1024terabox.com/s/1bLfTXILxiSlOx_UxZK4Avg'
       button: 'TeraBox'
-      size: '1.9 GB'
     
     - quality: '1080p'
       link: 'https://1024terabox.com/s/1uD47p_qtfb3sTjHkQcdAbQ'
       button: 'TeraBox'
-      size: '3 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

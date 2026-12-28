@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/c1z2KWK'
       button: 'Linkbox'
-      size: '547.11 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7GDOFS0'
       button: 'Linkbox'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/0ERUQLn'
       button: 'Linkbox'
-      size: '1.99 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/mZ2lHNQ'
       button: 'Linkbox'
-      size: '3.15 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: "The Young Brewmaster's Adventure Batch Subtitle Indonesia Episode 11-20 END"
@@ -74,25 +69,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/ZCBOsh0'
       button: 'Linkbox'
-      size: '564.74 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/aPf8MIG'
       button: 'Linkbox'
-      size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/6ig1DFT'
       button: 'Linkbox'
-      size: '2.46 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/QekhnyP'
       button: 'Linkbox'
-      size: '3.73 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

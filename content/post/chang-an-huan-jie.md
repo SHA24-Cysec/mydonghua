@@ -41,27 +41,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1h3wrfHYe25BEuiwbkGeagGRUFbSAAxSb&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.98 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/38873324'
       button: 'AceFile'
-      size: '2.98 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/38873327'
       button: 'AceFile'
-      size: '4.10 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/38873331'
       button: 'AceFile'
-      size: '5.74 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Chang an Huan Jie Batch Subtitle Indonesia Episode 21-40 [END]'
@@ -71,25 +66,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/44977563'
       button: 'AceFile'
-      size: '1.36 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44977565'
       button: 'AceFile'
-      size: '2.27 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44977569'
       button: 'AceFile'
-      size: '3.83 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

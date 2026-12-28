@@ -46,27 +46,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1VR90bqL9LvE3kUbn6S5Nkx9lO2zdDYlw&export=download&authuser=0'
       button: 'Google Drive'
-      size: '508 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1A0mDqjuP99w6gyDVrqcKLhxdNnAEWwuf&export=download&authuser=0'
       button: 'Google Drive'
-      size: '974 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1oVj6_kj8Kqs672T-4TztTogKKUw0F5Oh&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.7 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1gZTNymTSPak3vz4qAfLfl1qe6hRluHUa&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.9 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'To Be Hero X Batch Subtitle Indonesia Episode 13-24'
@@ -76,25 +71,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1uHdQbTFq3Q3xC1RWBDKVD463BUcFQuC-&export=download&authuser=0'
       button: 'Google Drive'
-      size: '482 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1WSg_JHs_E09QmF0d1Qidgasqko-ARAeW&export=download&authuser=0'
       button: 'Google Drive'
-      size: '850 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=18wEUXFTWr_YJgHoXbr1JD01Ivhe8N7CP&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.6 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=13TbYla1s_i5SEShx8IvPYan8CXUDibx5&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

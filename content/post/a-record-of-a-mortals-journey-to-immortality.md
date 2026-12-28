@@ -45,27 +45,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5nZdjpF4'
       button: 'PixelDrain'
-      size: '2.87 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/6kk682Bs'
       button: 'PixelDrain'
-      size: '6.42 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/KdKNewjh'
       button: 'PixelDrain'
-      size: '10.10 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 31-40'
@@ -75,27 +70,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/xhRZBkXJ'
       button: 'PixelDrain'
-      size: '1.25 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/RD58iS7o'
       button: 'PixelDrain'
-      size: '2.43 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/g3tPKD1r'
       button: 'PixelDrain'
-      size: '9.27 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 41-50'
@@ -105,27 +95,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/y2VxAYEj'
       button: 'PixelDrain'
-      size: '1.39 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/z2UD1srk'
       button: 'PixelDrain'
-      size: '2.72 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hmzdd5DT'
       button: 'PixelDrain'
-      size: '7.29 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 51-70'
@@ -135,27 +120,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/6mt5dJZq'
       button: 'PixelDrain'
-      size: '2.75 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/d7t4LNui'
       button: 'PixelDrain'
-      size: '5.65 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/X7fmpBHm'
       button: 'PixelDrain'
-      size: '9.75 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 71-90'
@@ -165,27 +145,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/qGUNLGjU'
       button: 'PixelDrain'
-      size: '2.53 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/cGjo1GwS'
       button: 'PixelDrain'
-      size: '5.74 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/pEWijPrY'
       button: 'PixelDrain'
-      size: '9.84 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 91-105'
@@ -195,27 +170,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/jw61y4um'
       button: 'PixelDrain'
-      size: '2.21 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/BWigyVtZ'
       button: 'PixelDrain'
-      size: '4.80 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/pizoq5Q1'
       button: 'PixelDrain'
-      size: '9.25 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 7
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 106-120'
@@ -225,27 +195,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Dbeu2Rpt'
       button: 'PixelDrain'
-      size: '2.62 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Jk62JsM9'
       button: 'PixelDrain'
-      size: '5.24 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Yuoun68m'
       button: 'PixelDrain'
-      size: '9.81 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 8
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 121-135'
@@ -255,27 +220,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/HvLnZLqM'
       button: 'PixelDrain'
-      size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/44bk3LTZ'
       button: 'PixelDrain'
-      size: '5.04 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Tjqt8aU8'
       button: 'PixelDrain'
-      size: '9.71 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 9
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 136-150'
@@ -285,27 +245,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/JdXo5ZhN'
       button: 'PixelDrain'
-      size: '3.21 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/XENT7vH2'
       button: 'PixelDrain'
-      size: '6.24 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ABSW7Fwq'
       button: 'PixelDrain'
-      size: '10.60 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 10
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 151-160'
@@ -315,27 +270,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/TSPcRkWn'
       button: 'PixelDrain'
-      size: '2.38 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/xksm6YSi'
       button: 'PixelDrain'
-      size: '4.5 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/M21vXzE5'
       button: 'PixelDrain'
-      size: '7.68 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 11
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 161-170'
@@ -345,27 +295,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5YN6YWaf'
       button: 'PixelDrain'
-      size: '2.47 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/hybfxqj2tr53hp2/Anichin.best_RMJto.Immor.tality.Ep161-170_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/cc8c1p9pn9im9ad/Anichin.best_RMJto.Immor.tality.Ep161-170_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 12
   - title: 'A Record of A Mortal’s Journey to Immortality Batch Subtitle Indonesia Episode 171-176'
@@ -375,25 +320,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/3s632snd9iaq1r4/Anichin.best_RMJto.Immor.tality.Ep171-176End_480p.zip/file'
       button: 'MediaFire'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/u9z6qvzmrvn0f3m/Anichin.best_RMJto.Immor.tality.Ep171-176End_720p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/33kTuNu6'
       button: 'PixelDrain'
-      size: '4.85 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

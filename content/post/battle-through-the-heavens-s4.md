@@ -54,27 +54,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/PcoGQUmZ'
       button: 'PixelDrain'
-      size: '1.23 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/kXgrCQ2L'
       button: 'PixelDrain'
-      size: '2.37 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/tnM8v3DL'
       button: 'PixelDrain'
-      size: '4.12 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/BMqTp4pW'
       button: 'PixelDrain'
-      size: '5.51 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Battle Through the Heavens Season 4 Batch Subtitle Indonesia Episode 13-24'
@@ -84,25 +79,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/Wgzm1uzn'
       button: 'PixelDrain'
-      size: '1.78 GB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/qKDxSmAU'
       button: 'PixelDrain'
-      size: '2.97 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/2iyMR92q'
       button: 'PixelDrain'
-      size: '5.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/V1zeyw2U'
       button: 'PixelDrain'
-      size: '7.35 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

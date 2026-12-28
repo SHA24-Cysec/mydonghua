@@ -50,25 +50,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/swCmkU8R'
       button: 'PixelDrain'
-      size: '1.30 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

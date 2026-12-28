@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/EglZMeJ'
       button: 'Linkbox'
-      size: '533.59 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Llb9ayO'
       button: 'Linkbox'
-      size: '993.17 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vfOebM5'
       button: 'Linkbox'
-      size: '1.64 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9owykhZ'
       button: 'Linkbox'
-      size: '2.6 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Star Martial God Technique Season 2 Batch Subtitle Indonesia Episode 21-40 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/piToCrY'
       button: 'Linkbox'
-      size: '539.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/rqg9MLT'
       button: 'Linkbox'
-      size: '998.03 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/HtvjlR8'
       button: 'Linkbox'
-      size: '1.76 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/VNE6b1t'
       button: 'Linkbox'
-      size: '2.56 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

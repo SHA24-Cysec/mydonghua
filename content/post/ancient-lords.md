@@ -41,25 +41,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/f8nqspmhinl6ywx/Anichin.best_Anci.Lords.Ep1-16_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mr3y6xdv317ajnd/Anichin.best_Anci.Lords.Ep1-16_720p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/p7s7l4eo3ymbqmt/Anichin.best_Anci.Lords.Ep1-16_1080p.zip/file'
       button: 'MediaFire'
-      size: '6 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

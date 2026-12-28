@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zltwuv7c20rbv0s/%255BAnichin%255D%255BPrince_Dont_Do_This%2521%255D%255B360p%255D-Kaze.zip/file'
       button: 'MediaFire'
-      size: '510.84 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/65av0qnm4kr6dgy/%255BAnichin%255D%255BPrince_Dont_Do_This%2521%255D%255B480p%255D-Kaze.zip/file'
       button: 'MediaFire'
-      size: '802.52 MB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

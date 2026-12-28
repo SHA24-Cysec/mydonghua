@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.linkbox.to/a/f/byuhcQo'
       button: 'Linkbox'
-      size: '542.57 MB'
     
     - quality: '480p'
       link: 'https://www.linkbox.to/a/f/3icLixB'
       button: 'Linkbox'
-      size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://www.linkbox.to/a/f/tnKUdxJ'
       button: 'Linkbox'
-      size: '2.48 GB'
     
     - quality: '1080p'
       link: 'https://www.linkbox.to/a/f/54XpHN6'
       button: 'Linkbox'
-      size: '3.90 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'The Land of Miracles Season 2 Batch Subtitle Indonesia Episode 11-15 END'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/RucWcQJ'
       button: 'Linkbox'
-      size: '253.70 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/l8dwhJY'
       button: 'Linkbox'
-      size: '468.58 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/PsHOnEC'
       button: 'Linkbox'
-      size: '1.15 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/gCtiyUC'
       button: 'Linkbox'
-      size: '1.91 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

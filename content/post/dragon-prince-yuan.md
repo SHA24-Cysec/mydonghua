@@ -45,27 +45,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/PAfXqXD6'
       button: 'PixelDrain'
-      size: '2.30 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/sr04a3w10khrdir/Anichin.best_Dra.Prin.an.Ep1-15_720p.zip/file'
       button: 'MediaFire'
-      size: '4.72 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tuM4L6pz'
       button: 'PixelDrain'
-      size: '8.25 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Dragon Prince Yuan Batch Subtitle Indonesia Episode 16-26'
@@ -75,25 +70,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/n2uzkd5t4t5c85u/Anichin.best_Dra.Prin.an.Ep16-26_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/m6p93ux96fzfjvv/Anichin.best_Dra.Prin.an.Ep16-26_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/d7py75f91kgpemf/Anichin.best_Dra.Prin.an.Ep16-26_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

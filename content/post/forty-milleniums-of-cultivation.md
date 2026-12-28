@@ -43,27 +43,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/HHlcVU1'
       button: 'Linkbox'
-      size: '615.12 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IJeIV04'
       button: 'Linkbox'
-      size: '1.13 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vY4jGrF'
       button: 'Linkbox'
-      size: '2.22 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/GJzCyLb'
       button: 'Linkbox'
-      size: '3.36 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Forty Milleniums of Cultivation Batch Subtitle Indonesia Episode 11-16 END'
@@ -73,25 +68,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/E62NyBh'
       button: 'Linkbox'
-      size: '412.41 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ILod273'
       button: 'Linkbox'
-      size: '799.57 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/P2vtWNn'
       button: 'Linkbox'
-      size: '1.37 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/R2mltSs'
       button: 'Linkbox'
-      size: '1.99 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

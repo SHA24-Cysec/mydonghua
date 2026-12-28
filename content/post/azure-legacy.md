@@ -42,27 +42,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/yQSVQSPc'
       button: 'PixelDrain'
-      size: '2.68 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/zd6jmvgj'
       button: 'PixelDrain'
-      size: '5.62 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/wM6qzBaj'
       button: 'PixelDrain'
-      size: '8.91 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Azure Legacy Batch Subtitle Indonesia Episode 27-45 [Season 2]'
@@ -72,27 +67,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/QDPnijkb'
       button: 'PixelDrain'
-      size: '3.09 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/MPqaJv9S'
       button: 'PixelDrain'
-      size: '5.89 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/81389eUY'
       button: 'PixelDrain'
-      size: '10.4 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Azure Legacy Batch Subtitle Indonesia Episode 46-60'
@@ -102,27 +92,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/3FVqDmvt'
       button: 'PixelDrain'
-      size: '2.94 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qTGPpvUq'
       button: 'PixelDrain'
-      size: '5.68 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LwiBvghE'
       button: 'PixelDrain'
-      size: '10.1 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Azure Legacy Batch Subtitle Indonesia Episode 61-66 [Season 2 END]'
@@ -132,25 +117,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tsQqNqMZ'
       button: 'PixelDrain'
-      size: '1.31 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/rEhw1PaH'
       button: 'PixelDrain'
-      size: '2.51 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hnNXvzVm'
       button: 'PixelDrain'
-      size: '4.21 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

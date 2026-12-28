@@ -53,25 +53,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/d1bv8c5n5dwgpvs/Anichin.best_The.You.Impe.Gua.S1.Ep1-13_480p.zip/file'
       button: 'MediaFire'
-      size: '926 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/l0bahrvbpoqult8/Anichin.best_The.You.Impe.Gua.S1.Ep1-13_720p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

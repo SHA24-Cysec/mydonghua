@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
       button: 'TeraBox'
-      size: '525.5 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
       button: 'TeraBox'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
       button: 'TeraBox'
-      size: '1.8 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=ulne8DMSqxZNydEvcHiyeQ'
       button: 'TeraBox'
-      size: '2.9 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'The Strongest Male Hero Ever Batch Subtitle Indonesia Episode 21-48 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/zSLuWoR'
       button: 'Linkbox'
-      size: '778.46 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/8V5U1QJ'
       button: 'Linkbox'
-      size: '1.47 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/yvCO9gz'
       button: 'Linkbox'
-      size: '2.75 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/DKv1NB5'
       button: 'Linkbox'
-      size: '4.21 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

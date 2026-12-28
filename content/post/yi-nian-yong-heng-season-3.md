@@ -58,27 +58,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/KDFBqhRb'
       button: 'PixelDrain'
-      size: '1.48 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/aDLd2eH3'
       button: 'PixelDrain'
-      size: '2.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Qd5z6uw8'
       button: 'PixelDrain'
-      size: '5.22 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 2
@@ -89,27 +84,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WN1RkBk8'
       button: 'PixelDrain'
-      size: '2.71 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SmMMA4iT'
       button: 'PixelDrain'
-      size: '5.67 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SKvGaeDu'
       button: 'PixelDrain'
-      size: '9.46 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 3
@@ -120,26 +110,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/e5aAoSuf'
       button: 'PixelDrain'
-      size: '1.59 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/o9son51x'
       button: 'PixelDrain'
-      size: '3.37 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VQwZar4j'
       button: 'PixelDrain'
-      size: '7.30 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

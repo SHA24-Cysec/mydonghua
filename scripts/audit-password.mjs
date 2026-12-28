@@ -79,32 +79,26 @@ try {
   const downloads = `      - quality: '360p'
         link: 'https://example.org/360'
         button: 'Download'
-        size: '1 MB'
         password: ${yamlText(payload)}
       - quality: '480p'
         link: '   '
         button: 'Download'
-        size: ''
         password: 'jangan tampil'
       - quality: '720p'
         link: 'https://example.org/720'
         button: 'Download'
-        size: '1 MB'
         password: '   '
       - quality: '1080p'
         link: 'https://example.org/1080'
         button: 'Belum Tersedia'
-        size: '1 MB'
         password: 'jangan tampil'
       - quality: '4K'
         link: 'https://example.org/4k'
         button: 'Download'
-        size: '1 MB'
         password: 'uji-resolusi-4k'`;
   const globalDownloads = `      - quality: '720p'
         link: 'https://example.org/global'
-        button: 'Download'
-        size: '1 MB'`;
+        button: 'Download'`;
   writeFileSync(join(content, 'post', 'per-resolusi.md'), post('uji-password-resolusi', '', downloads));
   writeFileSync(join(content, 'post', 'global.md'), post('uji-password-global', "password: 'kf'", globalDownloads));
 

@@ -51,25 +51,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/103893559'
       button: 'AceFile'
-      size: '242.10 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/NNkJ8xsW'
       button: 'PixelDrain'
-      size: '439 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/30902349'
       button: 'AceFile'
-      size: '631.97 MB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/103893565'
       button: 'AceFile'
-      size: '1.98 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

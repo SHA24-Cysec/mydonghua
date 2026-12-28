@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=rL24e9MuMGrqzKjVz9wEAw'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Zz4bTAQuoA52xnqAof16-g'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=o27AP7iH6ilwMBP8lkTBng'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=gr_h98Kp64_PT7bKhF_V4g'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Supreme Galaxy Season 2 Batch Subtitle Indonesia Episode 21-40'
@@ -80,27 +75,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/pRpQI40'
       button: 'Linkbox'
-      size: '1.03 GB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/jx7HuIH'
       button: 'Linkbox'
-      size: '982.25 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vzdls3l'
       button: 'Linkbox'
-      size: '1.58 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/BlMj2Nu'
       button: 'Linkbox'
-      size: '2 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Supreme Galaxy Season 2 Batch Subtitle Indonesia Episode 41-60'
@@ -110,27 +100,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/XebI3wJ'
       button: 'Linkbox'
-      size: '562.52 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/8Z7fXrc'
       button: 'Linkbox'
-      size: '1.05 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/5Ss9bIN'
       button: 'Linkbox'
-      size: '2.05 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/QCrWCRe'
       button: 'Linkbox'
-      size: '2.98 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Supreme Galaxy Season 2 Batch Subtitle Indonesia Episode 61-80'
@@ -140,27 +125,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/Y21NAae'
       button: 'Linkbox'
-      size: '574.81 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/4kDx4bK'
       button: 'Linkbox'
-      size: '1.07 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/d9OLpUk'
       button: 'Linkbox'
-      size: '2.36 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/3NWyyVU'
       button: 'Linkbox'
-      size: '3.8 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Supreme Galaxy Season 2 Batch Subtitle Indonesia Episode 81-100'
@@ -170,27 +150,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/2MpbPam'
       button: 'Linkbox'
-      size: '420.02 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/U316kJp'
       button: 'Linkbox'
-      size: '762.06 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/84bLaiw'
       button: 'Linkbox'
-      size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/5z17XnQ'
       button: 'Linkbox'
-      size: '3.19 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'Supreme Galaxy Season 2 Batch Subtitle Indonesia Episode 101-112 [END]'
@@ -200,25 +175,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/4h888u1'
       button: 'Linkbox'
-      size: '222.51 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/OUoencO'
       button: 'Linkbox'
-      size: '420.6 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/JwjG0dP'
       button: 'Linkbox'
-      size: '1.11 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Iy7LFGO'
       button: 'Linkbox'
-      size: '1.88 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

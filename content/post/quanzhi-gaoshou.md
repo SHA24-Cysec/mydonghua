@@ -50,25 +50,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/n1lvgs1zff7k5dc/Kuramanime-QZGS-1_12-Mp4360.rar/file'
       button: 'MediaFire'
-      size: '524.25 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/cx7xy4vs0ldhnpb/Kuramanime-QZGS-1_12-Mp4480.rar/file'
       button: 'MediaFire'
-      size: '915.92 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/cnfqapw2tl4nlr3/Kuramanime-QZGS-1_12-Mp4720.rar/file'
       button: 'MediaFire'
-      size: '1.79 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

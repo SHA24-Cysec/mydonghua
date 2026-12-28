@@ -45,25 +45,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://acefile.co/f/30883692/huan-jie-wang-480p-rar'
       button: 'AceFile'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1Rsd6LrFoXxYfh9gtrgA2njIxS9vyLO28&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.66 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

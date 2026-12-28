@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/EALHOwB'
       button: 'Linkbox'
-      size: '423.80 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/R9nsf8g'
       button: 'Linkbox'
-      size: '781.92 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/kB4tFIr'
       button: 'Linkbox'
-      size: '1.82 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/4H7GaoC'
       button: 'Linkbox'
-      size: '3.14 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Tales of Demons and Gods Season 7 Batch Subtitle Indonesia Episode 21-40'
@@ -82,25 +77,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/wHDfH8N'
       button: 'Linkbox'
-      size: '380.87 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/dGaIjRG'
       button: 'Linkbox'
-      size: '702.76 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/xsSDido'
       button: 'Linkbox'
-      size: '1.66 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/7MheQfF'
       button: 'Linkbox'
-      size: '2.81 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

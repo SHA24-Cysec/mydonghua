@@ -43,25 +43,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1FgimNSx3gVX7yW3LtjLJqav8WcMajBTa&export=download'
       button: 'Google Drive'
-      size: '806 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/43479406'
       button: 'AceFile'
-      size: '1.23 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=156IUt-P8xpYaRSHnNmyZY4wznK2uVMmM&export=download'
       button: 'Google Drive'
-      size: '1.68 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/2wv6B6Cx'
       button: 'PixelDrain'
-      size: '2.37 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

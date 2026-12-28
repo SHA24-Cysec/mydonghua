@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/hGuijLpt'
       button: 'PixelDrain'
-      size: '2.8 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bMntKV2a'
       button: 'PixelDrain'
-      size: '5.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/tvEiRLZB'
       button: 'PixelDrain'
-      size: '8.14 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Sword of Coming Season 2 Batch Subtitle Indonesia Episode 11-20'
@@ -81,27 +76,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Y6YZNppK'
       button: 'PixelDrain'
-      size: '2.46 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/nEfdNPSU'
       button: 'PixelDrain'
-      size: '4.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LGjEMVmK'
       button: 'PixelDrain'
-      size: '7.77 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
   
   # Batch 3
   - title: 'Sword of Coming Season 2 Batch Subtitle Indonesia Episode 21-27 [END]'
@@ -111,25 +101,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/tA6TSN2x'
       button: 'PixelDrain'
-      size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/aNY5Dh5c'
       button: 'PixelDrain'
-      size: '3.2 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/11CLG2Ve'
       button: 'PixelDrain'
-      size: '5.3 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

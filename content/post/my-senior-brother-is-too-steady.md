@@ -46,27 +46,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://mega.nz/file/qqJDQS7T#SBpdhXFN9qvjtCyIJuPcpBYSY6rfJOJVsXVLoKAYzpQ'
       button: 'MEGA'
-      size: '534.61 MB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/ijoGgIJR#VAaar8ERDabdKsGqapbF3u3CTpqANXv6KQ1ByfzbXfU'
       button: 'MEGA'
-      size: '985.13 MB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/XjATUAjZ#q8cS14gvS9smXp4xxcu_hDQQXFum9moSgZtNDJquQsc'
       button: 'MEGA'
-      size: '2.11 GB'
     
     - quality: '1080p'
       link: 'https://mega.nz/file/aqIBGTqD#KUpBqyqWFzjoohueHLKAWu5DdjZvwtWKVCpl9tOS5PU'
       button: 'MEGA'
-      size: '3.52 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 11-13 END (Season 1)'
@@ -76,27 +71,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/gUXGQTyb'
       button: 'PixelDrain'
-      size: '157.20 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/zUeDcfu6'
       button: 'PixelDrain'
-      size: '291.80 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Pg9696E5'
       button: 'PixelDrain'
-      size: '773.70 MB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/1VDsHyfh'
       button: 'PixelDrain'
-      size: '1.27 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 14-35 (Season 2)'
@@ -106,27 +96,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/s4oP7JpP'
       button: 'PixelDrain'
-      size: '2.40 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/cpFj7Nk9'
       button: 'PixelDrain'
-      size: '5.31 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Fifz4fW8'
       button: 'PixelDrain'
-      size: '9.52 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 36-55'
@@ -136,27 +121,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/fatBdrgV'
       button: 'PixelDrain'
-      size: '2.04 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/fyZzCXzk'
       button: 'PixelDrain'
-      size: '4.43 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/x1jLpjPW'
       button: 'PixelDrain'
-      size: '8.17 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 56-75'
@@ -166,27 +146,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/LarZSUpp'
       button: 'PixelDrain'
-      size: '2.22 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Y8hfNTLC'
       button: 'PixelDrain'
-      size: '4.79 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/efWwzyf6'
       button: 'PixelDrain'
-      size: '8.81 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 76-95'
@@ -196,27 +171,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Wz7zSsBw'
       button: 'PixelDrain'
-      size: '2.60 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/zEsek5rV'
       button: 'PixelDrain'
-      size: '5.24 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/nWCcQNgU'
       button: 'PixelDrain'
-      size: '10.5 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 7
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 96-105'
@@ -226,27 +196,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/He9oNM4f'
       button: 'PixelDrain'
-      size: '1.98 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ckRCFmQV'
       button: 'PixelDrain'
-      size: '3.86 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NTBW3q5E'
       button: 'PixelDrain'
-      size: '6.96 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 8
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 106-115'
@@ -256,27 +221,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/awd8b5vmfph4ogx/Anichin.best_My.Seni.Bro.Stea.Ep106-115_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/baughke6yv92mnc/Anichin.best_My.Seni.Bro.Stea.Ep106-115_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/lrcpzveeq5lwki1/Anichin.best_My.Seni.Bro.Stea.Ep106-115_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 9
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 116-125'
@@ -286,27 +246,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/3go6wruycw86rkw/Anichin.best_My.Seni.Bro.Stea.Ep116-125_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/kencygxi2h5lwc7/Anichin.best_My.Seni.Bro.Stea.Ep116-125_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/ho9ih9xjizsff80/Anichin.best_My.Seni.Bro.Stea.Ep116-125_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 10
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 126-135'
@@ -316,27 +271,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/1e4RdKA2'
       button: 'PixelDrain'
-      size: '2.13 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/b62BqYgY'
       button: 'PixelDrain'
-      size: '4.12 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Eph8XVuK'
       button: 'PixelDrain'
-      size: '7.14 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 11
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 136-145'
@@ -346,27 +296,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/wgfs6GMv'
       button: 'PixelDrain'
-      size: '2.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/pu9vizPC'
       button: 'PixelDrain'
-      size: '4.39 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/XGyxQKkG'
       button: 'PixelDrain'
-      size: '7.31 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 12
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 146-157'
@@ -376,27 +321,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vx4QT64a'
       button: 'PixelDrain'
-      size: '2.38 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/xKgUq7ym'
       button: 'PixelDrain'
-      size: '4.77 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/3xgKAGGC'
       button: 'PixelDrain'
-      size: '8.69 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 13
   - title: 'My Senior Brother Is Too Steady Batch Subtitle Indonesia Episode 158-169 [END]'
@@ -406,25 +346,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/YsCvwFpy'
       button: 'PixelDrain'
-      size: '2.50 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/xNksMaoP'
       button: 'PixelDrain'
-      size: '5.12 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/6jahf4Rs'
       button: 'PixelDrain'
-      size: '8.83 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

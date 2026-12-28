@@ -46,27 +46,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1J3Fkr-gc_x4SRaMxe_tm8BRg6dBDeiJS&export=download&authuser=0'
       button: 'Google Drive'
-      size: '626.34 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1xE4l_391sUyBU9AoZuKTiH5nijxgckmK&export=download&authuser=0'
       button: 'Google Drive'
-      size: '941.37 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1U6aD8t1nZfyYD7wEkInFNI4Pv1JxELFq&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.40 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1tH7QniyiluwEqb_WPHXXkCJ9iwZlyfd7&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.66 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wan Jie Chun Qiu Batch Subtitle Indonesia Episode 21-30'
@@ -76,27 +71,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1MWinSOjP2hKi_UXUxqGu-Hn6H7TthQsc&export=download&authuser=0'
       button: 'Google Drive'
-      size: '391.36 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1syKfEyPHTwRzHXw1gMaIyQCjilBxICzQ&export=download&authuser=0'
       button: 'Google Drive'
-      size: '566.61 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1kWKdkIHR5LDh-p8PZYYl_O61d3aVtnCV&export=download&authuser=0'
       button: 'Google Drive'
-      size: '832.39 MB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1QeRLtmXDbLLUq2ZyJ3bGtWLxz6SNkoL7&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.06 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Wan Jie Chun Qiu Batch Subtitle Indonesia Episode 31-40'
@@ -106,27 +96,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1K4oEbDvCCnnJ1jC8ucBiRNBC8u0akP_3&export=download&authuser=0'
       button: 'Google Drive'
-      size: '736.19 MB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1wjKjA6-BIXyuxQ2x1Hfw5Fy4DP0ZK7ct&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.01 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Wan Jie Chun Qiu Batch Subtitle Indonesia Episode 41-56'
@@ -136,25 +121,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1yQdD1xJQQZY4r5b9puc0ECmeBgmUWdrc&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.47 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1hRO7zy901TWJHRAz0csRUH9k9VQJGEfx&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.95 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

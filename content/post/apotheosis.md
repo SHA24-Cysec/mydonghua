@@ -46,27 +46,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/2gCqS7V'
       button: 'Linkbox'
-      size: '791.62 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/RipZrpd'
       button: 'Linkbox'
-      size: '1.56 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/x6GDeCP'
       button: 'Linkbox'
-      size: '2.39 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/WAqJBHG'
       button: 'Linkbox'
-      size: '4.57 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Apotheosis Batch Subtitle Indonesia Episode 11-20'
@@ -76,27 +71,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/iZEnMfx'
       button: 'Linkbox'
-      size: '604.26 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7AQ7xAB'
       button: 'Linkbox'
-      size: '1.16 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/XsrudpX'
       button: 'Linkbox'
-      size: '2.28 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/fmWVDcn'
       button: 'Linkbox'
-      size: '3.49 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Apotheosis Batch Subtitle Indonesia Episode 21-30'
@@ -106,27 +96,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/crKtYsV'
       button: 'Linkbox'
-      size: '392.10 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/9rlAoZL'
       button: 'Linkbox'
-      size: '717.46 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/NFC7T1u'
       button: 'Linkbox'
-      size: '1.58 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/W9w9jwD'
       button: 'Linkbox'
-      size: '2.70 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Apotheosis Batch Subtitle Indonesia 31-60'
@@ -136,27 +121,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/L9xdNLuK'
       button: 'PixelDrain'
-      size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Pfy4dDmv'
       button: 'PixelDrain'
-      size: '5.45 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/kwvuGgqV'
       button: 'PixelDrain'
-      size: '9.03 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Apotheosis Batch Subtitle Indonesia Episode 61-85'
@@ -166,27 +146,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5sqry6at'
       button: 'PixelDrain'
-      size: '2.85 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Z1wAWiZB'
       button: 'PixelDrain'
-      size: '6.10 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/7fHAicLR'
       button: 'PixelDrain'
-      size: '10.5 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'Apotheosis Batch Subtitle Indonesia Episode 86-104'
@@ -196,59 +171,74 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/z9fvkjZ1'
       button: 'PixelDrain'
-      size: '2.65 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/D5Dve8SN'
       button: 'PixelDrain'
-      size: '5.38 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/RCb8iMTr'
       button: 'PixelDrain'
-      size: '9.79 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 7
-  - title: 'Apotheosis Batch Subtitle Indonesia Episode 104B-120'
+  - title: 'Apotheosis Batch Subtitle Indonesia Episode 104B-110'
     
     downloads:
     
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
-      link: 'https://pixeldrain.com/u/a2K4PACu'
+      link: 'https://pixeldrain.com/u/hTs4kQGV'
       button: 'PixelDrain'
-      size: '7.27 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/rUZLD7Ry'
+      button: 'PixelDrain'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 8
+  - title: 'Apotheosis Batch Subtitle Indonesia Episode 110-120'
+    
+    downloads:
+    
+    - quality: '360p'
+      link: ''
+      button: 'Belum Tersedia'
+    
+    - quality: '480p'
+      link: ''
+      button: 'Belum Tersedia'
+    
+    - quality: '720p'
+      link: 'https://pixeldrain.com/u/YJdGCf4g'
+      button: 'PixelDrain'
+    
+    - quality: '1080p'
+      link: 'https://pixeldrain.com/u/4pt46SCt'
+      button: 'PixelDrain'
+    
+    - quality: '4K'
+      link: ''
+      button: 'Belum Tersedia'
+
+  # Batch 9
   - title: 'Apotheosis Batch Subtitle Indonesia Episode 121-130'
     
     downloads:
@@ -256,25 +246,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qhsryEY1'
       button: 'PixelDrain'
-      size: '4.38 GB'
     
     - quality: '1080p'
-      link: ''
-      button: 'Belum Tersedia'
-      size: ''
+      link: 'https://pixeldrain.com/u/ubekN4mS'
+      button: 'PixelDrain'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

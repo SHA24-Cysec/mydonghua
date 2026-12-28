@@ -43,25 +43,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/t478hrrbeinpmvv/Anichin.best_Gol.Wug.Ep1-24_480.zip/file'
       button: 'MediaFire'
-      size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/2pqnuxe8qdah55u/Anichin.best_Gol.Wug.Ep1-24_720.zip/file'
       button: 'MediaFire'
-      size: '3.64 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

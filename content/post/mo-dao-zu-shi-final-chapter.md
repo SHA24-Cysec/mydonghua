@@ -54,25 +54,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://mega.nz/file/nxUUlT7Y#cuWQOMZJLMn_RCbbsd2vwMhJf_PsBsSxHDB2yWrv41Y'
       button: 'MEGA'
-      size: '763.6 MB'
     
     - quality: '480p'
       link: 'https://mega.nz/file/fkMmUJJa#Ijk5NOn1m0mnhgJRDuUBWvdDnL0p7KanZs1vFBp2JgM'
       button: 'MEGA'
-      size: '1.34 GB'
     
     - quality: '720p'
       link: 'https://mega.nz/file/u0kWjB7R#0E86rD2mB6mR5zQeIZqd5EQMPhPLsbknWHijtPO4pj8'
       button: 'MEGA'
-      size: '2.26 GB'
     
     - quality: '1080p'
       link: 'https://mega.nz/file/nskmQZxY#f6n47vpAEW0lFqkhiTSY1WJHhLlnaXGK-s8wnqn0EUM'
       button: 'MEGA'
-      size: '3.42 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

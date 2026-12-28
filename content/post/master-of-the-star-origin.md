@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/2v5Jqu0'
       button: 'Linkbox'
-      size: '647.62 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/oj66Ip7'
       button: 'Linkbox'
-      size: '1.21 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/RPuv5i3'
       button: 'Linkbox'
-      size: '2.18 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/FJvYgTF'
       button: 'Linkbox'
-      size: '3.49 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Master of the Star Origin Batch Subtitle Indonesia Episode 21-48 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/3VXuY3b'
       button: 'Linkbox'
-      size: '886.55 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/k92Mb1F'
       button: 'Linkbox'
-      size: '1.64 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/0ZUv4bx'
       button: 'Linkbox'
-      size: '3.05 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/xFypHFN'
       button: 'Linkbox'
-      size: '4.7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

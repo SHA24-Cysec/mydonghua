@@ -43,27 +43,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/F43syT3'
       button: 'Linkbox'
-      size: '664.08 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/b8O4dLQ'
       button: 'Linkbox'
-      size: '1.26 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/BDYN9RS'
       button: 'Linkbox'
-      size: '2.58 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/i6Sb81Z'
       button: 'Linkbox'
-      size: '4.44 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 1
   - title: 'Leveling Up in a Fantasy World Batch Subtitle Indonesia Episode 21-40 [END]'
@@ -73,25 +68,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/V9Jx4eh'
       button: 'Linkbox'
-      size: '479.31 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/XNC9mv4'
       button: 'Linkbox'
-      size: '895.25 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/GmP28NS'
       button: 'Linkbox'
-      size: '2.09 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/myLVdoc'
       button: 'Linkbox'
-      size: '3.59 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

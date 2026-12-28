@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/DY4djTf'
       button: 'Linkbox'
-      size: '612.30 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/BRsAfjw'
       button: 'Linkbox'
-      size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eUw5YPA'
       button: 'Linkbox'
-      size: '1.8 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/0TPhLCU'
       button: 'Linkbox'
-      size: '3.28 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Millenniums of Warring States Batch Subtitle Indonesia Episode 11-16 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/X6vQP4D'
       button: 'Linkbox'
-      size: '291.1 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ZvUNBxD'
       button: 'Linkbox'
-      size: '525.6 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eRF0XIq'
       button: 'Linkbox'
-      size: '1.1 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/bx3AaSl'
       button: 'Linkbox'
-      size: '1.77 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

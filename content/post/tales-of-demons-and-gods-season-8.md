@@ -56,27 +56,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/qozktxge904pkca/Anichin.best+TofD.GodsS8.Ep1-30_480p.zip/file'
       button: 'MediaFire'
-      size: '1.32 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3nt4shc1cre1lp8/Anichin.best+TofD.GodsS8.Ep1-30_720p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/j4avwb6s4aewq9q/Anichin.best+TofD.GodsS8.Ep1-30_1080p.zip/file'
       button: 'MediaFire'
-      size: '5.21 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 2
@@ -87,26 +82,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/naxj32b3osre2o9/Anichin.best+TofD.GodsS8.Ep31-52End_480p.zip/file'
       button: 'MediaFire'
-      size: '1.12 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/jwl53c5kb1j3y3n/Anichin.best+TofD.GodsS8.Ep31-52End_720p.zip/file'
       button: 'MediaFire'
-      size: '2.39 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/u3l4p9yfcpej2js/Anichin.best+TofD.GodsS8.Ep31-52End_1080p.zip/file'
       button: 'MediaFire'
-      size: '4.37 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

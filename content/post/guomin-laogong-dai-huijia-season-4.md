@@ -49,25 +49,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
       button: 'TeraBox'
-      size: '403.90 MB'
     
     - quality: '480p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
       button: 'TeraBox'
-      size: '631.90 MB'
     
     - quality: '720p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
       button: 'TeraBox'
-      size: '811.80 MB'
     
     - quality: '1080p'
       link: 'https://dm.terabox.app/sharing/link?surl=_dW57jwTLlMwmGSzwhREuw'
       button: 'TeraBox'
-      size: '1.10 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

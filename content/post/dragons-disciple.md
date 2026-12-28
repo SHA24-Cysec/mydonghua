@@ -42,27 +42,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1JFIg8b2RSpfcqnoUx6cNxkj-GIw7rzNc&export=download&authuser=0'
       button: 'Google Drive'
-      size: '764.51 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/71810136'
       button: 'AceFile'
-      size: '1.41 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1HIMjR2QrnAej14HumLDDFaNQ0XIVCmXz&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.75 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1GwqpHCKCzYIrG6FpGC_ZrZNVkv59gTkV&export=download&authuser=0'
       button: 'Google Drive'
-      size: '4.50 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
 #   Batch 2
   - title: "Dragon's Disciple Batch Subtitle Indonesia Episode 11-16"
@@ -72,25 +67,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1pnW36w4maHBiOBffr8GinEX69qaTxSLW&export=download&authuser=0'
       button: 'Google Drive'
-      size: '432.39 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1uwTX66HDSr0fpX2zNkFvYccTGG8AaQt2&export=download&authuser=0'
       button: 'Google Drive'
-      size: '858.13 MB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1hvxV11OqFk7ibx4Zt7Txn-R0oCKvqImy&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.70 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1E3nA-jJBID0cRg324tA3UgVDJRWREoE8&export=download&authuser=0'
       button: 'Google Drive'
-      size: '593.41 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1SLGmEb6B4vvpCY6dsuM4h8FfYcy3SZu7&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.08 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1vDYwebT1HuNa2VeXbt7JvixmlqqO0_BG&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.77 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1KJaGIQUct4G1uWpTuCFO_UXzcoZQPz1J&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.20 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Lord Xue Ying Season 3 Batch Subtitle Indonesia Episode 11-20'
@@ -82,27 +77,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1HFODRpwqYz24y8WMlq3k9dziWUzZiQe4&export=download&authuser=0'
       button: 'Google Drive'
-      size: '625.20 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1oUSLV1p9MM8Ieg3y_ktX8wzF8sbNoSQb&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.13 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/74004794'
       button: 'AceFile'
-      size: '2.11 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=16YKzkU2Ud20lv_rdtI_IyfAdl3DxGeQ3&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.35 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Lord Xue Ying Season 3 Batch Subtitle Indonesia Episode 21-26 END'
@@ -112,25 +102,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Ui_2lTAwJf-m4uP4fzYTWQ'
       button: 'TeraBox'
-      size: '277.8 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Ui_2lTAwJf-m4uP4fzYTWQ'
       button: 'TeraBox'
-      size: '533.2 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Ui_2lTAwJf-m4uP4fzYTWQ'
       button: 'TeraBox'
-      size: '939.2 MB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=Ui_2lTAwJf-m4uP4fzYTWQ'
       button: 'TeraBox'
-      size: '1.5GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

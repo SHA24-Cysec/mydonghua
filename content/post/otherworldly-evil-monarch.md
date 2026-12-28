@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/j00nlqdtrtqxhds/Anichin.Other.Evil.Mon.Ep.1-12_360p.zip/file'
       button: 'MediaFire'
-      size: '964 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/n1hgmp3tgeyp9j5/Anichin.Other.Evil.Mon.Ep.1-12_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/bm1ue4gc0ncbbd1/Anichin.Other.Evil.Mon.Ep.1-12_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/d3mkxzamu5pe3rl/Anichin.Other.Evil.Mon.Ep.1-12_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

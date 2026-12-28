@@ -42,27 +42,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/bw59ubDc'
       button: 'PixelDrain'
-      size: '2.20 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/rTYcaA5B'
       button: 'PixelDrain'
-      size: '4.97 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ZhtJf7bi'
       button: 'PixelDrain'
-      size: '8.36 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Against the Gods Batch Subtitle Indonesia Episode 21-30'
@@ -72,25 +67,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ArJGECSm'
       button: 'PixelDrain'
-      size: '1.18 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/QpJXbCzP'
       button: 'PixelDrain'
-      size: '2.79 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/jFTfUA4L'
       button: 'PixelDrain'
-      size: '4.67 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

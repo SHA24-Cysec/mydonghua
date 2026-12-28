@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ZuhoqVuF'
       button: 'PixelDrain'
-      size: '3.40 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ChsSAwZn'
       button: 'PixelDrain'
-      size: '5.96 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VbYoVAeq'
       button: 'PixelDrain'
-      size: '10.1 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Stellar Transformation Season 6 Batch Subtitle Indonesia Episode 14-28 END'
@@ -83,25 +78,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/dw4B5zmL'
       button: 'PixelDrain'
-      size: '3.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/hEwcYQRx'
       button: 'PixelDrain'
-      size: '6.13 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/LunFJRS4'
       button: 'PixelDrain'
-      size: '10.7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

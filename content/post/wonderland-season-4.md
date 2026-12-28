@@ -55,27 +55,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/36978944'
       button: 'AceFile'
-      size: '1.20 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/36978943'
       button: 'AceFile'
-      size: '1.73 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/36978940'
       button: 'AceFile'
-      size: '2.14 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/36978937'
       button: 'AceFile'
-      size: '2.92 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wonderland Season 4 Batch Subtitle Indonesia Episode 21-48 END'
@@ -85,25 +80,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/37479975'
       button: 'AceFile'
-      size: '1.61 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/37479979'
       button: 'AceFile'
-      size: '2.43 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/37479984'
       button: 'AceFile'
-      size: '3.20 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/37479988'
       button: 'AceFile'
-      size: '4.11 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

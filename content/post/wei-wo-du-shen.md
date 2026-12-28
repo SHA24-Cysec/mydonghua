@@ -49,27 +49,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/42277979'
       button: 'AceFile'
-      size: '1.36 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/42277981'
       button: 'AceFile'
-      size: '2.06 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/42277983'
       button: 'AceFile'
-      size: '3.07 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/42277984'
       button: 'AceFile'
-      size: '4.18 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wei Wo Du Shen Batch Subtitle Indonesia Episode 21-50 [END]'
@@ -79,25 +74,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/51002673'
       button: 'AceFile'
-      size: '1.57 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51002577'
       button: 'AceFile'
-      size: '2.64 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51002581'
       button: 'AceFile'
-      size: '4.54 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/51002585'
       button: 'AceFile'
-      size: '7.12 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

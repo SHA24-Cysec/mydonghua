@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/Y0yieQW'
       button: 'Linkbox'
-      size: '565.21 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/nNxcZaR'
       button: 'Linkbox'
-      size: '1.02 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/Cz75ooH'
       button: 'Linkbox'
-      size: '2.28 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/DnlblJb'
       button: 'Linkbox'
-      size: '3.68 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'The Flame Imperial Guards Batch Subtitle Indonesia Episode 13-24 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/NJOjbEB'
       button: 'Linkbox'
-      size: '496.22 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/IyxjXBj'
       button: 'Linkbox'
-      size: '903.38 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/DgASrYO'
       button: 'Linkbox'
-      size: '2.27 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/zJ0Y0vm'
       button: 'Linkbox'
-      size: '3.83 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

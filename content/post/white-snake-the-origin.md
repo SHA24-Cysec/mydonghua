@@ -55,25 +55,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ekzGxPwW'
       button: 'PixelDrain'
-      size: '522 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/cy6gig6nfy3zk3b/%255BAnichinAsia%255D%255BWhite_Sna%255D%255B720p%255D-Anix.mp4/file'
       button: 'MediaFire'
-      size: '946 MB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=7w8-Kjl_FJm2B9Keubz7vQ'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '480p'
       link: 'https://www.terabox.com/sharing/link?surl=rJNsDaYsifrJfeVG5oVYzg'
       button: 'TeraBox'
-      size: '1.42 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=bA1W4TlTPaDOGD3y3pSkZA'
       button: 'TeraBox'
-      size: '-'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Ni Zhenshi Ge Tiancai Batch Subtitle Indonesia Episode 21-24 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
       button: 'TeraBox'
-      size: '172.6 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
       button: 'TeraBox'
-      size: '356.1 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
       button: 'TeraBox'
-      size: '693 MB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=wgX6G0-TOBw0uSO9N5QEkQ'
       button: 'TeraBox'
-      size: '1.1 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

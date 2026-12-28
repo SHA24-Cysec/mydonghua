@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1Yo7Pl3t1HVuM_f3bjYvhcDo5xsYY6Cqr&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.10 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1kts5JsZRTevrvjOkvx62pF2NgsubvuzB&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1ZXq6ig7miemVu0MaZKXPKIjXpvHMPWbl&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.03 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1cTEe1HeahqmleJqlsNm-ech0lDn-mqBv&export=download&authuser=0'
       button: 'Google Drive'
-      size: '4.25 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

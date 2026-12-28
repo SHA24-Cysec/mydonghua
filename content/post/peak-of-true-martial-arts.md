@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1HjUH_CltRY8edLaZV4thI6r-hIhtcCdb&export=download&authuser=0'
       button: 'Google Drive'
-      size: '574.15 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1kOhp5IH5ggBDwwjA38Js-QG1RD2LOilw&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/68593029'
       button: 'AceFile'
-      size: '1.75 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1dh3D7MBAmXQ56JdpqMzzx7XQcf2swr__&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.57 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Peak of True Martial Arts Batch Subtitle Indonesia Episode 21-40'
@@ -74,27 +69,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1IgNC68MBroLPyODssJEj4xIilG1zvr-p&export=download&authuser=0'
       button: 'Google Drive'
-      size: '618.31 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/74004782'
       button: 'AceFile'
-      size: '1.14 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=10NoNvl_CqNQ985ph-XqQptq4lGzJ3ISU&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.80 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1fEL6vu6laHYOZvXlrGIxrKHSEr7ij8DS&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.77 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Peak of True Martial Arts Batch Subtitle Indonesia Episode 41-90'
@@ -104,27 +94,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/cjrRVsf9'
       button: 'PixelDrain'
-      size: '2.28 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/NPJg3Jo4'
       button: 'PixelDrain'
-      size: '9.75 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Peak of True Martial Arts Batch Subtitle Indonesia Episode 91-140'
@@ -134,27 +119,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/9m4pdddg6gskmkx/Anichin.best_Peak.Tru.Martial.Ep91-140_720p.zip/file'
       button: 'MediaFire'
-      size: '6.23 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/4FQ7JyDK'
       button: 'PixelDrain'
-      size: '10.3 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Peak of True Martial Arts Batch Subtitle Indonesia Episode 141-196 [END]'
@@ -164,25 +144,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/coot3hl28cnncyd/Anichin.best_Peak.Tru.Martial.Ep141-196_720p.zip/file'
       button: 'MediaFire'
-      size: '6.57 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/mw2cbi1e17pi08v/Anichin.best_Peak.Tru.Martial.Ep141-196_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.18 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/44777815'
       button: 'AceFile'
-      size: '731.63 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44777818'
       button: 'AceFile'
-      size: '1.8 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44777820'
       button: 'AceFile'
-      size: '3 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Lord of the Universe Batch Subtitle Indonesia Episode 31-60 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/44777822'
       button: 'AceFile'
-      size: '670.15 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44777825'
       button: 'AceFile'
-      size: '1.66 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44777827'
       button: 'AceFile'
-      size: '2.97 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

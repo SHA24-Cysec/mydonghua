@@ -45,25 +45,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/945ok5lqledoi7h/Heaven_Officials_Blessing_Specials_-_01_360p.mp4/file'
       button: 'MediaFire'
-      size: '80 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/dq6cy02s029zfp3/Heaven_Officials_Blessing_Specials_-_01_720p.mp4/file'
       button: 'MediaFire'
-      size: '89 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/mstzbuvnk4clzpt/Heaven_Officials_Blessing_Specials_-_01_480p.mp4/file'
       button: 'MediaFire'
-      size: '143 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/3u2k2js9cyoyl2e/Heaven_Officials_Blessing_Specials_-_01_1080p.mp4/file'
       button: 'MediaFire'
-      size: '152 MB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

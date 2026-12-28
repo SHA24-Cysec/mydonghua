@@ -41,25 +41,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/q7s0riekyy48y9b/Anichin.best_Dem.Real.Ep1-20_480p.zip/file'
       button: 'MediaFire'
-      size: '1.13 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/m5ede3v4brmknwu/Anichin.best_Dem.Real.Ep1-20_720p.zip/file'
       button: 'MediaFire'
-      size: '2.76 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/xYmHLXff'
       button: 'PixelDrain'
-      size: '5.15 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

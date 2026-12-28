@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/65775700'
       button: 'AceFile'
-      size: '849.89 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/65775705'
       button: 'AceFile'
-      size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/65775707'
       button: 'AceFile'
-      size: '2.59 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/65775712'
       button: 'AceFile'
-      size: '3.76 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Battle Through the Heavens: Three Year Agreement Batch Subtitle Indonesia Episode 08-13 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/65775716'
       button: 'AceFile'
-      size: '637.26 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/65775722'
       button: 'AceFile'
-      size: '1.24 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/65775729'
       button: 'AceFile'
-      size: '2.21 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/65775735'
       button: 'AceFile'
-      size: '3.31 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

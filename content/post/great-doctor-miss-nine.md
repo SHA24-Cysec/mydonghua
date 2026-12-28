@@ -55,27 +55,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/66368715'
       button: 'AceFile'
-      size: '891.51 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/66368717'
       button: 'AceFile'
-      size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/66368718'
       button: 'AceFile'
-      size: '2.8 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/66368720'
       button: 'AceFile'
-      size: '4.47 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Great Doctor Miss Nine Episode 21-40 Batch Subtitle Indonesia'
@@ -85,27 +80,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/71872962'
       button: 'AceFile'
-      size: '799.52 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/71872963'
       button: 'AceFile'
-      size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/71873581'
       button: 'AceFile'
-      size: '2.76 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/71872968'
       button: 'AceFile'
-      size: '4.52 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
   
   # Batch 3
   - title: 'Great Doctor Miss Nine Episode 41-60 END Batch Subtitle Indonesia'
@@ -115,26 +105,21 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=zlY7Mpf2GQJY7uPiHWAKPA'
       button: 'TeraBox'
-      size: '777 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=DY92qmYi6wTjLQwP5Zmxsg'
       button: 'TeraBox'
-      size: '1.48 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=B_F5cT6O6sVdqTP7XBbutg'
       button: 'TeraBox'
-      size: '2.70 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/init?surl=1eIyml37hiq6_o2XNmNlKQ'
       button: 'TeraBox'
-      size: '2.38 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

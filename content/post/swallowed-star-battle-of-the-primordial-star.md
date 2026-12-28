@@ -51,25 +51,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/x1j6av4iprzi4w5/%255BANICHIN.TEAM%255D%255BSS_MOVIE_-_Battle_of_the_Primordial_Star%255D.%255B360p%255D%25282%2529.mp4/file'
       button: 'MediaFire'
-      size: '397 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/3fx5mo1tp138b4u/%255BANICHIN.TEAM%255D%255BSS_MOVIE_-_Battle_of_the_Primordial_Star%255D.%255B480p%255D.mp4/file'
       button: 'MediaFire'
-      size: '814 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ps6a53nq2jhv5pq/%255BANICHIN.TEAM%255D%255BSS_MOVIE_-_Battle_of_the_Primordial_Star%255D.%255B720p%255D%25282%2529.mp4/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/x85t28g0hm4gz9h/%255BANICHIN.TEAM%255D%255BSS_MOVIE_-_Battle_of_the_Primordial_Star%255D.%255B1080p%255D.mp4/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '4K'
       link: 'https://pixeldrain.com/u/2RSExiqz'
       button: 'PixelDrain'
-      size: '3.65 GB'
 ---

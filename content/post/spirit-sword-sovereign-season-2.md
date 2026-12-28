@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706754'
       button: 'AceFile'
-      size: '624.99 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706756'
       button: 'AceFile'
-      size: '987.92 MB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Spirit Sword Sovereign Season 2 Batch Subtitle Indonesia Episode 16-30 [END]'
@@ -82,25 +77,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706760'
       button: 'AceFile'
-      size: '967.23 MB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706762'
       button: 'AceFile'
-      size: '1.4 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

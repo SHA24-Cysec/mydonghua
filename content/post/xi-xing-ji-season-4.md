@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
       button: 'TeraBox'
-      size: '372.02 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
       button: 'TeraBox'
-      size: '727.03 MB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
       button: 'TeraBox'
-      size: '1.03 GB'
     
     - quality: '1080p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=QexoBegGOBRt2mwMNQrI5w'
       button: 'TeraBox'
-      size: '2 GB'
     
     - quality: '4K'
       link: 'https://www.linkbox.to/a/f/1m6WbDw'
       button: 'Linkbox'
-      size: '9.08 GB'
 
   # Batch 2
   - title: 'Xi Xing Ji Season 4 Batch Subtitle Indonesia Episode 7-12'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/Q5JLct8'
       button: 'Linkbox'
-      size: '423.59 MB'
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://lbx.to/f/rZGXW1n'
       button: 'Linkbox'
-      size: '1.55 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9JR4QGg'
       button: 'Linkbox'
-      size: '2.47 GB'
     
     - quality: '4K'
       link: 'https://lbx.to/f/1m6WbDw'
       button: 'Linkbox'
-      size: '9.08 GB'
 ---

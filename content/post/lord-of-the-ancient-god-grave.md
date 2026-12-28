@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/46988672'
       button: 'AceFile'
-      size: '1.06 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/46988676'
       button: 'AceFile'
-      size: '1.79 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/46988679'
       button: 'AceFile'
-      size: '3.06 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/46988684'
       button: 'AceFile'
-      size: '5.34 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Lord of the Ancient God Grave Batch Subtitle Indonesia Episode 21-50'
@@ -80,27 +75,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/55496706'
       button: 'AceFile'
-      size: '1.66 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/55496712'
       button: 'AceFile'
-      size: '2.82 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/55496716'
       button: 'AceFile'
-      size: '5.03 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/55496717'
       button: 'AceFile'
-      size: '7.54 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Lord of the Ancient God Grave Batch Subtitle Indonesia Episode 51-70'
@@ -110,27 +100,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/CRL5RwT'
       button: 'Linkbox'
-      size: '622.44 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/mBIjes3'
       button: 'Linkbox'
-      size: '1.16 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/6nJ9r0X'
       button: 'Linkbox'
-      size: '2.22 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Lord of the Ancient God Grave Batch Subtitle Indonesia Episode 71-90'
@@ -140,27 +125,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/MLQUS1s'
       button: 'Linkbox'
-      size: '623.99 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/gGnHIch'
       button: 'Linkbox'
-      size: '1.15 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/PquSrwi'
       button: 'Linkbox'
-      size: '2.13 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/YwXmiIX'
       button: 'Linkbox'
-      size: '3.25 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Lord of the Ancient God Grave Batch Subtitle Indonesia Episode 91-110'
@@ -170,27 +150,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/dSdTpNW'
       button: 'Linkbox'
-      size: '490.10 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/SFVYCBD'
       button: 'Linkbox'
-      size: '888.03 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/IS90mEQ'
       button: 'Linkbox'
-      size: '2.03 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/jqflNMK'
       button: 'Linkbox'
-      size: '3.50 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'Lord of the Ancient God Grave Batch Subtitle Indonesia Episode 111-120'
@@ -200,25 +175,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/DRYxGAd'
       button: 'Linkbox'
-      size: '230.18 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/92AHNz5'
       button: 'Linkbox'
-      size: '428.05 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/cEzPnFs'
       button: 'Linkbox'
-      size: '1.04 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/kLa3Af2'
       button: 'Linkbox'
-      size: '1.76 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

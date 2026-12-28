@@ -52,25 +52,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/x2qn2pz9aqp1x4y/Anichin-IMMORTY_S2_1-12_360p.zip/file'
       button: 'MediaFire'
-      size: '557 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/a97qzfip4xp1wu6/Anichin-IMMORTY_S2_1-12_480p.zip/file'
       button: 'MediaFire'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/kk30vc61tnqyexx/Anichin-IMMORTY_S2_1-12_720p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/imzs35k4w77oanf/Anichin-IMMORTY_S2_1-12_1080p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

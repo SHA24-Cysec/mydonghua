@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/51529292'
       button: 'AceFile'
-      size: '737.21 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51529293'
       button: 'AceFile'
-      size: '1.29 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51529296'
       button: 'AceFile'
-      size: '2.54 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Xi Xing Ji Season 3 Batch Subtitle Indonesia Episode Episode 11-20 [END]'
@@ -83,25 +78,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/51529347'
       button: 'AceFile'
-      size: '936.90 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/51529342'
       button: 'AceFile'
-      size: '1.49 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/51529345'
       button: 'AceFile'
-      size: '2.77 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/51529338'
       button: 'AceFile'
-      size: '4.13 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

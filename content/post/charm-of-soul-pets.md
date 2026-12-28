@@ -44,25 +44,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/d4ighefF'
       button: 'PixelDrain'
-      size: '2.08 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/rWD1p6cn'
       button: 'PixelDrain'
-      size: '4.21 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/1nqddjhdnrn3100/Anichin.best_Cha.ofSo.Pets.Ep1-16_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.32 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

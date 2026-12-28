@@ -56,26 +56,21 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
       button: 'TeraBox'
-      size: '411 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
       button: 'TeraBox'
-      size: '788 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/sharing/link?surl=In3RggxOjPJn1qJOpIeYvQ'
       button: 'TeraBox'
-      size: '1 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/SD6qu7RT'
       button: 'PixelDrain'
-      size: '2.40 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

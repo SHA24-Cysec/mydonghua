@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=12_fSW5xuLZPgiMRXiooQ9kFBrYOpyWuK&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.78 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1DkctokuIHRYxpoDVTmA35P5LzdPbbxGM&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1cJ2sAci8EtD7b400jlN4nOyQDQ8ZBEWM&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.13 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wu Geng Ji Season 3 Batch Subtitle Indonesia Episode 21-42'
@@ -83,25 +78,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://drive.usercontent.google.com/download?id=1ZPeIlEbGBsGioJ5RnI1BX7B4Donn2reh&export=download&authuser=0'
       button: 'Google Drive'
-      size: '1.68 GB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1sdW4NsDBioku1i-gmF7p9UsnVw10gByt&export=download&authuser=0'
       button: 'Google Drive'
-      size: '2.57 GB'
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1fBSuRd1gfxTXqQq-Ag50Gqe1Fghl7uJC&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.90 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=1DQFTXVB8YHF-jHHxUl4kuj2yHlWAyb2b&export=download&authuser=0'
       button: 'Google Drive'
-      size: '5.22 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

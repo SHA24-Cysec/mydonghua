@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/KMnXLSR'
       button: 'Linkbox'
-      size: '435.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/VwQ4PcQ'
       button: 'Linkbox'
-      size: '787.43 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/jbrnzFC'
       button: 'Linkbox'
-      size: '1.06 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/U1EQuzY'
       button: 'Linkbox'
-      size: '1.58 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'The Shape of the Wind 1: Galaxy Arc Batch Subtitle Indonesia Episode 11-20 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/beHL0Ku'
       button: 'Linkbox'
-      size: '419.71 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7LcxzhW'
       button: 'Linkbox'
-      size: '723.73 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/Qgen5c7'
       button: 'Linkbox'
-      size: '1.12 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/eBQ3Oam'
       button: 'Linkbox'
-      size: '1.49 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/44706789'
       button: 'AceFile'
-      size: '990.37 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706792'
       button: 'AceFile'
-      size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706797'
       button: 'AceFile'
-      size: '1.99 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/44706798'
       button: 'AceFile'
-      size: '2.37 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Spirit Sword Sovereign Season 3 Batch Subtitle Indonesia Episode 21-40 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/44706802'
       button: 'AceFile'
-      size: '740 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/44706805'
       button: 'AceFile'
-      size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/44706807'
       button: 'AceFile'
-      size: '1.55 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/44706809'
       button: 'AceFile'
-      size: '2.38 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

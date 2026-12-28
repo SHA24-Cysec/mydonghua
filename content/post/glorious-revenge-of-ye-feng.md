@@ -56,26 +56,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/4485cn8hn4uf1lx/Anichin.best+Glo.Rev.YeFeng.Ep1-45_480p.zip/file'
       button: 'MediaFire'
-      size: '2.24 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/u1prrlppbf1fkio/Anichin.best+Glo.Rev.YeFeng.Ep1-45_720p.zip/file'
       button: 'MediaFire'
-      size: '4.99 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/t37xcj7n95ulqd6/Anichin.best+Glo.Rev.YeFeng.Ep1-45_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.09 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

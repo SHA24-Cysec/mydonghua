@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/70471005'
       button: 'AceFile'
-      size: '701.72 MB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/70471007'
       button: 'AceFile'
-      size: '1.37 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/70471010'
       button: 'AceFile'
-      size: '2.40 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/70471016'
       button: 'AceFile'
-      size: '3.71 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

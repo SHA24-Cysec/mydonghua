@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/qrJCquT'
       button: 'Linkbox'
-      size: '849.75 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/3EzBq1d'
       button: 'Linkbox'
-      size: '1.60 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/WJMcFk8'
       button: 'Linkbox'
-      size: '3.12 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/oNOHy6k'
       button: 'Linkbox'
-      size: '4.50 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Stellar Transformation Season 5 Batch Subtitle Indonesia Episode 11-20'
@@ -82,27 +77,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.app/sharing/link?surl=JCXNRgcNagePWQJxOWEVww'
       button: 'TeraBox'
-      size: '830 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/dbrXSjVC'
       button: 'PixelDrain'
-      size: '1.65 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.app/sharing/link?surl=JCXNRgcNagePWQJxOWEVww'
       button: 'TeraBox'
-      size: '3 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/ypPFeT81'
       button: 'PixelDrain'
-      size: '5.40 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Stellar Transformation Season 5 Batch Subtitle Indonesia Episode 21-28 END'
@@ -112,25 +102,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/VmvpeCk5'
       button: 'PixelDrain'
-      size: '935 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/WmE4f38Y'
       button: 'PixelDrain'
-      size: '1.78 GB'
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1EiWcM8WbiQL7-lzS-GIwUg'
       button: 'TeraBox'
-      size: '3.20 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/GP5Erk6H'
       button: 'PixelDrain'
-      size: '5.18 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

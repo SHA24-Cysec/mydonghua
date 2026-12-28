@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/GS1fFdxQ'
       button: 'PixelDrain'
-      size: '2.54 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/ChdpmhWN'
       button: 'PixelDrain'
-      size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/znuwgf741xt9brd/Anichin.best_M.Con.the.Co.Ep1-40_1080p.zip/file'
       button: 'MediaFire'
-      size: '7.64 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Martial Conqueror of the Cosmos Batch Subtitle Indonesia Episode 41-60 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/nELMqT6S'
       button: 'PixelDrain'
-      size: '1.29 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/bGF82pN5'
       button: 'PixelDrain'
-      size: '2.54 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/urwyjMdS'
       button: 'PixelDrain'
-      size: '4.08 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

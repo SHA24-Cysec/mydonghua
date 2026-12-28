@@ -57,27 +57,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1auaGL1KWCW-WaLkyhyZ7o2Mg4faIbycU&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.30 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/egwcn8QH'
       button: 'PixelDrain'
-      size: '6.69 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Wu Geng Ji Season 4 Batch Subtitle Indonesia Episode 11-20'
@@ -87,27 +82,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://drive.usercontent.google.com/download?id=1By2eGABpEEkXhx7AEGxVuwCyNzbFVGyJ&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.30 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/QWJAN3nf'
       button: 'PixelDrain'
-      size: '6.35 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Wu Geng Ji Season 4 Batch Subtitle Indonesia Episode 21-30'
@@ -117,27 +107,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/sXB9DyM'
       button: 'Linkbox'
-      size: '765.47 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/ZysNzVM'
       button: 'Linkbox'
-      size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/zFurvAZ'
       button: 'Linkbox'
-      size: '2.79 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/OCXwl6a'
       button: 'Linkbox'
-      size: '4.15 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Wu Geng Ji Season 4 Episode 31-42 Batch Sub Indo [END]'
@@ -147,26 +132,21 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/KM2fVU7'
       button: 'Linkbox'
-      size: '780.33 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/fj1nEbC'
       button: 'Linkbox'
-      size: '1.51 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/emXklID'
       button: 'Linkbox'
-      size: '3.14 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/0dkqqbI'
       button: 'Linkbox'
-      size: '4.79 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

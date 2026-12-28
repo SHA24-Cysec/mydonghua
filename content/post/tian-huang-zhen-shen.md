@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/35289382'
       button: 'AceFile'
-      size: '1.79 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/35289376'
       button: 'AceFile'
-      size: '2.34 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/35289372'
       button: 'AceFile'
-      size: '3.14 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/35289367'
       button: 'AceFile'
-      size: '4.06 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Tian Huang Zhen Shen Batch Subtitle Indonesia Episode 21-40'
@@ -80,27 +75,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/40642502'
       button: 'AceFile'
-      size: '1.32 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/40642507'
       button: 'AceFile'
-      size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/40642509'
       button: 'AceFile'
-      size: '2.93 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/40642511'
       button: 'AceFile'
-      size: '4.2 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Tian Huang Zhen Shen Batch Subtitle Indonesia Episode 41-60'
@@ -110,27 +100,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1sU4OIOWyCt-7em-Vr7vGQw'
       button: 'TeraBox'
-      size: '2.8 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Tian Huang Zhen Shen Batch Subtitle Indonesia Episode 61-80 [END]'
@@ -140,25 +125,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/53814788'
       button: 'AceFile'
-      size: '1.01 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/53814792'
       button: 'AceFile'
-      size: '1.6 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/53814794'
       button: 'AceFile'
-      size: '2.65 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/53814798'
       button: 'AceFile'
-      size: '3.88 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

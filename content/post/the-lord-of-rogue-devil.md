@@ -49,27 +49,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/48434188'
       button: 'AceFile'
-      size: '1.07 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/48434190'
       button: 'AceFile'
-      size: '1.96 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/48434193'
       button: 'AceFile'
-      size: '3.79 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/48434194'
       button: 'AceFile'
-      size: '5.96 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'The Lord of Rogue Devil Batch Subtitle Indonesia Episode 21-40'
@@ -79,27 +74,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://acefile.co/f/54418760'
       button: 'AceFile'
-      size: '1.07 GB'
     
     - quality: '480p'
       link: 'https://acefile.co/f/54418762'
       button: 'AceFile'
-      size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://acefile.co/f/54418763'
       button: 'AceFile'
-      size: '3.33 GB'
     
     - quality: '1080p'
       link: 'https://acefile.co/f/54418764'
       button: 'AceFile'
-      size: '4.63 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'The Lord of Rogue Devil Batch Subtitle Indonesia Episode 41-60 [Episode 61-62 Download Manual di Situs Anichin]'
@@ -109,25 +99,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://mega.nz/file/mpsmTLQC#ws-lY7La7oq5HVrXDqaUnJzoBO_cMm1SrFVO0bz5OZY'
       button: 'MEGA'
-      size: '994.3 MB'
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

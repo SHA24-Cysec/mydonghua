@@ -41,25 +41,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
       button: 'TeraBox'
-      size: '715.50 MB'
     
     - quality: '480p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
       button: 'TeraBox'
-      size: '1.40 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.com/indonesian/sharing/link?surl=VkrWaVG9LLcnSmwROwaMsQ'
       button: 'TeraBox'
-      size: '2.60 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/E7GCu37'
       button: 'Linkbox'
-      size: '598.82 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/AV5UHvI'
       button: 'Linkbox'
-      size: '1.11 GB'
     
     - quality: '720p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '1080p'
       link: 'https://lbx.to/f/nRWGBps'
       button: 'Linkbox'
-      size: '3.36 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Legendary Twins Batch Subtitle Indonesia Episode 11-18 [END]'
@@ -81,25 +76,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/PyJP2lq'
       button: 'Linkbox'
-      size: '538.88 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/KXuw1py'
       button: 'Linkbox'
-      size: '1.57 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/vbvvmoa'
       button: 'Linkbox'
-      size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/eshBRnk'
       button: 'Linkbox'
-      size: '2.77 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

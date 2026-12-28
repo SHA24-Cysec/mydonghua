@@ -51,25 +51,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/hyDmFnM8'
       button: 'PixelDrain'
-      size: '826 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/hHjMs41A'
       button: 'PixelDrain'
-      size: '1.54 GB'
     
     - quality: '720p'
       link: 'https://www.terabox.app/sharing/link?surl=c_-ynTnPpIE4ZbLCn9Xm3g'
       button: 'TeraBox'
-      size: '2.60 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

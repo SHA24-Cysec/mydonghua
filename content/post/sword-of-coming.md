@@ -49,27 +49,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/qvv9bfr1h5pb4xh/Anichin.best_Swo.Com.Ep1-15_480p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/7aa4jh2jm3n54e7/Anichin.best_Swo.Com.Ep1-15_720p.zip/file'
       button: 'MediaFire'
-      size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/x4zfd9302y5a5u1/Anichin.best_Swo.Com.Ep1-15_1080p.zip/file'
       button: 'MediaFire'
-      size: '9 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   - title: 'Sword of Coming Batch Subtitle Indonesia Episode 16-26'
     
@@ -78,25 +73,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/v4n98o100wj4pok/Anichin.best_Swo.Com.Ep16-26_480p.zip/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ejekmmil7uiwvuh/Anichin.best_Swo.Com.Ep16-26_720p.zip/file'
       button: 'MediaFire'
-      size: '4 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/lj98nj3oem8ml5z/Anichin.best_Swo.Com.Ep16-26_1080p.zip/file'
       button: 'MediaFire'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

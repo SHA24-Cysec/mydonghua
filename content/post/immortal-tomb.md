@@ -42,27 +42,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/t8ze6Hu'
       button: 'Linkbox'
-      size: '792.29 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/6KzuDUd'
       button: 'Linkbox'
-      size: '1.44 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/OtbSJiK'
       button: 'Linkbox'
-      size: '2.96 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/g1dHHbB'
       button: 'Linkbox'
-      size: '4.28 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Immortal Tomb Batch Subtitle Indonesia Episode 21-40'
@@ -72,27 +67,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/O0a2L2T'
       button: 'Linkbox'
-      size: '796.16 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/yOLR3sw'
       button: 'Linkbox'
-      size: '1.46 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/UlCBJwi'
       button: 'Linkbox'
-      size: '2.95 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/ZdnTWF9'
       button: 'Linkbox'
-      size: '4.57 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Immortal Tomb Batch Subtitle Indonesia Episode 41-60 END'
@@ -102,25 +92,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/jWAGOou'
       button: 'Linkbox'
-      size: '646.79 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/jM6qTcT'
       button: 'Linkbox'
-      size: '1.09 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/1xgNHQN'
       button: 'Linkbox'
-      size: '2.73 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/LcrUEH4'
       button: 'Linkbox'
-      size: '4.99 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

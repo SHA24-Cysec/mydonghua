@@ -50,25 +50,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/ckazit03xmylgfh/%255BAnichinAsia%255D%255BThe_Mirror%25EF%25BC%259ATwin_Cities_Prologue%255D%255B01-04%255D%255B360p%255D.zip/file'
       button: 'MediaFire'
-      size: '353 MB'
     
     - quality: '480p'
       link: 'https://drive.usercontent.google.com/download?id=1Wo5Y4M4cmS91t-Q_S-_uKBCtoGej4auT&export=download&authuser=0'
       button: 'Google Drive'
-      size: '609.4o MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/pn123x6u4xhqspg/%255BAnichinAsia%255D%255BThe_Mirror%25EF%25BC%259ATwin_Cities_Prologue%255D%255B01-04%255D%255B720p%255D.zip/file'
       button: 'MediaFire'
-      size: '964.77 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/775svfoqetem2lj/%255BAnichinAsia%255D%255BThe_Mirror%25EF%25BC%259ATwin_Cities_Prologue%255D%255B01-04%255D%255B1080p%255D.zip/file'
       button: 'MediaFire'
-      size: '1.26 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

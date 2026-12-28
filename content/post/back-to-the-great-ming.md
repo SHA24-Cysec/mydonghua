@@ -45,25 +45,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/gqsblsubfonq4eh/Anichin.best_Back.Gre.Min.Ep1-16_480p.END.zip/file'
       button: 'MediaFire'
-      size: '1.88 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/c5s1wgp88ou6jar/Anichin.best_Back.Gre.Min.Ep1-16_720p.END.zip/file'
       button: 'MediaFire'
-      size: '3.01 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VPqL7TFr'
       button: 'PixelDrain'
-      size: '7.88 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/TkVm8yeC'
       button: 'PixelDrain'
-      size: '567 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Bsx4tChB'
       button: 'PixelDrain'
-      size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/JWzviSj8'
       button: 'PixelDrain'
-      size: '1.90 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/HVDTfQd5'
       button: 'PixelDrain'
-      size: '3.01 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Tomb of Fallen Gods Batch Subtitle Indonesia Episode 11-16 [END]'
@@ -82,25 +77,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://pixeldrain.com/u/u2TYjMg5'
       button: 'PixelDrain'
-      size: '472 MB'
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vUtCVDPn'
       button: 'PixelDrain'
-      size: '899.70 MB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/wVBXgTq4'
       button: 'PixelDrain'
-      size: '1.77 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/PkMgKNhA'
       button: 'PixelDrain'
-      size: '2.55 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

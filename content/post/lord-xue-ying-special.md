@@ -53,25 +53,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5xip6t8hiawvz05/Anichin-LORDXY_S1_SP1-4_480p.zip/file'
       button: 'MediaFire'
-      size: '334 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/igwc3dfijkkmw45/Anichin-LORDXY_S1_SP1-4_720p.zip/file'
       button: 'MediaFire'
-      size: '554 MB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

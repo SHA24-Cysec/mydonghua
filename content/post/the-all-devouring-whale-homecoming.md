@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/heB8Ht3n'
       button: 'PixelDrain'
-      size: '2.28 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/JpdFU6ah'
       button: 'PixelDrain'
-      size: '3.64 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/BumhW3nQ'
       button: 'PixelDrain'
-      size: '5.69 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

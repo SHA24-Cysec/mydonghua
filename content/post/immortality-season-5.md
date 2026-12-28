@@ -57,27 +57,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/562dah6pac0crbj/Anichin.best+IMMOR.TY.S5.Ep1-10_480p.zip/file'
       button: 'MediaFire'
-      size: '2.18 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/xu9wgqui32fl8l5/Anichin.best+IMMOR.TY.S5.Ep1-10_720p.zip/file'
       button: 'MediaFire'
-      size: '4.1 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/teg14um60ch18e5/Anichin.best+IMMOR.TY.S5.Ep1-10_1080p.zip/file'
       button: 'MediaFire'
-      size: '7.03 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 2
@@ -88,26 +83,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/bwc2gkalhyyhtqb/Anichin.best+IMMOR.TY.S5.Ep11-20_480p.zip/file'
       button: 'MediaFire'
-      size: '2.25 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/zk93aaef0sfgb32/Anichin.best+IMMOR.TY.S5.Ep11-20_720p.zip/file'
       button: 'MediaFire'
-      size: '4.15 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/4xzhd6a0mo5025l/Anichin.best+IMMOR.TY.S5.Ep11-20_1080p.zip/file'
       button: 'MediaFire'
-      size: '7.09 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

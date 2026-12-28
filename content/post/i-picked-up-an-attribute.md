@@ -43,27 +43,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/mnaZkTO'
       button: 'Linkbox'
-      size: '343.03 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Ye3XlOe'
       button: 'Linkbox'
-      size: '613.78 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/iuujVkg'
       button: 'Linkbox'
-      size: '1.24 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/fQ9oLC2'
       button: 'Linkbox'
-      size: '2.06 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'I Picked Up an Attribute Batch Subtitle Indonesia Episode 11-16 END'
@@ -73,25 +68,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/ysA3Gpd'
       button: 'Linkbox'
-      size: '202.03 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/D1qJn2N'
       button: 'Linkbox'
-      size: '359.42 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/1tbjn0G'
       button: 'Linkbox'
-      size: '835.83 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/LJ4qOi6'
       button: 'Linkbox'
-      size: '1.27 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

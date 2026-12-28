@@ -50,25 +50,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/pA2sYmJ'
       button: 'Linkbox'
-      size: '578.43 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Y4bqHNG'
       button: 'Linkbox'
-      size: '1.03 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/9jacUWW'
       button: 'Linkbox'
-      size: '2.87 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/S0zyY1e'
       button: 'Linkbox'
-      size: '5.01 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

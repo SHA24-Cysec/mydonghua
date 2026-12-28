@@ -43,27 +43,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/HpM8FTue'
       button: 'PixelDrain'
-      size: '2.46 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/mJzZvhGP'
       button: 'PixelDrain'
-      size: '4.81 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/VWvDe1Sh'
       button: 'PixelDrain'
-      size: '8.03 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 11-20'
@@ -73,27 +68,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/vBzE1qbi'
       button: 'PixelDrain'
-      size: '2.44 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/isca9nSv'
       button: 'PixelDrain'
-      size: '4.80 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/AtjG88TH'
       button: 'PixelDrain'
-      size: '8 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 21-30'
@@ -103,27 +93,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/7p6Z1E2N'
       button: 'PixelDrain'
-      size: '2.68 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/kVHKEapU'
       button: 'PixelDrain'
-      size: '4.95 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/jg6rGYCS'
       button: 'PixelDrain'
-      size: '8.29 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 4
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 31-40'
@@ -133,27 +118,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/N21t1fLn'
       button: 'PixelDrain'
-      size: '2.52 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/iBL2Z6mE'
       button: 'PixelDrain'
-      size: '4.59 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/Nnqt9UaZ'
       button: 'PixelDrain'
-      size: '7.81 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 5
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 41-50'
@@ -163,27 +143,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/R9ZNJZE6'
       button: 'PixelDrain'
-      size: '2.37 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/R3N59Ust'
       button: 'PixelDrain'
-      size: '4.44 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/hf5ni7xM'
       button: 'PixelDrain'
-      size: '7.70 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 6
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 51-60'
@@ -193,27 +168,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/kmfpbr9hp16s139/Anichin.best_Tal.Her.God.Ep51-60_480p.zip/file'
       button: 'MediaFire'
-      size: '2.36 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3q42gjtkoq41vrq/Anichin.best_Tal.Her.God.Ep51-60_720p.zip/file'
       button: 'MediaFire'
-      size: '4.36 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/aticbh4jjt4c0wl/Anichin.best_Tal.Her.God.Ep51-60_1080p.zip/file'
       button: 'MediaFire'
-      size: '7.31 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 7
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 61-70'
@@ -223,27 +193,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/kxXdThH3'
       button: 'PixelDrain'
-      size: '4.82 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 8
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 71-80'
@@ -253,27 +218,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/SrBECnbe'
       button: 'PixelDrain'
-      size: '4.74 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 9
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 81-90'
@@ -283,27 +243,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Cq4Jo1Vc'
       button: 'PixelDrain'
-      size: '4.66 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 10
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 91-100'
@@ -313,27 +268,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DJWtwBnD'
       button: 'PixelDrain'
-      size: '4.82 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 11
   - title: 'Tales of Herding Gods Batch Subtitle Indonesia Episode 101-110'
@@ -343,25 +293,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/1mEyiebT'
       button: 'PixelDrain'
-      size: '4.81 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

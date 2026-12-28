@@ -43,27 +43,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/kkxgJDkf'
       button: 'PixelDrain'
-      size: '2.42 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/Vv9h5PXN'
       button: 'PixelDrain'
-      size: '4.49 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/TWQG6zx9'
       button: 'PixelDrain'
-      size: '6.85 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Law of the Devil Batch Subtitle Indonesia Episode 13-24'
@@ -73,25 +68,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Mb1cBdgY'
       button: 'PixelDrain'
-      size: '2.41 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/HmchoisN'
       button: 'PixelDrain'
-      size: '4.75 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/1BYq1SXy'
       button: 'PixelDrain'
-      size: '7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

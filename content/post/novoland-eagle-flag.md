@@ -52,27 +52,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/3vC9wV8'
       button: 'Linkbox'
-      size: '610.1 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/StglNSI'
       button: 'Linkbox'
-      size: '1.06 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/2nPq0oX'
       button: 'Linkbox'
-      size: '2.33 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/qiiA1o1'
       button: 'Linkbox'
-      size: '3.71 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Novoland Eagle Flag Batch Subtitle Indonesia Episode 11-13 [END]'
@@ -82,25 +77,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/uvXvtLH'
       button: 'Linkbox'
-      size: '127.56 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/UPxz45d'
       button: 'Linkbox'
-      size: '234.98 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/MI5sLrC'
       button: 'Linkbox'
-      size: '596.66 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/Ea0QOuz'
       button: 'Linkbox'
-      size: '1017.44 MB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

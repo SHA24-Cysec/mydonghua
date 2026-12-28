@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/2rhhcdftcw7hz5e/Anichin.best_Eclip.Illus.Ep1-13_480p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/56ncwrkpxn2c9qp/Anichin.best_Eclip.Illus.Ep1-13_720p.zip/file'
       button: 'MediaFire'
-      size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/i2b90s6yykqdebf/Anichin.best_Eclip.Illus.Ep1-13_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.34 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Eclipse of Illusion Batch Subtitle Indonesia Episode 14-26 [END]'
@@ -80,25 +75,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/1f24c4ezu6c9b3b/Anichin.best_Eclip.Illus.Ep14-26End_480p.zip/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/3ykm4n7lgct68y3/Anichin.best_Eclip.Illus.Ep14-26End_720p.zip/file'
       button: 'MediaFire'
-      size: '6 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/qxq13nb351juoyd/Anichin.best_Eclip.Illus.Ep14-26End_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.68 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

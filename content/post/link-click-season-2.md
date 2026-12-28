@@ -55,26 +55,21 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/bnbg3thre8vm620/Kuramanime-LINKCLK_S2-1_12-Mp4360.rar/file'
       button: 'MediaFire'
-      size: '794 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/ynsfjnjd21cwvpr/Kuramanime-LINKCLK_S2-1_12-Mp4480.rar/file'
       button: 'MediaFire'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/snti1dox28s8bio/Kuramanime-LINKCLK_S2-1_12-Mp4720.rar/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '1080p'
       link: 'https://drive.usercontent.google.com/download?id=11BZf3jm9AZaOUkin5sD6igzv8sM9hGPa&export=download&authuser=0'
       button: 'Google Drive'
-      size: '3.70 GB'
       password: 'kazefuri.vip'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

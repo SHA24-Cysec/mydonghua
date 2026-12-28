@@ -50,27 +50,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/RM55O0u'
       button: 'Linkbox'
-      size: '529.81 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/slpxQlb'
       button: 'Linkbox'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/e0dTA5A'
       button: 'Linkbox'
-      size: '1.97 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/D23QVYQ'
       button: 'Linkbox'
-      size: '3.2 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Legend of Dragon Soldier Batch Subtitle Indonesia Episode 11-20'
@@ -80,27 +75,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/iKgYrTK'
       button: 'Linkbox'
-      size: '460.21 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/7b1VSa3'
       button: 'Linkbox'
-      size: '871.48 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eIqvXCQ'
       button: 'Linkbox'
-      size: '1.74 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/UkwpdBt'
       button: 'Linkbox'
-      size: '2.7 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Legend of Dragon Soldier Batch Subtitle Indonesia Episode 21-26 [END]'
@@ -110,25 +100,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/8FNKceS'
       button: 'Linkbox'
-      size: '284.32 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/npp0jEU'
       button: 'Linkbox'
-      size: '550.05 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/hhDQ0YK'
       button: 'Linkbox'
-      size: '1.26 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/9GepWew'
       button: 'Linkbox'
-      size: '1.89 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

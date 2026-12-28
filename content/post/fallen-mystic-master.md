@@ -42,25 +42,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/dc3rgya3w4fbj4u/AnichinAsia%255BFalMystiMas%255D_E01-15_360p.zip/file'
       button: 'MediaFire'
-      size: '706.29 MB'
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: '1.30 GB'
     
     - quality: '720p'
       link: 'https://teraboxapp.com/s/1qedMSGxiMye_r0IlJOTcgg'
       button: 'TeraBox'
-      size: '3.23 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

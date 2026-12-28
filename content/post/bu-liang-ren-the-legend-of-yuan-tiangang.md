@@ -41,25 +41,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.1024tera.com/sharing/link?surl=8b-QCQS2CEMErQJ_jou0AQ'
       button: 'TeraBox'
-      size: '263.6 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/sharing/link?surl=8b-QCQS2CEMErQJ_jou0AQ'
       button: 'TeraBox'
-      size: '598.7 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/sharing/link?surl=8b-QCQS2CEMErQJ_jou0AQ'
       button: 'TeraBox'
-      size: '993.1 MB'
     
     - quality: '1080p'
       link: 'https://www.1024tera.com/sharing/link?surl=8b-QCQS2CEMErQJ_jou0AQ'
       button: 'TeraBox'
-      size: '1.8GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

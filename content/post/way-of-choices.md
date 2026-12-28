@@ -57,26 +57,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/85i4om9n9ps7t41/Anichin.best+Wa.Choi.Ep1-20_480p.zip/file'
       button: 'MediaFire'
-      size: '2.62 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/60op5nt3fqjjqmw/Anichin.best_Wa.Choi.Ep1-20_720p.zip/file'
       button: 'MediaFire'
-      size: '5.14 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/o5a16qj4b74hehu/Anichin.best+Wa.Choi.Ep1-20_1080p.zip/file'
       button: 'MediaFire'
-      size: '9.08 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

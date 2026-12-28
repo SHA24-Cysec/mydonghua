@@ -73,25 +73,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
       button: 'TeraBox'
-      size: '372 MB'
     
     - quality: '480p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
       button: 'TeraBox'
-      size: '702.20 MB'
     
     - quality: '720p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
       button: 'TeraBox'
-      size: '1.70 GB'
     
     - quality: '1080p'
       link: 'https://www.1024tera.com/indonesian/sharing/link?surl=hDdM4vxBlvpTsWi9RTjuGQ'
       button: 'TeraBox'
-      size: '2.40 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

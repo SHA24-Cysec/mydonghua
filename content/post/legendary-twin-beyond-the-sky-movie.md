@@ -51,25 +51,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/szk873mqp50orlr/%255BANICHIN.TEAM%255D%255BLegendary_Twins_-_Beyond_the_Sky%255D%255B2024%255D.%255B360p%255D.mp4/file'
       button: 'MediaFire'
-      size: '199.35 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/gi95g69y4ygenuu/%255BANICHIN.TEAM%255D%255BLegendary_Twins_-_Beyond_the_Sky%255D%255B2024%255D.%255B480p%255D.mp4/file'
       button: 'MediaFire'
-      size: '448.15 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/e1ikgnqgb105fe6/%255BANICHIN.TEAM%255D%255BLegendary_Twins_-_Beyond_the_Sky%255D%255B2024%255D.%255B720p%255D.mp4/file'
       button: 'MediaFire'
-      size: '801.25 MB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/rdfyizt9n6wz0gq/%255BANICHIN.TEAM%255D%255BLegendary_Twins_-_Beyond_the_Sky%255D%255B2024%255D.%255B1080p%255D.mp4/file'
       button: 'MediaFire'
-      size: '1.44 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

@@ -54,27 +54,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/e124xqotvysfpqk/Anichin.best+Pro.Swo.man.Ep1-20_480p.zip/file'
       button: 'MediaFire'
-      size: '1.98 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/d4f5cpfsiy5bo58/Anichin.best_Pro.Swo.man.Ep1-20_720p.zip/file'
       button: 'MediaFire'
-      size: '3.49 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/3i73gaewbzc7pma/Anichin.best_Pro.Swo.man.Ep1-20_1080p.zip/file'
       button: 'MediaFire'
-      size: '5.58 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 2
@@ -85,27 +80,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/5fgogcfoh82d9m3/Anichin.best_Pro.Swo.man.Ep21-40_480p.zip/file'
       button: 'MediaFire'
-      size: '1.76 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/nizroh3egzcszk7/Anichin.best+Pro.Swo.man.Ep21-40_720p.zip/file'
       button: 'MediaFire'
-      size: '3.09 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/2hm2vyn9dr6a8f0/Anichin.best_Pro.Swo.man.Ep21-40_1080p.zip/file'
       button: 'MediaFire'
-      size: '4.89 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   
   # Batch 3
@@ -116,26 +106,21 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/pl6kuvjkxmkniox/Anichin.best+Pro.Swo.man.Ep41-60_720p.zip/file'
       button: 'MediaFire'
-      size: '3.37 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

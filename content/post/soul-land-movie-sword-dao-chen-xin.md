@@ -52,25 +52,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/wnk3z8svvgxs7ty/%255BANICHIN.TEAM%255D%255BSOUL_LAND_MOVIE_-_SWORD_DAO_CHEN_XIN%255D.%255B360p%255D.mp4/file'
       button: 'MediaFire'
-      size: '311 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/efb84sq7umczfv2/%255BANICHIN.TEAM%255D%255BSOUL_LAND_MOVIE_-_SWORD_DAO_CHEN_XIN%255D.%255B480p%255D.mp4/file'
       button: 'MediaFire'
-      size: '750 MB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/xj3atf1ko65xkxg/%255BANICHIN.TEAM%255D%255BSOUL_LAND_MOVIE_-_SWORD_DAO_CHEN_XIN%255D.%255B720p%255D.mp4/file'
       button: 'MediaFire'
-      size: '2 GB'
     
     - quality: '1080p'
       link: 'https://www.mediafire.com/file/p4qs1wzrt97m5of/%255BANICHIN.TEAM%255D%255BSOUL_LAND_MOVIE_-_SWORD_DAO_CHEN_XIN%255D.%255B1080p%255D.mp4/file'
       button: 'MediaFire'
-      size: '3 GB'
     
     - quality: '4K'
       link: 'https://www.mediafire.com/file/sexhwngpxw2t1rl/%255BANICHIN.TEAM%255D%255BSOUL_LAND_MOVIE_-_SWORD_DAO_CHEN_XIN%255D.%255B4K%255D.mkv/file'
       button: 'MediaFire'
-      size: '2 GB'
 ---

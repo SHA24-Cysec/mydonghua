@@ -55,27 +55,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/lncg2k711m19l74/Kuramanime-ANCLORD-1_25-Mp4360.rar/file'
       button: 'MediaFire'
-      size: '620.52 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/muro5042s84fih3/Kuramanime-ANCLORD-1_25-Mp4480.rar/file'
       button: 'MediaFire'
-      size: '1.11 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/rh245d62cqa4kuz/Kuramanime-ANCLORD-1_25-Mp4720.rar/file'
       button: 'MediaFire'
-      size: '3.03 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
   # Batch 2
   - title: 'Ancient Supremacy Episode 26-45 Batch Subtitle Indonesia'
@@ -85,26 +80,21 @@ downloadGroups:
     - quality: '360p'
       link: 'https://www.mediafire.com/file/zloy4g6v94u68q3/Kuramanime-ANCLORD-26_45-Mp4360.rar/file'
       button: 'MediaFire'
-      size: '575.69 MB'
     
     - quality: '480p'
       link: 'https://www.mediafire.com/file/bqnsdy5ppc2at40/Kuramanime-ANCLORD-26_45-Mp4480.rar/file'
       button: 'MediaFire'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://www.mediafire.com/file/ughfye69mzovfjg/Kuramanime-ANCLORD-26_45-Mp4720.rar/file'
       button: 'MediaFire'
-      size: '2.56 GB'
     
     - quality: '1080p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
 ---

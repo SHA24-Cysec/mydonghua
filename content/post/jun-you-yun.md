@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/fcbwj3k'
       button: 'Linkbox'
-      size: '601 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/iaztvyT'
       button: 'Linkbox'
-      size: '1.2 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/XcVhJmg'
       button: 'Linkbox'
-      size: '2.33 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/YI0jhmK'
       button: 'Linkbox'
-      size: '3.87 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Jun You Yun Batch Subtitle Indonesia Episode 11-20'
@@ -74,27 +69,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/fJ0VHiF'
       button: 'Linkbox'
-      size: '558 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/Ba7ACQo'
       button: 'Linkbox'
-      size: '1 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/bx3iKzR'
       button: 'Linkbox'
-      size: '1.93 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/MipAar9'
       button: 'Linkbox'
-      size: '3 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Jun You Yun Batch Subtitle Indonesia Episode 21-24'
@@ -104,25 +94,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/lTOidW2'
       button: 'Linkbox'
-      size: '205 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/t63SJzC'
       button: 'Linkbox'
-      size: '386 MB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/eVxtPbg'
       button: 'Linkbox'
-      size: '719 MB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/pq1X0ss'
       button: 'Linkbox'
-      size: '1 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

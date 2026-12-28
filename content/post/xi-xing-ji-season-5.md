@@ -51,27 +51,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/SAtvDAgi'
       button: 'PixelDrain'
-      size: '3.08 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/8gKJtxWP'
       button: 'PixelDrain'
-      size: '6.29 GB'
     
     - quality: '1080p'
       link: 'https://1024terabox.com/s/1B4DVDvdQzpVAj59Y1DmLCQ'
       button: 'TeraBox'
-      size: '9.13 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Xi Xing Ji Season 5 Batch Subtitle Indonesia Episode 21-42'
@@ -81,27 +76,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/Zy3iPXm6'
       button: 'PixelDrain'
-      size: '2.33 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/yapKRLsf'
       button: 'PixelDrain'
-      size: '5.05 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/4PZACERg'
       button: 'PixelDrain'
-      size: '8.93 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 3
   - title: 'Xi Xing Ji Season 5 Batch Subtitle Indonesia Episode 43-64'
@@ -111,25 +101,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/ej89io9x'
       button: 'PixelDrain'
-      size: '2.85 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/qeBaDwkV'
       button: 'PixelDrain'
-      size: '5.45 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/TB7QaerU'
       button: 'PixelDrain'
-      size: '10.4 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

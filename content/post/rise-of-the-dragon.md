@@ -44,27 +44,22 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/r2n5rDV'
       button: 'Linkbox'
-      size: '668.26 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/DJfyezS'
       button: 'Linkbox'
-      size: '1.15 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/9b0zkH4'
       button: 'Linkbox'
-      size: '1.85 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/cVyZH4f'
       button: 'Linkbox'
-      size: '2.78 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Rise of the Dragon Batch Subtitle Indonesia Episode 21-40'
@@ -74,25 +69,20 @@ downloadGroups:
     - quality: '360p'
       link: 'https://lbx.to/f/eH5Gyvr'
       button: 'Linkbox'
-      size: '616.57 MB'
     
     - quality: '480p'
       link: 'https://lbx.to/f/uVK1WYC'
       button: 'Linkbox'
-      size: '1.10 GB'
     
     - quality: '720p'
       link: 'https://lbx.to/f/aeOl9Cg'
       button: 'Linkbox'
-      size: '1.86 GB'
     
     - quality: '1080p'
       link: 'https://lbx.to/f/cqVLD7B'
       button: 'Linkbox'
-      size: '2.85 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---

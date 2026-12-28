@@ -53,27 +53,22 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/5C62JETe'
       button: 'PixelDrain'
-      size: '3.44 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/DPrCM5Uk'
       button: 'PixelDrain'
-      size: '5.34 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/8nPbN3fN'
       button: 'PixelDrain'
-      size: '7.12 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 
   # Batch 2
   - title: 'Yi Nian Yong Heng Batch Subtitle Indonesia Episode 29-52'
@@ -83,25 +78,20 @@ downloadGroups:
     - quality: '360p'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
     
     - quality: '480p'
       link: 'https://pixeldrain.com/u/eZt4qJav'
       button: 'PixelDrain'
-      size: '2.95 GB'
     
     - quality: '720p'
       link: 'https://pixeldrain.com/u/FHMxdGyF'
       button: 'PixelDrain'
-      size: '5.06 GB'
     
     - quality: '1080p'
       link: 'https://pixeldrain.com/u/fFLyzC2u'
       button: 'PixelDrain'
-      size: '7.47 GB'
     
     - quality: '4K'
       link: ''
       button: 'Belum Tersedia'
-      size: ''
 ---
