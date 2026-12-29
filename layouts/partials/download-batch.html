@@ -16,6 +16,14 @@
                 {{ $visibleCount = sub $visibleCount 1 }}
             {{ end }}
         {{ end }}
+        {{ $readyLast := -1 }}
+        {{ range $ri, $rd := $group.downloads }}
+            {{ $rLink := strings.TrimSpace (printf "%v" (default "" $rd.link)) }}
+            {{ $rButton := $rd.button | default "Belum Tersedia" }}
+            {{ if and $rLink (not (in $rButton "Belum")) }}
+                {{ $readyLast = $ri }}
+            {{ end }}
+        {{ end }}
         <article class="db-group">
             <div class="db-hero">
                 <div class="db-hero-top">
@@ -25,64 +33,93 @@
                 <h2>{{ $group.title }}</h2>
             </div>
 
-            <div class="db-resolution-grid">
+            <div class="db-cells">
             {{ range $i, $d := $group.downloads }}
                 {{ $quality := upper (strings.TrimSpace (printf "%v" (default "" $d.quality))) }}
                 {{ $link := strings.TrimSpace (printf "%v" (default "" $d.link)) }}
                 {{ if or (ne $quality "4K") $link }}
                     {{ $buttonLabel := $d.button | default "Belum Tersedia" }}
                     {{ $isUnavailable := or (not $link) (in $buttonLabel "Belum") }}
-                    <article class="db-res-card{{ if $isUnavailable }} is-unavailable{{ end }}">
-                        {{ $source := "Tautan" }}
-                        {{ if in $link "google.com" }}{{ $source = "Google Drive" }}
-                        {{ else if in $link "pixeldrain" }}{{ $source = "PixelDrain" }}
-                        {{ else if in $link "lbx.to" }}{{ $source = "LinkBox" }}
-                        {{ else if in $link "linkbox.to" }}{{ $source = "LinkBox" }}
-                        {{ else if in $link "acefile" }}{{ $source = "AceFile" }}
-                        {{ else if in $link "mediafire" }}{{ $source = "MediaFire" }}
-                        {{ else if in $link "tera" }}{{ $source = "TeraBox" }}
-                        {{ else if in $link "mega.nz" }}{{ $source = "MEGA" }}
-                        {{ end }}
-                        <div class="db-res-top">
-                            <span class="db-quality-badge">{{ $d.quality }}</span>
-                            <div class="db-res-info">
-                                {{ if not $isUnavailable }}<span class="db-source">{{ $source }}</span>{{ end }}
-                                <span class="db-status {{ if $isUnavailable }}pending{{ else }}ready{{ end }}">
-                                    {{ if $isUnavailable }}
-                                        <i class="fa-solid fa-clock" aria-hidden="true"></i> Pending
-                                    {{ else }}
-                                        <i class="fa-solid fa-check" aria-hidden="true"></i> Ready
-                                    {{ end }}
-                                </span>
-                            </div>
+                    {{ $tier := "SD" }}
+                    {{ if hasPrefix $quality "720" }}
+                        {{ $tier = "HD" }}
+                    {{ else if hasPrefix $quality "1080" }}
+                        {{ $tier = "FHD" }}
+                    {{ else if or (hasPrefix $quality "2160") (eq $quality "4K") }}
+                        {{ $tier = "UHD" }}
+                    {{ end }}
+                    {{ $tierClass := "sd" }}
+                    {{ if eq $tier "HD" }}
+                        {{ $tierClass = "hd" }}
+                    {{ else if eq $tier "FHD" }}
+                        {{ $tierClass = "fhd" }}
+                    {{ else if eq $tier "UHD" }}
+                        {{ $tierClass = "uhd" }}
+                    {{ end }}
+                    {{ $qnum := $d.quality }}
+                    {{ with findRE "^[0-9]+" $quality }}
+                        {{ $qnum = index . 0 }}
+                    {{ end }}
+                    {{ if hasSuffix $quality "K" }}
+                        {{ $qnum = $d.quality }}
+                    {{ end }}
+                    {{ $isRecommended := and (not $isUnavailable) (eq $i $readyLast) }}
+                    {{ $source := "Tautan" }}
+                    {{ if in $link "google.com" }}{{ $source = "Google Drive" }}
+                    {{ else if in $link "pixeldrain" }}{{ $source = "PixelDrain" }}
+                    {{ else if in $link "lbx.to" }}{{ $source = "LinkBox" }}
+                    {{ else if in $link "linkbox.to" }}{{ $source = "LinkBox" }}
+                    {{ else if in $link "acefile" }}{{ $source = "AceFile" }}
+                    {{ else if in $link "mediafire" }}{{ $source = "MediaFire" }}
+                    {{ else if in $link "tera" }}{{ $source = "TeraBox" }}
+                    {{ else if in $link "mega.nz" }}{{ $source = "MEGA" }}
+                    {{ end }}
+                    <article class="db-cell{{ if $isUnavailable }} is-unavailable{{ end }}{{ if $isRecommended }} is-recommended{{ end }}">
+                        <div class="db-cell-head">
+                            <span class="db-cell-ico db-ico-{{ $tierClass }}">{{ $qnum }}</span>
+                            <span class="db-cell-label">Kualitas<b>{{ $d.quality }}</b></span>
                         </div>
-
-                        {{ $archivePassword := printf "%v" (default "" $d.password) }}
-                        {{ if and (not $isUnavailable) (ne (strings.TrimSpace $archivePassword) "") }}
-                            <div class="db-res-password">
-                                <span class="db-pass-label"><i class="fa-solid fa-lock" aria-hidden="true"></i> Password arsip {{ $d.quality }}</span>
-                                <div class="db-pass-action">
-                                    <code class="db-pass-value">{{ $archivePassword }}</code>
-                                    <button class="db-pass-copy btn btn--sekunder btn--kecil" type="button" data-pass-copy data-pass-text="{{ $archivePassword }}" aria-label="Salin password {{ $d.quality }} untuk {{ $group.title }}">
-                                        <i class="fa-regular fa-copy" aria-hidden="true"></i>
-                                        <span class="db-pass-copy-text">Salin</span>
-                                    </button>
-                                </div>
+                        <div class="db-cell-body">
+                            <div class="db-cell-badges">
+                                <span class="db-status {{ if $isUnavailable }}pending{{ else }}ready{{ end }}">
+                                    <span class="db-dot" aria-hidden="true"></span>
+                                    {{ if $isUnavailable }}Pending{{ else }}Ready{{ end }}
+                                </span>
+                                <span class="db-chip db-chip-{{ $tierClass }}">{{ $tier }}</span>
+                                {{ if $isRecommended }}
+                                    <span class="db-chip db-chip-rec">Rekomendasi</span>
+                                {{ end }}
                             </div>
-                        {{ end }}
+                            <span class="db-cell-src">{{ if $isUnavailable }}Belum ada tautan{{ else }}{{ $source }}{{ end }}</span>
 
-                        {{ if $isUnavailable }}
-                            <span class="db-button is-locked" aria-disabled="true">
-                                <i class="fa-solid fa-lock" aria-hidden="true"></i>
-                                <span>{{ $buttonLabel }}</span>
-                            </span>
-                        {{ else }}
-                            <a class="db-button" target="_blank" rel="nofollow noopener noreferrer" href="{{ $d.link }}">
-                                <i class="fa-solid fa-cloud-arrow-down" aria-hidden="true"></i>
-                                <span>{{ $buttonLabel }}</span>
-                                <i class="fa-solid fa-arrow-up-right-from-square db-open" aria-hidden="true"></i>
-                            </a>
-                        {{ end }}
+                            {{ $archivePassword := printf "%v" (default "" $d.password) }}
+                            {{ if and (not $isUnavailable) (ne (strings.TrimSpace $archivePassword) "") }}
+                                <div class="db-res-password">
+                                    <span class="db-pass-label"><i class="fa-solid fa-lock" aria-hidden="true"></i> Password arsip {{ $d.quality }}</span>
+                                    <div class="db-pass-action">
+                                        <code class="db-pass-value">{{ $archivePassword }}</code>
+                                        <button class="db-pass-copy btn btn--sekunder btn--kecil" type="button" data-pass-copy data-pass-text="{{ $archivePassword }}" aria-label="Salin password {{ $d.quality }} untuk {{ $group.title }}">
+                                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                                            <span class="db-pass-copy-text">Salin</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            {{ end }}
+                        </div>
+                        <div class="db-cell-foot">
+                            {{ if $isUnavailable }}
+                                <span class="db-button is-locked" aria-disabled="true">
+                                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                                    <span>{{ $buttonLabel }}</span>
+                                </span>
+                            {{ else }}
+                                <a class="db-button" target="_blank" rel="nofollow noopener noreferrer" href="{{ $d.link }}">
+                                    <i class="fa-solid fa-cloud-arrow-down" aria-hidden="true"></i>
+                                    <span>{{ $buttonLabel }}</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square db-open" aria-hidden="true"></i>
+                                </a>
+                            {{ end }}
+                        </div>
                     </article>
                 {{ end }}
             {{ end }}
