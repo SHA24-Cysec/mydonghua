@@ -59,8 +59,8 @@ function downloadSection(html) {
 
 function resolutionCards(section) {
   const cards = new Map();
-  for (const match of section.matchAll(/<article class=(?:"db-res-card[^"]*"|db-res-card)[\s\S]*?<\/article>/g)) {
-    const quality = match[0].match(/<span class=db-quality-badge>([^<]+)<\/span>/)?.[1];
+  for (const match of section.matchAll(/<article class=(?:"db-cell[^"]*"|db-cell)[\s\S]*?<\/article>/g)) {
+    const quality = match[0].match(/Kualitas<b>([^<]+)<\/b>/)?.[1];
     assert.ok(quality, 'Kualitas pada kartu tidak ditemukan.');
     assert.ok(!cards.has(quality), `Kualitas ${quality} muncul dua kali.`);
     cards.set(quality, match[0]);
