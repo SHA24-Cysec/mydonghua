@@ -354,12 +354,12 @@ downloadGroups:
       button: 'Belum Tersedia'
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=12Tdm8dwMP_C7E_UT-UGEmu4-fWlEMVhm&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/2TtPCxHd'
+      button: 'PixelDrain'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=107PfHUgb9BBymDHRI4ptHs4rnccuBBy2&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/XGcChfbu'
+      button: 'PixelDrain'
 
     - quality: '1080p'
       link: ''
@@ -379,12 +379,12 @@ downloadGroups:
       button: 'Belum Tersedia'
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=1ZnFBl4MfP54z47_O0QEl8psvBTfG4Fz_&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/fvUvtueA'
+      button: 'PixelDrain'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=1S4S7KtpwCnwyaZMf04KdveCPtphrUOfu&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/Y4PWYkzG'
+      button: 'PixelDrain'
 
     - quality: '1080p'
       link: ''
@@ -404,12 +404,12 @@ downloadGroups:
       button: 'Belum Tersedia'
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=1jy0oC09W5vRxRodb9TnidF4bJfmnQf6-&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/i59McJcM'
+      button: 'PixelDrain'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=1qGIoG6cR_fg0oW8_59SP9OdyZ9gh2Atx&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/yhAZ7c8f'
+      button: 'PixelDrain'
 
     - quality: '1080p'
       link: ''
@@ -429,12 +429,12 @@ downloadGroups:
       button: 'Belum Tersedia'
 
     - quality: '480p'
-      link: 'https://drive.usercontent.google.com/download?id=12KYwKXpkukFPoFU5yMVKQ3373o9iFLEx&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/9hpPko4B'
+      button: 'PixelDrain'
 
     - quality: '720p'
-      link: 'https://drive.usercontent.google.com/download?id=1k-mNeYnQACnKqoeMF4e9ITSFrh9Mk2lV&export=download&authuser=0'
-      button: 'Google Drive'
+      link: 'https://pixeldrain.com/u/CQHusdLV'
+      button: 'PixelDrain'
 
     - quality: '1080p'
       link: ''
